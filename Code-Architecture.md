@@ -1,4 +1,3 @@
-## Code Architecture 
 
 (n.b. all descriptions below are intended to provide a high level overview of how pycsw is implemented.  For full details, please refer to the codebase)
 
