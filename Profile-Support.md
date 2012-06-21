@@ -1,5 +1,3 @@
-## Profile Support 
-
 CSW allows for the implementation of profiles to the core standard.  Profiles allow specification of additional metadata format types (i.e. ISO 19139:2007, DIF, Inspire etc.) to the repository, which can be queried and presented to the client.
 
 For a profile to exist in pycsw, the following principles are realized:
