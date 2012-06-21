@@ -7,7 +7,7 @@ pycsw is an OGC CSW server implementation written in Python.
 * Mailing List: http://lists.osgeo.org/mailman/listinfo/pycsw-devel
 
 ## Wiki Pages
-* [[Live Deployments|LiveDeployments]]
+* [[Live Deployments|Live-Deployments]]
 * [[Release Plans|ReleasePlans]]
 * [[Release Packaging|ReleasePackaging]]
 * [[Links to Relevant Standards|StandardsLinks]]
