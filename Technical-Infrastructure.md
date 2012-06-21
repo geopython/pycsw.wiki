@@ -1,0 +1,80 @@
+
+## Domain Name Registration
+
+pycsw.org registered with [http://godaddy.com](http://who.godaddy.com/whoisregdata.aspx?k=t3SQSKiL+x+th6GmFm2tCQ==&domain=pycsw.org&prog_id=GoDaddy Registration)
+
+Contact: @tomkralidis
+
+## DNS Registration
+
+pycsw.org registered with http://freedns.afraid.org/
+
+Contact: @tomkralidis
+
+## Website
+
+http://pycsw.org/ via [OSGeo Projects VM](http://wiki.osgeo.org/wiki/ProjectsVM) (`projects.osgeo.osuosl.org:/osgeo/pycsw/pycsw-web/`)
+
+Contact: @kalxas, @tomkralidis
+
+## Demos
+
+ * http://demo.pycsw.org/ via [OSGeo Adhoc VM](http://wiki.osgeo.org/wiki/AdhocVM) (`adhoc.osgeo.osuosl.org:/`)
+ * http://pycsw.org/demos.html (See [[Demos]])
+
+Contact: @kalxas, @tomkralidis
+
+## Downloads
+
+http://download.osgeo.org/pycsw/ via [OSGeo Download Server](http://wiki.osgeo.org/wiki/Download_Server (`download.osgeo.org:/osgeo/download/pycsw/`)
+
+Contact: @kalxas, @tomkralidis
+
+## Source Code Management
+
+http://geopython.github.com/pycsw
+
+Contact: http://geopython.github.com/pycsw
+
+## Issue Tracker / Wiki
+
+* http://geopython.github.com/pycsw/issues
+* http://geopython.github.com/pycsw/wiki
+
+Contact: http://geopython.github.com/pycsw
+
+## Mailing List
+
+http://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo.
+
+Contact: @kalxas, @tomkralidis
+
+## IRC
+
+Channel irc://irc.freenode.net/#pycsw
+
+ * topics set with:
+```
+/msg ChanServ OP #pycsw tomkralidis
+/topic http://pycsw.org | svn https://pycsw.svn.sourceforge.net/svnroot/pycsw | trac http://sourceforge.net/apps/trac/pycsw | paste snippets via http://pastebin.com
+```
+
+Contact: @tomkralidis
+
+## CIA.vc
+
+http://cia.vc/stats/project/pycsw.  IRC bot set to relay commit information via svn hook to channel.
+
+Contact: @tomkralidis
+
+## Ohloh.net
+
+http://www.ohloh.net/p/pycsw
+
+Contact: @tomkralidis
+
+## wiki.gis.com Entry
+
+http://wiki.gis.com/wiki/index.php/Pycsw
+
+Contact: @tomkralidis
