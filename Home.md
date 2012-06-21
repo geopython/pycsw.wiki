@@ -13,7 +13,7 @@ pycsw is an OGC CSW server implementation written in Python.
 * [[OGC CITE Compliance|OGCCITECompliance]]
 * [[Code Architecture|CodeArchitecture]]
 * [[Profile Support|ProfileSupport]]
-* [[Technical Infrastructure|TechnicalInfrastructure]]
+* [[Technical Infrastructure|Technical-Infrastructure]]
 * [[Databases and XML Support|Databases-and-XML-Support]]
 * [[Profiling]]
 * [[Geoportal CSW Client Profile Configurations|GeoportalCSWClients]]
