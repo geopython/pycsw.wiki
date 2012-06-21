@@ -8,17 +8,17 @@ pycsw is an OGC CSW server implementation written in Python.
 
 ## Wiki Pages
 * [[Live Deployments|Live-Deployments]]
-* [[Release Plans|ReleasePlans]]
-* [[Release Packaging|ReleasePackaging]]
-* [[OGC CITE Compliance|OGCCITECompliance]]
-* [[Code Architecture|CodeArchitecture]]
-* [[Profile Support|ProfileSupport]]
+* [[Release Plans|Release-Plans]]
+* [[Release Packaging|Release-Packaging]]
+* [[OGC CITE Compliance|OGC-CITE-Compliance]]
+* [[Code Architecture|Code-Architecture]]
+* [[Profile Support|Profile-Support]]
 * [[Technical Infrastructure|Technical-Infrastructure]]
 * [[Databases and XML Support|Databases-and-XML-Support]]
 * [[Profiling]]
-* [[Geoportal CSW Client Profile Configurations|GeoportalCSWClients]]
+* [[Geoportal CSW Client Profile Configurations|Geoportal-CSW-Clients]]
 * [[Demos]]
-* [[GeoNode Notes|GeoNodeNotes]]
+* [[GeoNode Notes|GeoNode-Notes]]
 
 ## Links
 [Producing Open Source Software by Karl Fogel](http://www.producingoss.org/)
