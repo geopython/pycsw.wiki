@@ -10,7 +10,6 @@ pycsw is an OGC CSW server implementation written in Python.
 * [[Live Deployments|Live-Deployments]]
 * [[Release Plans|ReleasePlans]]
 * [[Release Packaging|ReleasePackaging]]
-* [[Links to Relevant Standards|StandardsLinks]]
 * [[OGC CITE Compliance|OGCCITECompliance]]
 * [[Code Architecture|CodeArchitecture]]
 * [[Profile Support|ProfileSupport]]
