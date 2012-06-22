@@ -63,7 +63,7 @@ Channel irc://irc.freenode.net/#pycsw
  * topics set with:
 ```
 /msg ChanServ OP #pycsw tomkralidis
-/topic http://pycsw.org | svn https://pycsw.svn.sourceforge.net/svnroot/pycsw | trac http://sourceforge.net/apps/trac/pycsw | paste snippets via http://pastebin.com
+/topic http://pycsw.org | github http://github.com/geopython/pycsw | paste snippets via http://pastebin.com
 ```
 
 Contact: @tomkralidis
