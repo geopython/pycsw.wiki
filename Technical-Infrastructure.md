@@ -1,4 +1,3 @@
-
 ## Domain Name Registration
 
 pycsw.org registered with [http://godaddy.com](http://who.godaddy.com/whoisregdata.aspx?k=t3SQSKiL+x+th6GmFm2tCQ==&domain=pycsw.org&prog_id=GoDaddy Registration)
@@ -13,9 +12,17 @@ Contact: @tomkralidis
 
 ## Website
 
+### Hosting
+
 http://pycsw.org/ via [OSGeo Projects VM](http://wiki.osgeo.org/wiki/ProjectsVM) (`projects.osgeo.osuosl.org:/osgeo/pycsw/pycsw-web/`)
 
 Contact: @kalxas, @tomkralidis
+
+### Analytics
+
+Google Analytics
+
+Contact: @tomkralidis
 
 ## Demos
 
