@@ -1,4 +1,3 @@
-
 The following are step by step instructions on how to package a release.
 
 ## Building the Release Packages
@@ -51,7 +50,7 @@ TODO
 $ git checkout x.y.z
 ```
 
-6. Make the docs and generate {{{tester/index.html}}}:
+6. Make the docs and generate `tester/index.html`:
 
 ```
 $ cd pycsw-x.y.z/docs/
