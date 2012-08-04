@@ -190,6 +190,6 @@ $ bzr push lp:~gcpp-kalxas/+junk/pycsw
 * [Mercurial](http://aiolos.survey.ntua.gr/hg/pycsw/)
 
 17. Update http://wiki.gis.com/wiki/index.php/Pycsw
-* release information (for any release)
-* history (for major and minor releases)
-* new features/enhancements
+ * release information (for any release)
+ * history (for major and minor releases)
+ * new features/enhancements
