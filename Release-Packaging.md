@@ -40,17 +40,13 @@ $ git tag -a x.y.z -m 'tagging x.y.z'
 $ git push --tags
 ```
 
-4. Set static svn:externals properties for owslib inclusion
-
-TODO
-
-5. Export the package:
+4. Export the package:
 
 ```
 $ git checkout x.y.z
 ```
 
-6. Make the docs and generate `tester/index.html`:
+5. Make the docs and generate `tester/index.html`:
 
 ```
 $ cd pycsw-x.y.z/docs/
@@ -60,20 +56,20 @@ $ python ./gen_html.py > ./index.html
 $ cd ..
 ```
 
-7. Package the distribution:
+6. Package the distribution:
 ```
 $ tar cf pycsw-x.y.z.tar pycsw-x.y.z
 $ gzip pycsw-x.y.z.tar
 $ zip -r pycsw-x.y.z.zip pycsw-x.y.z
 ```
 
-8. Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/
+7. Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/
 
 ```
 $ scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo/download/pycsw
 ```
 
-9. Refresh docs on public site:
+8. Refresh docs on public site:
 
 ```
 $ cd docs/
@@ -91,18 +87,18 @@ $ mkdir /osgeo/pycsw/pycsw-web/docs/x.y.z
 # use docs/publish.sh command to copy to /osgeo/pycsw/pycsw-web/docs/x.y.z/
 ```
 
-10. Create a release branch if this is major release.
+9. Create a release branch if this is major release.
 
 ```
 $ git tag -a x.y -m 'tagging x.y'
 $ git push --tags
 ```
 
-11. If applicable (for final releases only, not beta or rc releases), update master with the development version to `x.y-dev` in the following files:
+10. If applicable (for final releases only, not beta or rc releases), update master with the development version to `x.y-dev` in the following files:
  * `VERSION.txt`
  * `pycsw/__init__.py:__version__`
 
-12. Email announcement to:
+11. Email announcement to:
 * pycsw-devel
 * OSGeo-discuss
 * slashgeo.org
@@ -147,14 +143,14 @@ http://pycsw.org/
 
 ```
 
-13. Update OSGeo-Live (for final releases only, not beta or rc releases):
+12. Update OSGeo-Live (for final releases only, not beta or rc releases):
 
 * update pycsw files in http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk as appropriate:
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/bin/install_pycsw.sh
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/overview/pycsw_overview.rst (images if required)
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/quickstart/pycsw_quickstart.rst (images if required)
 
-14. Update openSUSE packages (for final releases only, not beta or rc releases):
+13. Update openSUSE packages (for final releases only, not beta or rc releases):
 
 * Login to [Open Build Service](https://build.opensuse.org)
 * Branch the pycsw package from [Application:Geo](https://build.opensuse.org/package/show?package=pycsw&project=Application%3AGeo) repository
@@ -164,7 +160,7 @@ http://pycsw.org/
 * Wait for the build results and make corrections to `etc/dist/opensuse/pycsw.spec` in case of failures or warnings.
 * If successful submit a pull request to [Application:Geo](https://build.opensuse.org/project/show?project=Application%3AGeo)
 
-15. Update Ubuntu packages (for final releases only, not beta or rc releases):
+14. Update Ubuntu packages (for final releases only, not beta or rc releases):
 
 * Login to [Launchpad](http://launchpad.net)
 * Setup your account with OpenPGP and SSH keys in order to be able to sign off your changes.
@@ -186,14 +182,17 @@ $ bzr push lp:~gcpp-kalxas/+junk/pycsw
 ```
 * Wait for package to [build](https://launchpad.net/~gcpp-kalxas/+archive/ppa-tzotsos/+packages) successfully and then contact [UbuntuGIS](https://launchpad.net/~ubuntugis) team to pull the new pycsw packages to official repository.
 
-16. Update Mirrors
+15. Update Mirrors
 
 * [Mercurial](http://aiolos.survey.ntua.gr/hg/pycsw/)
 
-17. Upload to PyPi
-* ```$ python setup.py sdist register upload```
+16. Upload to PyPi
+```
+$ git checkout x.y.z
+$ python setup.py sdist register upload
+```
 
-18. Update http://wiki.gis.com/wiki/index.php/Pycsw
+17. Update http://wiki.gis.com/wiki/index.php/Pycsw
 
 * release information (for any release)
 * history (for major and minor releases)
