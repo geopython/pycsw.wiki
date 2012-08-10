@@ -23,6 +23,7 @@ $ git push origin master
  * `pycsw/__init__.py:__version__`
  * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
  * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
+ * `etc/dist/debian/changelog` <-- only if this is a final release
  * `docs/en/docs/index.rst` <-- only if this is a final release
   * create a new directory on docs x.y.z and add link
 * update `docs/en/download.rst` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
