@@ -112,9 +112,9 @@ $ git push origin x.y
 11.
 Email announcement to:
  * pycsw-devel
- * OSGeo-discuss
- * slashgeo.org
- * freegis-list
+ * OSGeo-discuss <-- only for final releases
+ * slashgeo.org <-- only for final releases
+ * freegis-list <-- only for final releases
  * If applicable (for final releases only, not beta or rc releases), add reference to announcement in `docs/en/announcements.inc`
  * Twitter
 
