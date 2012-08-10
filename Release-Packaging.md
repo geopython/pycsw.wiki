@@ -116,6 +116,7 @@ Email announcement to:
  * slashgeo.org
  * freegis-list
  * If applicable (for final releases only, not beta or rc releases), add reference to announcement in `docs/en/announcements.inc`
+ * Twitter
 
 ### Message Template
 
