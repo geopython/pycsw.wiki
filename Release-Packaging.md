@@ -5,6 +5,10 @@ The following are step by step instructions on how to package a release.
 ### Dependencies
 
 1. Make sure ```requirements.txt``` has the latest stable versions.
+```
+# edit requirements.txt
+$ git commit -m 'update dependency versions'
+$ git push origin master
 
 ### Source Code
 
