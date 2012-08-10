@@ -199,18 +199,13 @@ $ bzr push lp:~gcpp-kalxas/+junk/pycsw
 * Wait for package to [build](https://launchpad.net/~gcpp-kalxas/+archive/ppa-tzotsos/+packages) successfully and then contact [UbuntuGIS](https://launchpad.net/~ubuntugis) team to pull the new pycsw packages to official repository.
 
 15.
-Update Mirrors
-
-* [Mercurial](http://aiolos.survey.ntua.gr/hg/pycsw/)
-
-16.
 Upload to PyPi (for final releases)
 ```
 $ git checkout x.y.z
 $ python setup.py sdist register upload
 ```
 
-17.
+16.
 Update http://wiki.gis.com/wiki/index.php/Pycsw (for final releases)
 
 * release information
