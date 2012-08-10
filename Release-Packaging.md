@@ -39,13 +39,11 @@ $ git checkout x.y
 $ git tag -a x.y.z -m 'tagging x.y.z'
 $ git push --tags
 ```
-
 4. Export the package:
 
 ```
 $ git checkout x.y.z
 ```
-
 5. Make the docs and generate `tester/index.html`:
 
 ```
@@ -55,20 +53,17 @@ $ cd ../tester/
 $ python ./gen_html.py > ./index.html
 $ cd ..
 ```
-
 6. Package the distribution:
 ```
 $ tar cf pycsw-x.y.z.tar pycsw-x.y.z
 $ gzip pycsw-x.y.z.tar
 $ zip -r pycsw-x.y.z.zip pycsw-x.y.z
 ```
-
 7. Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/
 
 ```
 $ scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo/download/pycsw
 ```
-
 8. Refresh docs on public site:
 
 ```
@@ -86,14 +81,12 @@ $ mkdir /osgeo/pycsw/pycsw-web/docs/x.y.z
 
 # use docs/publish.sh command to copy to /osgeo/pycsw/pycsw-web/docs/x.y.z/
 ```
-
 9. Create a release branch if this is major release.
 
 ```
 $ git tag -a x.y -m 'tagging x.y'
 $ git push --tags
 ```
-
 10. If applicable (for final releases only, not beta or rc releases), update master with the development version to `x.y-dev` in the following files:
  * `VERSION.txt`
  * `pycsw/__init__.py:__version__`
@@ -142,7 +135,6 @@ The pycsw developer team.
 http://pycsw.org/
 
 ```
-
 12. Update OSGeo-Live (for final releases only, not beta or rc releases):
 
 * update pycsw files in http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk as appropriate:
