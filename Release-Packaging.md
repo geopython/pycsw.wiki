@@ -204,16 +204,16 @@ Update Mirrors
 * [Mercurial](http://aiolos.survey.ntua.gr/hg/pycsw/)
 
 16.
-Upload to PyPi (only for non-beta/rc releases)
+Upload to PyPi (for final releases)
 ```
 $ git checkout x.y.z
 $ python setup.py sdist register upload
 ```
 
 17.
-Update http://wiki.gis.com/wiki/index.php/Pycsw
+Update http://wiki.gis.com/wiki/index.php/Pycsw (for final releases)
 
-* release information (for any release)
+* release information
 * history (for major and minor releases)
 * new features/enhancements
 
