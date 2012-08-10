@@ -10,6 +10,9 @@ $ vi requirements.txt
 # edit/update
 $ git commit -m 'update dependency versions' requirements.txt
 $ git push origin master
+
+2. Make sure `docs/en/docs/installation.rst`, section "System Requirements", versions align with the above step.
+
 ```
 
 ### Source Code
