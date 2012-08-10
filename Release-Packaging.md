@@ -91,12 +91,13 @@ $ git push --tags
  * `VERSION.txt`
  * `pycsw/__init__.py:__version__`
 
-11. Email announcement to:
-* pycsw-devel
-* OSGeo-discuss
-* slashgeo.org
-* freegis-list
-* If applicable (for final releases only, not beta or rc releases), add reference to announcement in `docs/en/announcements.inc`
+11.
+Email announcement to:
+ * pycsw-devel
+ * OSGeo-discuss
+ * slashgeo.org
+ * freegis-list
+ * If applicable (for final releases only, not beta or rc releases), add reference to announcement in `docs/en/announcements.inc`
 
 ### Message Template
 
@@ -135,14 +136,17 @@ The pycsw developer team.
 http://pycsw.org/
 
 ```
-12. Update OSGeo-Live (for final releases only, not beta or rc releases):
+
+12.
+Update OSGeo-Live (for final releases only, not beta or rc releases):
 
 * update pycsw files in http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk as appropriate:
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/bin/install_pycsw.sh
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/overview/pycsw_overview.rst (images if required)
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/quickstart/pycsw_quickstart.rst (images if required)
 
-13. Update openSUSE packages (for final releases only, not beta or rc releases):
+13.
+Update openSUSE packages (for final releases only, not beta or rc releases):
 
 * Login to [Open Build Service](https://build.opensuse.org)
 * Branch the pycsw package from [Application:Geo](https://build.opensuse.org/package/show?package=pycsw&project=Application%3AGeo) repository
@@ -152,7 +156,8 @@ http://pycsw.org/
 * Wait for the build results and make corrections to `etc/dist/opensuse/pycsw.spec` in case of failures or warnings.
 * If successful submit a pull request to [Application:Geo](https://build.opensuse.org/project/show?project=Application%3AGeo)
 
-14. Update Ubuntu packages (for final releases only, not beta or rc releases):
+14.
+Update Ubuntu packages (for final releases only, not beta or rc releases):
 
 * Login to [Launchpad](http://launchpad.net)
 * Setup your account with OpenPGP and SSH keys in order to be able to sign off your changes.
@@ -174,17 +179,20 @@ $ bzr push lp:~gcpp-kalxas/+junk/pycsw
 ```
 * Wait for package to [build](https://launchpad.net/~gcpp-kalxas/+archive/ppa-tzotsos/+packages) successfully and then contact [UbuntuGIS](https://launchpad.net/~ubuntugis) team to pull the new pycsw packages to official repository.
 
-15. Update Mirrors
+15.
+Update Mirrors
 
 * [Mercurial](http://aiolos.survey.ntua.gr/hg/pycsw/)
 
-16. Upload to PyPi (only for non-beta/rc releases)
+16.
+Upload to PyPi (only for non-beta/rc releases)
 ```
 $ git checkout x.y.z
 $ python setup.py sdist register upload
 ```
 
-17. Update http://wiki.gis.com/wiki/index.php/Pycsw
+17.
+Update http://wiki.gis.com/wiki/index.php/Pycsw
 
 * release information (for any release)
 * history (for major and minor releases)
