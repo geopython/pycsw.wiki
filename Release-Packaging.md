@@ -102,8 +102,8 @@ $ mkdir /osgeo/pycsw/pycsw-web/docs/x.y.z
 9. Create a release branch if this is major release.
 
 ```
-$ git tag -a x.y -m 'tagging x.y'
-$ git push --tags
+$ git branch x.y
+$ git push origin x.y
 ```
 10. If applicable (for final releases only, not beta or rc releases), update master with the development version to `x.y-dev` in the following files:
  * `VERSION.txt`
