@@ -186,7 +186,7 @@ $ bzr push lp:~gcpp-kalxas/+junk/pycsw
 
 * [Mercurial](http://aiolos.survey.ntua.gr/hg/pycsw/)
 
-16. Upload to PyPi
+16. Upload to PyPi (only for non-beta/rc releases)
 ```
 $ git checkout x.y.z
 $ python setup.py sdist register upload
