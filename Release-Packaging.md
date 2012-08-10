@@ -85,7 +85,7 @@ $ scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo
 8. Refresh docs on public site:
 
 ```
-$ cd docs/
+$ cd /tmp/pycsw-x.y.z/docs/
 $ make clean && make html
 $ ./publish.sh
 ```
