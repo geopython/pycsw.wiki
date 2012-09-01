@@ -202,7 +202,7 @@ $ bzr push lp:~gcpp-kalxas/+junk/pycsw
 Upload to PyPi (for final releases)
 ```
 $ git checkout x.y.z
-$ python setup.py sdist register upload
+$ python setup.py sdist upload
 ```
 
 16.
