@@ -98,6 +98,7 @@ $ ssh $OSGEO_USERID@projects.osgeo.osuosl.org
 $ mkdir /osgeo/pycsw/pycsw-web/docs/x.y.z
 
 # use docs/publish.sh command to copy to /osgeo/pycsw/pycsw-web/docs/x.y.z/
+$ scp -r build/html/en/* $USERID@projects.osgeo.osuosl.org:/osgeo/pycsw/pycsw-web/docs/x.y.z
 ```
 9. Create a release branch if this is major release.
 
