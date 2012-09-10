@@ -120,6 +120,7 @@ Email announcement to:
  * freegis-list <-- only for final releases
  * If applicable (for final releases only, not beta or rc releases), add reference to announcement in `docs/en/announcements.inc`
  * Twitter
+ * Google+
 
 ### Message Template
 
