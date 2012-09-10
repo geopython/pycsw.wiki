@@ -110,6 +110,8 @@ $ git push origin x.y
  * `VERSION.txt`
  * `pycsw/__init__.py:__version__`
 
+...and then `git push origin master`
+
 11.
 Email announcement to:
  * pycsw-devel
