@@ -1,5 +1,5 @@
-|Name                           |Published  | URL                                                                                                   |
-|-------------------------------|-----------|-------------------------------------------------------------------------------------------------------|
-|INSIDE Idaho Geospatial Catalog|2012-03-25 |http://insideidaho.org/ogccsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities         |
-|pycsw main demo (trunk         |2011-09-01 |http://aiolos.survey.ntua.gr/pycsw_dev/csw.py?service=CSW&version=2.0.2&request=GetCapabilities|
-
+|Name                              |Published | URL                                                                                                 |
+|----------------------------------|----------|-----------------------------------------------------------------------------------------------------|
+|INSIDE Idaho Geospatial Catalog   |2012-03-25|http://insideidaho.org/ogccsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities               |
+|SIB-ESS-C MODIS Metadata Catalogue|2012-09-10|http://artemis.geogr.uni-jena.de/pycsw/csw-modis.py?service=CSW&version=2.0.2&request=GetCapabilities|
+|pycsw demo server                 |2012-09-06|http://demo.pycsw.org/                                                                               |
