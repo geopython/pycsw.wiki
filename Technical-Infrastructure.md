@@ -44,7 +44,7 @@ Contact: http://geopython.github.com/pycsw
 
 ## Continuous Integration
 
-http://travis-ci.org/#!/tomkralidis/pycsw
+http://travis-ci.org/#!/geopython/pycsw
 
 Contact: @tomkralidis
 
