@@ -65,11 +65,8 @@ $ cd /tmp/pycsw-x.y.z/
 5. Make the docs and generate `tester/index.html`:
 
 ```
-$ docs/
-$ make clean && make html
-$ cd ../tester/
-$ python ./gen_html.py > ./index.html
-$ cd ..
+$ paver make_docs
+$ paver gen_tests_html
 ```
 6. Package the distribution:
 ```
