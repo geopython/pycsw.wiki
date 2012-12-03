@@ -1,40 +1,4 @@
-## Integrating pycsw and GeoNode
-
-Features of CSW used by GeoNode
-
- * Creating and updating CSW records.
- * Searching in free form, a set of words in any field.
- * Searching by bounding box.
- * Support for TC/211 metadata format.
-
-### pycsw notes 
-
-(including review of https://github.com/GFDRR/geonode/commit/4e8bc00202e5fd4dcc427156564ee46da87a9588)
-* http://pycsw.org/
-* supports transactions (Insert/Update/Delete) and Harvest
- * must be enabled; (list of) IP restricted access
-* supports federated search
-* supports ISO (must be enabled)
- * support INSPIRE (must be enabled)
-* passes 103/103 OGC CITE tests
-* search support
- * full text (csw:AnyText)
- * spatial and aspatial (http://pycsw.org/docs/introduction.html#supported-filters)
-* repository
- * supports sqlite3, mysql and postgresql
-  * postgresql setup requires setting up plpythonu functions (https://sourceforge.net/apps/trac/pycsw/browser/trunk/sbin/setup_db.py#L87)
- * data model
-  * data model loosely based on ISO 19115, full model can be seen at https://sourceforge.net/apps/trac/pycsw/browser/trunk/sbin/setup_db.py#L75
-  * django integration: this would need to investigated/implemented.  pycsw repository is self contained, gets setup with https://sourceforge.net/apps/trac/pycsw/browser/trunk/sbin/setup_db.py.  Underlying transaction operations via sqlalchemy can be reviewed at https://sourceforge.net/apps/trac/pycsw/browser/trunk/server/repository.py
-* privileges/groups/roles
- * pycsw has no implementation of this.  CSW, by nature, leaves this to the implementation.  By default, everything published to pycsw is published to all
- * UUIDs are required for Transaction Insert'ed records.  We could extend by assigning a server generated UUID
-
-The most pertinent change would be django integration.  This would affect how the repository is setup and how it is interacted with.  Options:
-* create a django based pycsw plugin
- * have a configuration option in pycsw to signal django based interaction
- * update CRUD functions to be django based if requested (```repository_model=internal|django|geonode```)
-* if most of the interaction is CSW request based, then just create db in ```django-site/settings.py```, and ref db connection from pycsw configuration.  pycsw would still use sqlalchemy as the ORM/API.  Abstraction would be required between data model specifics (column names).
+## pycsw and GeoNode Integration Notes
 
 ## Metadata Links
 
