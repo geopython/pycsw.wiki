@@ -46,7 +46,7 @@ set `repository.database` to `data/cite/records.db`.
 * Click "Start a New Test Session"
 * Enter the full GetCapabiilties URL (i.e. http://host/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities)
 
+At this point the OGC CITE tests will execute and results for the session will be returned.
+
 ## Demo Server
 * The demo server at http://demo.pycsw.org/cite/csw?service=CSW&version=2.0.2&request=GetCapabilities is configured with the CITE CSW test data.  You can use the demo server against CITE for checking against latest master in Git.
- 
-At this point the OGC CITE tests will execute and results for the session will be returned.
