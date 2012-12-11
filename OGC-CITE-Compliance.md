@@ -2,9 +2,8 @@
 * TEAM Engine: http://cite.opengeospatial.org/teamengine/
 
 ## OGC CSW 2.0.2 
-* http://cite.opengeospatial.org/test_engine/csw/2.0.2
-* Test suite: http://cite.opengeospatial.org/teamengine/csw-2.0.2-r2/
-* Test datasets: http://cite.opengeospatial.org/teamengine/csw-2.0.2-r2/data-csw-2.0.2.zip
+* Test suite: http://cite.opengeospatial.org/test_engine/csw/2.0.2
+* Test data: http://cite.opengeospatial.org/files/data-csw-2.0.2.zip
 
 ## Testing Status
 
@@ -28,13 +27,13 @@
 |2011-10-15|tomkralidis|s00004      |r344         |103   |0      |0   |db=PostgreSQL, os=Debian Squeeze                             |
 |2012-01-13|tomkralidis|s00004      |r396         |103   |0      |0   |db=SQLite3, os=Ubuntu 10                                     |
 |2012-03-27|tomkralidis|s00004      |r475         |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
+|2012-12-11|tomkralidis|s00013      |master       |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
  
 ## To run your own CITE Test
 
 * you must ensure that pycsw is running with the CITE test data.  pycsw comes shipped with an SQLite database of the CSW test data in `data/cite/records.db`.  In `default.cfg`, 
 set `repository.database` to `data/cite/records.db`.
- * ensure that Atom support is not enabled (the OGC CITE tests provide the Atom namespace as a value which should return error, but pycsw supports Atom as valid if enabled.  Thi
-s should get fixed in the CITE tests
+ * ensure that Atom support is not enabled (the OGC CITE tests provide the Atom namespace as a value which should return error, but pycsw supports Atom as valid if enabled.  This should get fixed in the CITE tests
 * go to http://cite.opengeospatial.org/teamengine/
 * Click "Start Testing"
 * You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
@@ -43,8 +42,11 @@ s should get fixed in the CITE tests
  * Organization: OGC
  * Standard: CSW
  * Version: 2.0.2
- * Test Suite Rev: !r2
+ * Test Suite Rev: r3
 * Click "Start a New Test Session"
-* Enter the full GetCapabiilties URL (i.e. http://host/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities
+* Enter the full GetCapabiilties URL (i.e. http://host/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities)
+
+## Demo Server
+* The demo server at http://demo.pycsw.org/cite/csw?service=CSW&version=2.0.2&request=GetCapabilities is configured with the CITE CSW test data.  You can use the demo server against CITE for checking against latest master in Git.
  
 At this point the OGC CITE tests will execute and results for the session will be returned.
