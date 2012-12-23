@@ -90,3 +90,9 @@ Contact: @tomkralidis
 http://wiki.gis.com/wiki/index.php/Pycsw
 
 Contact: @tomkralidis
+
+## OGC Implementing Products
+
+http://www.opengeospatial.org/resource/products/details/?pid=1104
+
+Contact: @kalxas
