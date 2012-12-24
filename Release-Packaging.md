@@ -2,17 +2,6 @@ The following are step by step instructions on how to package a release.
 
 ## Building the Release Packages
 
-### Dependencies
-
-1. Make sure ```requirements.txt``` has the latest stable versions.
-```
-$ vi requirements.txt
-# edit/update
-# test
-$ git commit -m 'update dependency versions' requirements.txt
-$ git push origin master
-```
-
 ### Source Code
 
 1. Make sure the source builds and works locally, and the docs build with no errors
