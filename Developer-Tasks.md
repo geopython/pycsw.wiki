@@ -17,7 +17,7 @@ Build sphinx docs from scratch:
 
 Publish dev docs to production:
 
-`$ paver refresh_docs` -u OSGEO_USERNAME
+`$ paver refresh_docs -u OSGEO_USERNAME`
 
 Generate tests/index.html for online testing:
 
