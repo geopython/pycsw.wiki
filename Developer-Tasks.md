@@ -3,7 +3,7 @@ pycsw uses [Paver](https://paver.github.com) to automate various tasks for devel
 ```
 $ virtualenv venv && cd $_
 $ . ./bin/activate
-$ git clone git@github.com:/geopython/pycsw.git && cd pycsw/
+$ git clone git@github.com:/geopython/pycsw.git && cd $_
 $ pip install -e .
 $ pip install -r requirements.txt
 $ paver --help
