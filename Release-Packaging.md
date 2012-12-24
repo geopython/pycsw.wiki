@@ -5,7 +5,7 @@ The following are step by step instructions on how to package a release.
 ### Source Code
 
 1. Make sure the source builds and works locally, and the docs build with no errors
-2. Make sure the source passes all OGC CITE tests (see [[OGC-CITE-Compliance]] for instructions) and unit tests (`cd tester && python run_tests.py http://localhost/pycsw/csw.py`)
+2. Make sure the source passes all OGC CITE tests (see [[OGC-CITE-Compliance]] for instructions) and unit tests (`paver test`)
 3. Create a release tag against master:
 
 * update trunk with `x.y.z` in the following files:
