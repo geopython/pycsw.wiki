@@ -8,13 +8,8 @@ The following are step by step instructions on how to package a release.
 ```
 $ vi requirements.txt
 # edit/update
+# test
 $ git commit -m 'update dependency versions' requirements.txt
-$ git push origin master
-
-2. Make sure `docs/en/docs/installation.rst`, section "System Requirements", versions align with the above step.
-$ vi docs/en/docs/installation.rst
-# edit/update
-$ git commit -m 'update dependency versions in docs' docs/en/docs/installation.rst
 $ git push origin master
 ```
 
