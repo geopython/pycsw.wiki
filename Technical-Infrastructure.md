@@ -26,7 +26,7 @@ Contact: @tomkralidis
 
 ## Demos
 
- * http://demo.pycsw.org/ (runs http://github.com/geopython/demo.pycsw.org) via [OSGeo Adhoc VM](http://wiki.osgeo.org/wiki/AdhocVM) (`adhoc.osgeo.osuosl.org:/`)
+ * http://demo.pycsw.org/ (runs http://github.com/geopython/demo.pycsw.org) via [OSGeo Adhoc VM](http://wiki.osgeo.org/wiki/AdhocVM) (`adhoc.osgeo.osuosl.org:/osgeo/demo.pycsw.org`)
 
 Contact: @kalxas, @tomkralidis
 
