@@ -91,8 +91,10 @@ http://wiki.gis.com/wiki/index.php/Pycsw
 
 Contact: @tomkralidis
 
-## OGC Implementing Products
-
+## OGC
+### Compliance
 http://www.opengeospatial.org/resource/products/details/?pid=1104
+### Reference Implementation
+http://cite.opengeospatial.org/reference
 
 Contact: @kalxas
