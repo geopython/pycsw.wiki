@@ -1,5 +1,6 @@
 |Name                                  | URL                                                                                                    |
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|
+|Open Data Durham                      |http://opendatadurham.org/catalog/csw?service=CSW&version=2.0.2&request=GetCapabilities                 |
 |Secretariat of the Pacific Community  |http://geonode.sopac.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                |
 |INSIDE Idaho Geospatial Catalog       |http://insideidaho.org/ogccsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities                  |
 |OGC Climatology-Hydrology Information Sharing Pilot|http://107.22.84.193/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities        |
