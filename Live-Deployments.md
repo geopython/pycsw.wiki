@@ -7,6 +7,7 @@
 |SDI for Syria Crisis Assessment       |http://geonode.jrc.ec.europa.eu/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities         |
 |SIB-ESS-C MODIS Metadata Catalogue    |http://artemis.geogr.uni-jena.de/pycsw/csw-modis.py?service=CSW&version=2.0.2&request=GetCapabilities   |
 |SIB-ESS-C Projects Metadata Catalogue |http://artemis.geogr.uni-jena.de/pycsw/csw-projects.py?service=CSW&version=2.0.2&request=GetCapabilities|
+|Provincia de Teramo                   |http://mappe.provincia.teramo.it/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities        |
 |Columbia Sala de Situación Humanitaria|http://geonode.openstreetmap.co/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities         |
 |Open San Diego                        |http://maps.opensandiego.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities            |
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |
