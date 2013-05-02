@@ -7,7 +7,7 @@
   <xsl:output method="xml" indent="yes" encoding="UTF-8" omit-xml-declaration="yes"/>
   <xsl:template match="/">
     <xsl:element name="csw:GetRecords" use-attribute-sets="GetRecordsAttributes" xmlns:csw="http://www.opengis.net/cat/csw/2.0.2" xmlns:ogc="http://www.opengis.net/ogc" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:gml="http://www.opengis.net/gml" xmlns:fgdc="http://www.opengis.net/cat/csw/csdgm">
-      <csw:Query typeNames="fgdc:metadata">
+      <csw:Query typeNames="csw:Record">
         <csw:ElementSetName>full</csw:ElementSetName>
         <csw:Constraint version="1.0.0">
           <ogc:Filter>
@@ -26,7 +26,7 @@
   <xsl:template match="/GetRecords/KeyWord" xmlns:ogc="http://www.opengis.net/ogc">
     <xsl:if test="normalize-space(.)!=''">
       <ogc:PropertyIsLike wildCard="*" escapeChar="\" singleChar=".">
-        <ogc:PropertyName>fgdc:AnyText</ogc:PropertyName>
+        <ogc:PropertyName>csw:AnyText</ogc:PropertyName>
         <ogc:Literal>*<xsl:value-of select="."/>*</ogc:Literal>
       </ogc:PropertyIsLike>
     </xsl:if>
@@ -34,7 +34,7 @@
   <xsl:template match="/GetRecords/LiveDataMap" xmlns:ogc="http://www.opengis.net/ogc">
     <xsl:if test="translate(normalize-space(./text()),'true', 'TRUE') ='TRUE'">
       <ogc:PropertyIsEqualTo>
-        <ogc:PropertyName>fgdc:Format</ogc:PropertyName>
+        <ogc:PropertyName>dc:format</ogc:PropertyName>
         <ogc:Literal>liveData</ogc:Literal>
       </ogc:PropertyIsEqualTo>
     </xsl:if>
@@ -44,7 +44,7 @@
       <xsl:when test="/GetRecords/Envelope">
         <xsl:if test="/GetRecords/Envelope/MinX and /GetRecords/Envelope/MinY and /GetRecords/Envelope/MaxX and /GetRecords/Envelope/MaxY">
           <ogc:BBOX xmlns:gml="http://www.opengis.net/gml">
-            <ogc:PropertyName>fgdc:Envelope</ogc:PropertyName>
+            <ogc:PropertyName>ows:BoundingBox</ogc:PropertyName>
               <gml:Envelope>
                 <gml:lowerCorner><xsl:value-of select="/GetRecords/Envelope/MinY"/><xsl:text> </xsl:text><xsl:value-of select="/GetRecords/Envelope/MinX"/></gml:lowerCorner>
                 <gml:upperCorner><xsl:value-of select="/GetRecords/Envelope/MaxY"/><xsl:text> </xsl:text><xsl:value-of select="/GetRecords/Envelope/MaxX"/></gml:upperCorner>
@@ -54,7 +54,7 @@
       </xsl:when>
       <xsl:otherwise>
           <ogc:BBOX xmlns:gml="http://www.opengis.net/gml">
-            <ogc:PropertyName>fgdc:Envelope</ogc:PropertyName>
+            <ogc:PropertyName>ows:BoundingBox</ogc:PropertyName>
               <gml:Envelope>
                 <gml:lowerCorner><xsl:text>-90 -180</xsl:text></gml:lowerCorner>
                 <gml:upperCorner><xsl:text>90 180</xsl:text></gml:upperCorner>
@@ -66,13 +66,13 @@
   <xsl:template name="tmpltDate" xmlns:ogc="http://www.opengis.net/ogc">
     <xsl:if test="string-length(normalize-space(/GetRecords/FromDate/text())) > 0">
       <ogc:PropertyIsGreaterThanOrEqualTo>
-        <ogc:PropertyName>fgdc:Modified</ogc:PropertyName>
+        <ogc:PropertyName>dct:modified</ogc:PropertyName>
         <ogc:Literal><xsl:value-of select="normalize-space(/GetRecords/FromDate/text())"/></ogc:Literal>
       </ogc:PropertyIsGreaterThanOrEqualTo>
     </xsl:if>
     <xsl:if test="string-length(normalize-space(/GetRecords/ToDate/text())) > 0">
       <ogc:PropertyIsLessThanOrEqualTo>
-        <ogc:PropertyName>fgdc:Modified</ogc:PropertyName>
+        <ogc:PropertyName>dct:modified</ogc:PropertyName>
         <ogc:Literal><xsl:value-of select="normalize-space(/GetRecords/ToDate/text())"/></ogc:Literal>
       </ogc:PropertyIsLessThanOrEqualTo>
     </xsl:if>
