@@ -1,5 +1,6 @@
 |Name                                  | URL                                                                                                    |
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|
+|USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities           |
 |Open Data Durham                      |http://opendatadurham.org/catalog/csw?service=CSW&version=2.0.2&request=GetCapabilities                 |
 |Secretariat of the Pacific Community  |http://geonode.sopac.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                |
 |Collaborative Research Centre 806 Database|http://sfb806ckan.geographie.uni-koeln.de/csw?service=CSW&version=2.0.2&request=GetCapabilities     |
