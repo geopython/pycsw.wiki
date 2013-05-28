@@ -61,6 +61,12 @@ http://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo.
 
 Contact: @kalxas, @tomkralidis
 
+## Nabble forum
+
+http://osgeo-org.1560.x6.nabble.com/pycsw-devel-f5055821.html vis OSGeo forum.
+
+Contact: @jsanz
+
 ## IRC
 
 Channel irc://irc.freenode.net/#pycsw
