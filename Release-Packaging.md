@@ -49,7 +49,7 @@ $ cd /tmp/pycsw-x.y.z/
 5. Make the docs and generate `tester/index.html`:
 
 ```
-$ paver make_docs
+$ paver refresh_docs
 $ paver gen_tests_html
 ```
 6. Package the distribution:
