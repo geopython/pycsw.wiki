@@ -8,7 +8,7 @@ The following are step by step instructions on how to package a release.
 2. Make sure the source passes all OGC CITE tests (see [[OGC-CITE-Compliance]] for instructions) and unit tests (`paver test`)
 3. Create a release tag against master:
 
-* update trunk with `x.y.z` in the following files:
+* update desired branch with `x.y.z` in the following files:
  * `VERSION.txt`
  * `pycsw/__init__.py:__version__`
  * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
@@ -21,7 +21,7 @@ The following are step by step instructions on how to package a release.
 
 ```
 $ git commit -am 'update release version'
-$ git push origin master
+$ git push origin master # or branch if releasing from a branch
 ```
 
 Release tags are in the format `x.y.z`
