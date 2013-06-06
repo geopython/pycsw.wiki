@@ -43,7 +43,7 @@ $ git push --tags
 4. Export the package:
 
 ```
-$ git archive --format=tar --prefix=pycsw-x.y.z x.y.z | (cd /tmp/ && tar xf -)
+$ git archive --format=tar --prefix=pycsw-x.y.z/ x.y.z | (cd /tmp/ && tar xf -)
 $ cd /tmp/pycsw-x.y.z/
 ```
 5. Make the docs and generate `tester/index.html`:
