@@ -9,25 +9,26 @@
 
 |Date      |Tester     |CITE Session|pycsw version|Passed|Warning|Fail|Comments                                                     |
 |----------|-----------|------------|-------------|------|-------|----|-------------------------------------------------------------|
-|2011-02-17|tomkralidis|s00001      |r23          |103   |0      |0   |                                                             |
-|2011-03-07|tomkralidis|s00001      |r60          |99    |0      |4   |NULL value error [Solved](http://lists.opengeospatial.org/pipermail/cite-forum/2011-March/000446.html)                                  |
-|2011-03-10|tomkralidis|s00001      |r75          |103   |0      |0   |                                                             |
-|2011-04-08|tomkralidis|s00001      |r147         |103   |0      |0   |                                                             |
-|2011-04-19|tomkralidis|s00001      |r205         |103   |0      |0   |                                                             |
-|2011-05-06|tomkralidis|s00003      |r249         |103   |0      |0   |                                                             |
-|2011-05-19|tomkralidis|s00003      |r261         |103   |0      |0   |                                                             |
-|2011-06-01|tomkralidis|s00003      |r268         |103   |0      |0   |db=SQLite3,os=Fedora 14                                      |
-|2011-06-01|tomkralidis|s00004      |r268         |98    |0      |5   |db=PostgreSQL TODO: character encoding issues (fixed in r276)|
+|2013-06-11|tomkralidis|s0005       |master       |102   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
+|2012-12-11|tomkralidis|s00013      |master       |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
+|2012-03-27|tomkralidis|s00004      |r475         |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
+|2012-01-13|tomkralidis|s00004      |r396         |103   |0      |0   |db=SQLite3, os=Ubuntu 10                                     |
+|2011-10-15|tomkralidis|s00004      |r344         |103   |0      |0   |db=PostgreSQL, os=Debian Squeeze                             |
+|2011-10-15|tomkralidis|s00003      |r344         |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
+|2011-09-02|tomkralidis|s00003      |r310         |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
+|2011-08-19|tomkralidis|s00004      |r309         |103   |0      |0   |db=PostgreSQL,os=Fedora 14                                   |
+|2011-08-19|tomkralidis|s00003      |r309         |103   |0      |0   |db=SQLite3,os=Fedora 14                                      |
 |2011-06-07|tomkralidis|s00003      |r276         |103   |0      |0   |db=SQLite3,os=Fedora 14                                      |
 |2011-06-07|tomkralidis|s00004      |r276         |103   |0      |0   |db=PostgreSQL,os=Fedora 14                                   |
-|2011-08-19|tomkralidis|s00003      |r309         |103   |0      |0   |db=SQLite3,os=Fedora 14                                      |
-|2011-08-19|tomkralidis|s00004      |r309         |103   |0      |0   |db=PostgreSQL,os=Fedora 14                                   |
-|2011-09-02|tomkralidis|s00003      |r310         |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
-|2011-10-15|tomkralidis|s00003      |r344         |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
-|2011-10-15|tomkralidis|s00004      |r344         |103   |0      |0   |db=PostgreSQL, os=Debian Squeeze                             |
-|2012-01-13|tomkralidis|s00004      |r396         |103   |0      |0   |db=SQLite3, os=Ubuntu 10                                     |
-|2012-03-27|tomkralidis|s00004      |r475         |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
-|2012-12-11|tomkralidis|s00013      |master       |103   |0      |0   |db=SQLite3, os=Debian Squeeze                                |
+|2011-06-01|tomkralidis|s00004      |r268         |98    |0      |5   |db=PostgreSQL TODO: character encoding issues (fixed in r276)|
+|2011-06-01|tomkralidis|s00003      |r268         |103   |0      |0   |db=SQLite3,os=Fedora 14                                      |
+|2011-05-19|tomkralidis|s00003      |r261         |103   |0      |0   |                                                             |
+|2011-05-06|tomkralidis|s00003      |r249         |103   |0      |0   |                                                             |
+|2011-04-19|tomkralidis|s00001      |r205         |103   |0      |0   |                                                             |
+|2011-04-08|tomkralidis|s00001      |r147         |103   |0      |0   |                                                             |
+|2011-03-10|tomkralidis|s00001      |r75          |103   |0      |0   |                                                             |
+|2011-03-07|tomkralidis|s00001      |r60          |99    |0      |4   |NULL value error [Solved](http://lists.opengeospatial.org/pipermail/cite-forum/2011-March/000446.html)                                  |
+|2011-02-17|tomkralidis|s00001      |r23          |103   |0      |0   |                                                             |
  
 ## To run your own CITE Test
 
