@@ -91,6 +91,11 @@ $ git push origin x.y
 ...and then `git push origin master`
 
 11.
+
+If major release:
+ * create ```docs/en/development/announce/x.y.z.rst``` and paste release announcement
+ * add link to ```docs/en/development/announce/index.rst``` ToC
+
 Email announcement to:
  * pycsw-devel
  * OSGeo-discuss <-- only for final releases
