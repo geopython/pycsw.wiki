@@ -1,6 +1,7 @@
 |Name                                  | URL                                                                                                    |Location
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities           |43.097217,-89.504288|
+|Dominode.net                          |http://dominode.net/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |15.36895,-61.391602|
 |Open Data Durham                      |http://opendatadurham.org/catalog/csw?service=CSW&version=2.0.2&request=GetCapabilities                 |35.994033,-78.898619|
 |Secretariat of the Pacific Community  |http://geonode.sopac.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                |-18.141600,178.4419|
 |Collaborative Research Centre 806 Database|http://sfb806ckan.geographie.uni-koeln.de/csw?service=CSW&version=2.0.2&request=GetCapabilities     |50.937531,6.960279|
