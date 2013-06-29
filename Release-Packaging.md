@@ -165,25 +165,39 @@ Update openSUSE packages (for final releases only, not beta or rc releases):
 14.
 Update Ubuntu packages (for final releases only, not beta or rc releases):
 
-* Login to [Launchpad](http://launchpad.net)
+* Install packaging tools:
+```
+$ sudo apt-get install devscripts build-essential fakeroot debhelper gnupg pbuilder dh-make
+```
+* Create account and login to [Launchpad](http://launchpad.net)
 * Setup your account with OpenPGP and SSH keys in order to be able to sign off your changes.
+* Download the latest source, rename (as per Debian rules) and unpack:
+```
+$ wget http://download.osgeo.org/pycsw/pycsw-1.6.0.tar.gz
+$ mv pycsw-1.6.0.tar.gz pycsw_1.6.0.orig.tar.gz
+$ tar zxvf pycsw_1.6.0.orig.tar.gz
+```
 * Update the debian installation files in `etc/dist/debian` using your name and e-mail address as published in OpenPGP key above or the packaging will fail.
-* Install [Bazaar](http://bazaar.canonical.com/en) to your local operating system
-* Checkout pycsw package code from Launchpad:
-
+* Move debian folder to top level:
 ```
-$ bzr branch lp:~gcpp-kalxas/+junk/pycsw
+cd pycsw-1.6.0
+mv etc/dist/debian ./
 ```
-* Move source code from latest `pycsw-x.y.z.tar.gz` to appropriate folders in Bazaar.
-* Commit the changes:
+* Execute debuild to create the package and sign off the .changes and .dsc files
 ```
-$ bzr commit -m "comment"
+$ debuild -S
 ```
-* Push changes to Launchpad repository:
+* Build locally to make sure everything works before publishing the package (optional but recommended):
 ```
-$ bzr push lp:~gcpp-kalxas/+junk/pycsw
+$ cd ..
+$ sudo pbuilder --build pycsw_1.6.0-0.dsc
 ```
-* Wait for package to [build](https://launchpad.net/~gcpp-kalxas/+archive/ppa-tzotsos/+packages) successfully and then contact [UbuntuGIS](https://launchpad.net/~ubuntugis) team to pull the new pycsw packages to official repository.
+* Upload the sources to Launchpad with:
+```
+$ dput ppa:pycsw/devel pycsw_1.6.0-0.changes
+```
+* Wait for package to [build](https://launchpad.net/~pycsw/+archive/devel/+packages) successfully
+* After testing the created deb files, contact [UbuntuGIS](https://launchpad.net/~ubuntugis) team to pull the new pycsw packages to official repository.
 
 15.
 Upload to PyPi (for final releases)
