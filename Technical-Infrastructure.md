@@ -85,6 +85,12 @@ http://cia.vc/stats/project/pycsw.  IRC bot set to relay commit information via 
 
 Contact: @tomkralidis
 
+## Launchpad.net Packaging / PPA
+
+https://launchpad.net/~pycsw
+
+Contact: @kalxas
+
 ## Ohloh.net
 
 http://www.ohloh.net/p/pycsw
