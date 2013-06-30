@@ -85,6 +85,12 @@ http://cia.vc/stats/project/pycsw.  IRC bot set to relay commit information via 
 
 Contact: @tomkralidis
 
+## Open Build Service Packaging / OBS
+
+https://build.opensuse.org/project/show?project=home%3Apycsw
+
+Contact: @kalxas
+
 ## Launchpad.net Packaging / PPA
 
 https://launchpad.net/~pycsw
