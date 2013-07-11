@@ -1,4 +1,3 @@
-
 **NOTE: please edit this in edit mode 'reStructuredText'.  This will make things easy to port to the codebase (sphinx) docs in git**
 
 Document Status
@@ -27,10 +26,10 @@ General
 -------
 
 Has the project been approved for incubation by the OSGeo board?
-    Yes / No - presumably yes. 
+    Yes (http://lists.osgeo.org/pipermail/incubator/2013-March/002167.html).
 
 Has an Incubation Mentor been assigned to the project?
-    Indicate assigned committee member acting as mentor.
+    Yes (`Jeff McKenna <http://wiki.osgeo.org/wiki/User:Jmckenna>`_).
 
 Infrastructure Transition
 -------------------------
@@ -38,19 +37,21 @@ Infrastructure Transition
 Note, for each of the following it isn't necessary to move to foundation infrastructure, but if you aren't a reason should be provided.
 
 Has the projectname.osgeo.org domain been populated with the projects web presence?
-    If not why, and has the project page got a prominent link to the real home?
+    A direct link to http://pycsw.org/ is used from the main OSGeo.org home page.
+
+    This website has long been associated with the pycsw project.
 
 Is the OSGeo bug tracker being used for the project?
-    If not, why?
+    No, `issues <https://github.com/geopython/pycsw/issues>`_ are hosted on GitHub, which allow reference to / from source code.
 
 Is the OSGeo mailing list manager (http://lists.osgeo.org/) being used for the project?
-    If not, why?
+    Yes (http://lists.osgeo.org/mailman/listinfo/pycsw-devel).
 
 Is the OSGeo SVN being used for the project?
-    If not, why?
+    No, pycsw uses Git/GitHub (https://github.com/geopython/pycsw) for scm, wiki and issues as part of modernization.
 
 Are binary and source downloads available from http://download.osgeo.org ?
-    If not, why?
+    Yes (http://download.osgeo.org/pycsw/)
 
 Community Functioning
 ---------------------
