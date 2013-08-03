@@ -14,8 +14,8 @@ The following are step by step instructions on how to package a release.
  * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
  * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
  * `etc/dist/debian/changelog` <-- only if this is a final release
- * `docs/en/docs/index.rst` <-- only if this is a final release
-* update `docs/en/download.rst` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
+ * `docs/source/docs/index.rst` <-- only if this is a final release
+* update `docs/source/download.rst` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
 * commit the above updates:
 
 ```
@@ -76,7 +76,7 @@ $ ssh $OSGEO_USERID@pycsw.org
 $ mkdir /osgeo/pycsw/pycsw-web/docs/x.y.z
 
 # use docs/publish.sh command to copy to /osgeo/pycsw/pycsw-web/docs/x.y.z/
-$ scp -r build/html/en/* $USERID@pycsw.org:/osgeo/pycsw/pycsw-web/docs/x.y.z
+$ scp -r build/html/source/* $USERID@pycsw.org:/osgeo/pycsw/pycsw-web/docs/x.y.z
 ```
 9. Create a release branch if this is major release.
 
@@ -93,8 +93,8 @@ $ git push origin x.y
 11.
 
 If major release:
- * create ```docs/en/development/announce/x.y.z.rst``` and paste release announcement
- * add link to ```docs/en/development/announce/index.rst``` ToC
+ * create ```docs/source/development/announce/x.y.z.rst``` and paste release announcement
+ * add link to ```docs/source/development/announce/index.rst``` ToC
 
 Email announcement to:
  * pycsw-devel
