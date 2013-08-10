@@ -1,6 +1,7 @@
 |Name                                  | URL                                                                                                    |Location
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities           |43.097217,-89.504288|
+|UNESCO SIPLAN Venezia e la sua laguna |http://siplan.veniceandlagoon.org/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW       |45.440847,12.315515|
 |Dominode.net                          |http://dominode.net/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |15.36895,-61.391602|
 |Mapa Educativo Nacional - Inicio      |http://nodo.mapaeducativo.edu.ar/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW        |-34.603723,-58.381593|
 |Open Data Durham                      |http://opendatadurham.org/catalog/csw?service=CSW&version=2.0.2&request=GetCapabilities                 |35.994033,-78.898619|
