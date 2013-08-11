@@ -4,6 +4,7 @@
 |UNESCO SIPLAN Venezia e la sua laguna |http://siplan.veniceandlagoon.org/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW       |45.440847,12.315515|
 |Dominode.net                          |http://dominode.net/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |15.36895,-61.391602|
 |Mapa Educativo Nacional - Inicio      |http://nodo.mapaeducativo.edu.ar/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW        |-34.603723,-58.381593|
+|Open Data Cincinnati                  |http://www.opendatacincy.org/catalog/csw?service=CSW&version=2.0.2&request=GetCapabilities              |39.103118,-84.51202|
 |Open Data Durham                      |http://opendatadurham.org/catalog/csw?service=CSW&version=2.0.2&request=GetCapabilities                 |35.994033,-78.898619|
 |Secretariat of the Pacific Community  |http://geonode.sopac.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                |-18.141600,178.4419|
 |Collaborative Research Centre 806 Database|http://sfb806ckan.geographie.uni-koeln.de/csw?service=CSW&version=2.0.2&request=GetCapabilities     |50.937531,6.960279|
