@@ -14,8 +14,8 @@ The following are step by step instructions on how to package a release.
  * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
  * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
  * `etc/dist/debian/changelog` <-- only if this is a final release
- * `docs/docs/index.rst` <-- only if this is a final release
-* update `docs/download.rst` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
+ * `docs/en/docs/index.rst` <-- only if this is a final release
+* update `docs/en/download.rst` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
 * commit the above updates:
 
 ```
