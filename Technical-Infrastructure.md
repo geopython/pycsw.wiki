@@ -8,7 +8,7 @@ Demo Server | http://demo.pycsw.org/ (runs https://github.com/geopython/demo.pyc
 Downloads | http://download.osgeo.org/pycsw/ via [OSGeo Download Server](http://wiki.osgeo.org/wiki/Download_Server (`download.osgeo.org:/osgeo/download/pycsw/`) | @kalxas, @tomkralidis
 Source Code Management | https://github.com/geopython/pycsw | @kalxas, @tomkralidis, @ahinz
 Continuous Integration | http://travis-ci.org/#!/geopython/pycsw | @tomkralidis
-Issue Tracker / Wiki | * http://geopython.github.com/pycsw/issues * http://geopython.github.com/pycsw/wiki | http://geopython.github.com/pycsw
+Issue Tracker / Wiki | * https://github.com/geopython/pycsw/issues * https://github.com/geopython/pycsw/wiki | @kalxas, @tomkralidis, @ahinz
 Mailing List | http://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo | @kalxas, @tomkralidis
 Google+ Community | https://plus.google.com/communities/104084873011085696113 | @kalxas
 Nabble forum | http://osgeo-org.1560.x6.nabble.com/pycsw-devel-f5055821.html vis OSGeo forum | @jsanz
