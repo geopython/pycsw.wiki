@@ -1,12 +1,12 @@
 Component | Details | Project Contact
 --- | --- | ---
 Domain Name Registration / DNS | [http://godaddy.com](http://who.godaddy.com/whoisregdata.aspx?k=t3SQSKiL+x+th6GmFm2tCQ==&domain=pycsw.org&prog_id=GoDaddy Registration) | @tomkralidis
-Website | http://pycsw.org/ via [OSGeo Projects VM](http://wiki.osgeo.org/wiki/ProjectsVM) (`projects.osgeo.osuosl.org:/osgeo/pycsw/pycsw-web/`) | @kalxas, @tomkralidis
+Website | http://pycsw.org/ (runs https://github.com/geopython/pycsw/blog/website) via [OSGeo Projects VM](http://wiki.osgeo.org/wiki/ProjectsVM) (`projects.osgeo.osuosl.org:/osgeo/pycsw/pycsw-web/`) | @kalxas, @tomkralidis
 Website Analytics | Google Analytics | @tomkralidis
 Read the Docs | https://pycsw.readthedocs.org | @kalxas, @tomkralidis
-Demo Server | http://demo.pycsw.org/ (runs http://github.com/geopython/demo.pycsw.org) via [OSGeo Adhoc VM](http://wiki.osgeo.org/wiki/AdhocVM) (`adhoc.osgeo.osuosl.org:/osgeo/demo.pycsw.org`) | @kalxas, @tomkralidis
+Demo Server | http://demo.pycsw.org/ (runs https://github.com/geopython/demo.pycsw.org) via [OSGeo Adhoc VM](http://wiki.osgeo.org/wiki/AdhocVM) (`adhoc.osgeo.osuosl.org:/osgeo/demo.pycsw.org`) | @kalxas, @tomkralidis
 Downloads | http://download.osgeo.org/pycsw/ via [OSGeo Download Server](http://wiki.osgeo.org/wiki/Download_Server (`download.osgeo.org:/osgeo/download/pycsw/`) | @kalxas, @tomkralidis
-Source Code Management | http://geopython.github.com/pycsw | http://geopython.github.com/pycsw
+Source Code Management | https://github.com/geopython/pycsw | @kalxas, @tomkralidis, @ahinz
 Continuous Integration | http://travis-ci.org/#!/geopython/pycsw | @tomkralidis
 Issue Tracker / Wiki | * http://geopython.github.com/pycsw/issues * http://geopython.github.com/pycsw/wiki | http://geopython.github.com/pycsw
 Mailing List | http://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo | @kalxas, @tomkralidis
