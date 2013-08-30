@@ -18,4 +18,5 @@
 |Universidad de Alcala                 |http://ide.geogra.uah.es/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                |40.416775,-3.70379|
 |Columbia Sala de Situación Humanitaria|http://geonode.colombiassh.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities          |4.598056,-74.075833|
 |Open San Diego                        |http://maps.opensandiego.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities            |32.715329,-117.157255|
+|Istituto Geografico Militare |http://www.igmi.org/csw|11.26031667, 43.77731667|
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
