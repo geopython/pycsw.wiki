@@ -19,4 +19,5 @@
 |Columbia Sala de Situación Humanitaria|http://geonode.colombiassh.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities          |4.598056,-74.075833|
 |Open San Diego                        |http://maps.opensandiego.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities            |32.715329,-117.157255|
 |Istituto Geografico Militare (beta test) |http://www.igmi.org/cgi-bin/csw?service=CSW&version=2.0.2&request=GetCapabilities|43.77731667,11.26031667|
+|CLIMB Geoportal                       |http://lgi-climbsrv.geographie.uni-kiel.de/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|48.136720 , 11.576754|
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
