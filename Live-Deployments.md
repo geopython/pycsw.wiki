@@ -11,6 +11,7 @@
 |Pacific Risk Information System       |http://pcrafi.spc.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                   |-10.728072,179.472656|
 |INSIDE Idaho Geospatial Catalog       |http://insideidaho.org/ogccsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities                  |43.618710,-116.214607|
 |OGC Climatology-Hydrology Information Sharing Pilot|http://184.73.217.132/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities        |51.045325,-114.058101|
+|Open Data for the Horn (OpenDRI)      |http://horn.rcmrd.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                   |-1.292066,36.821946|
 |SDI for Syria Crisis Assessment       |http://geonode.jrc.ec.europa.eu/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities         |45.817903,8.607788|
 |SIB-ESS-C MODIS Metadata Catalogue    |http://artemis.geogr.uni-jena.de/pycsw/csw-modis.py?service=CSW&version=2.0.2&request=GetCapabilities   |50.927054,11.589237
 |SIB-ESS-C Projects Metadata Catalogue |http://artemis.geogr.uni-jena.de/pycsw/csw-projects.py?service=CSW&version=2.0.2&request=GetCapabilities|50.927054,11.589237|
