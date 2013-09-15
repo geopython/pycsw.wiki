@@ -14,13 +14,22 @@ The following are step by step instructions on how to package a release.
  * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
  * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
  * `etc/dist/debian/changelog` <-- only if this is a final release
- * `docs/en/docs/index.rst` <-- only if this is a final release
-* update `docs/en/download.rst` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
 * commit the above updates:
 
 ```
+# in branch master
 $ git commit -am 'update release version'
 $ git push origin master # or branch if releasing from a branch
+```
+
+* in `website` branch, update:
+ * `docs/index.md` <-- only if this is a final release
+ * `download.md` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
+
+```
+# in branch website
+$ git commit -am 'update release version'
+$ git push origin website
 ```
 
 Release tags are in the format `x.y.z`
@@ -92,8 +101,9 @@ $ git push origin x.y
 11.
 
 If major release:
- * create ```docs/development/announce/x.y.z.rst``` and paste release announcement
- * add link to ```docs/development/announce/index.rst``` ToC
+ * in `website` branch:
+  * create `development/announce/x.y.z.md` by pasting release announcement
+  * ref new page in `development/announce/index.md`
 
 Email announcement to:
  * pycsw-devel
