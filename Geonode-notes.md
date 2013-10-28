@@ -34,7 +34,7 @@ Where:
   * protocol: the type assigned to the URL, from the GeoNetwork gmd:online/gmd:CI_OnlineResource/gmd:protocol enumeration *
   * linkage: the URL of the resource.  In the case of an OWS, this should be the service endpoint with query parameters
 
-Protocol enumeration and description
+### Protocol enumeration and description
 
 |protocol                           |description                                   |
 |-----------------------------------|----------------------------------------------|
