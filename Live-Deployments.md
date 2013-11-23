@@ -1,5 +1,6 @@
 |Name                                  | URL                                                                                                    |Location
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
+|US National Geothermal Data System    |http://demo.geothermaldatasystem.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities              |32.221743,-110.926479|
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities           |43.097217,-89.504288|
 |UNESCO SIPLAN Venezia e la sua laguna |http://siplan.veniceandlagoon.org/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW       |45.440847,12.315515|
 |Dominode.net                          |http://dominode.net/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |15.36895,-61.391602|
