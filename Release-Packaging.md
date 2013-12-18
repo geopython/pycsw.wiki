@@ -214,6 +214,7 @@ Upload to PyPi (for final releases)
 $ git checkout x.y.z
 $ python setup.py sdist upload
 ```
+* Note: for alpha/beta/rc releases, use [TestPyPI](https://wiki.python.org/moin/TestPyPI)
 
 16.
 Update http://wiki.gis.com/wiki/index.php/Pycsw (for final releases)
