@@ -4,74 +4,90 @@ The following are step by step instructions on how to package a release.
 
 ### Source Code
 
-1. Make sure the source builds and works locally, and the docs build with no errors
-2. Make sure the source passes all OGC CITE tests (see [[OGC-CITE-Compliance]] for instructions) and unit tests (`paver test`)
-3. Create a release tag against master:
+#### Step 1
+Make sure the source builds and works locally, and the docs build with no errors
 
-* update desired branch with `x.y.z` in the following files:
- * `VERSION.txt`
- * `pycsw/__init__.py:__version__`
- * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
- * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
- * `etc/dist/debian/changelog` <-- only if this is a final release
-* commit the above updates:
+#### Step 2
+Make sure the source passes all OGC CITE tests (see [[OGC-CITE-Compliance]] for instructions) and unit tests (`paver test`)
 
-```
-# in branch master
-$ git commit -am 'update release version'
-$ git push origin master # or branch if releasing from a branch
-```
+#### Step 3
+Create a release tag against master:
 
-* in `website` branch, update:
- * `docs/index.md` <-- only if this is a final release
- * `download.md` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
+    * update desired branch with `x.y.z` in the following files:
+     * `VERSION.txt`
+     * `pycsw/__init__.py:__version__`
+     * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
+     * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
+     * `etc/dist/debian/changelog` <-- only if this is a final release
+    * commit the above updates:
 
-```
-# in branch website
-$ git commit -am 'update release version'
-$ git push origin website
-```
+    ```
+    # in branch master
+    $ git commit -am 'update release version'
+    $ git push origin master # or branch if releasing from a branch
+    ```
 
-Release tags are in the format `x.y.z`
+    * in `website` branch, update:
+     * `docs/index.md` <-- only if this is a final release
+     * `download.md` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
 
-If releasing from master:
+    ```
+    # in branch website
+    $ git commit -am 'update release version'
+    $ git push origin website
+    ```
 
-```
-$ git tag -a x.y.z -m 'tagging x.y.z'
-$ git push --tags
-```
+    Release tags are in the format `x.y.z`
 
-If releasing from a branch:
+    If releasing from master:
 
-```
-$ git checkout x.y
-$ git tag -a x.y.z -m 'tagging x.y.z'
-$ git push --tags
-```
-4. Export the package:
+    ```
+    $ git tag -a x.y.z -m 'tagging x.y.z'
+    $ git push --tags
+    ```
 
-```
-$ git archive --format=tar --prefix=pycsw-x.y.z/ x.y.z | (cd /tmp/ && tar xf -)
-$ cd /tmp/pycsw-x.y.z/
-```
-5. Make the docs and generate `tester/index.html`:
+    If releasing from a branch:
+
+    ```
+    $ git checkout x.y
+    $ git tag -a x.y.z -m 'tagging x.y.z'
+    $ git push --tags
+    ```
+#### Step 4
+
+Export the package:
+
+    ```
+    $ git archive --format=tar --prefix=pycsw-x.y.z/ x.y.z | (cd /tmp/ && tar xf -)
+    $ cd /tmp/pycsw-x.y.z/
+    ```
+
+#### Step 5
+Make the docs and generate `tester/index.html`:
 
 ```
 $ paver refresh_docs
 $ paver gen_tests_html
 ```
-6. Package the distribution:
+
+#### Step 6
+Package the distribution:
+
 ```
 $ tar cf pycsw-x.y.z.tar pycsw-x.y.z
 $ gzip pycsw-x.y.z.tar
 $ zip -r pycsw-x.y.z.zip pycsw-x.y.z
 ```
-7. Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/
+
+#### Step 7
+Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/
 
 ```
 $ scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo/download/pycsw
 ```
-8. Refresh docs on public site:
+
+#### Step 8
+Refresh docs on public site:
 
 ```
 $ paver publish_docs -u $OSGEO_USERID
@@ -86,19 +102,22 @@ $ mkdir /osgeo/pycsw/pycsw-web/docs/x.y.z
 
 $ scp -r build/html/* $USERID@pycsw.org:/osgeo/pycsw/pycsw-web/docs/x.y.z
 ```
-9. Create a release branch if this is major release.
+#### Step 9
+Create a release branch if this is major release.
 
 ```
 $ git branch x.y
 $ git push origin x.y
 ```
-10. If applicable (for final releases only, not beta or rc releases), update master with the development version to `x.y-dev` in the following files:
+#### Step 10
+If applicable (for final releases only, not beta or rc releases), update master with the development version to `x.y-dev` in the following files:
+
  * `VERSION.txt`
  * `pycsw/__init__.py:__version__`
 
 ...and then `git push origin master`
 
-11.
+#### Step 11
 
 If major release:
  * in `website` branch:
@@ -152,7 +171,7 @@ http://pycsw.org/
 
 ```
 
-12.
+#### Step 12
 Update OSGeo-Live (for final releases only, not beta or rc releases):
 
 * update pycsw files in http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk as appropriate:
@@ -160,7 +179,7 @@ Update OSGeo-Live (for final releases only, not beta or rc releases):
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/overview/pycsw_overview.rst (images if required)
 * http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/quickstart/pycsw_quickstart.rst (images if required)
 
-13.
+#### Step 13
 Update openSUSE packages (for final releases only, not beta or rc releases):
 
 * Login to [Open Build Service](https://build.opensuse.org)
@@ -171,7 +190,7 @@ Update openSUSE packages (for final releases only, not beta or rc releases):
 * Wait for the build results and make corrections to `etc/dist/opensuse/pycsw.spec` in case of failures or warnings.
 * If successful submit a pull request to [Application:Geo](https://build.opensuse.org/project/show?project=Application%3AGeo)
 
-14.
+#### Step 14
 Update Ubuntu packages (for final releases only, not beta or rc releases):
 
 * Install packaging tools:
@@ -208,7 +227,7 @@ $ dput ppa:pycsw/devel pycsw_1.6.0-0.changes
 * Wait for package to [build](https://launchpad.net/~pycsw/+archive/devel/+packages) successfully
 * After testing the created deb files, contact [UbuntuGIS](https://launchpad.net/~ubuntugis) team to pull the new pycsw packages to official repository.
 
-15.
+#### Step 15
 Upload to PyPi (for final releases)
 ```
 $ git checkout x.y.z
@@ -218,11 +237,10 @@ $ python setup.py sdist upload
 ```
 $ git checkout x.y.z-beta1
 $ python setup.py sdist upload -r https://testpypi.python.org/pypi # if package is not registered, do python setup.py sdist register -r https://testpypi.python.org/pypi (testpypi gets wiped clean regularly)
-
-
 ```
 
-16.
+#### Step 16
+
 Update http://wiki.gis.com/wiki/index.php/Pycsw (for final releases)
 
 * release information
