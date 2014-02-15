@@ -29,7 +29,7 @@ Create a release tag against master:
 
     * in `website` branch, update:
      * `docs/index.md` <-- only if this is a final release
-     * `download.md` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
+     * `download/index.md` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
 
     ```
     # in branch website
