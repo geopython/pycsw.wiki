@@ -35,6 +35,7 @@ Create a release tag against master:
     # in branch website
     $ git commit -am 'update release version'
     $ git push origin website
+    $ ./publish.sh $OSGEO_USERID
     ```
 
     Release tags are in the format `x.y.z`
@@ -121,8 +122,14 @@ If applicable (for final releases only, not beta or rc releases), update master 
 
 If major release:
  * in `website` branch:
-  * create `development/announce/x.y.z.md` by pasting release announcement
-  * ref new page in `development/announce/index.md`
+  * # create `development/announce/x.y.z.md` by pasting release announcement
+  * git add development/announce/x.y.z.md
+  * # ref new page in `development/announce/index.md`
+  * vi development/announce/index.md
+  * git commit -m 'add release announcement page' development/
+  * git push origin website
+  * make html
+  * ./publish.sh $OSGEO_USERID
 
 Email announcement to:
  * pycsw-devel
