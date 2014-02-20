@@ -10,7 +10,7 @@ Both ISO and DC allow for the advertisement of HTTP links.  ISO's CI_OnlineResou
 
 Implementations have used dc:URI, however dc:URI is a non-standard element used in some CSW record responses.
 
-A finer model is required to communicate different types of links (opaque, binding parameters, etc.). For an in depth discussion of Machine actionable Links, look [Machine actionable links, hypermedia affordances in metadata](https://github.com/usgin/usginspecs/blob/master/MetadataAsHypermediaApp.docx?raw=true).
+A finer model is required to communicate different types of links (opaque, binding parameters, etc.). For an in depth discussion of Machine actionable Links, look [here](https://github.com/usgin/usginspecs/blob/master/MetadataAsHypermediaApp.docx?raw=true).
 
 ### Motivation 
 
