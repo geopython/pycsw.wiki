@@ -8,7 +8,7 @@ The OGC CSW 2.0.2 standard provides a discovery mechanism of geospatial metadata
 
 Both ISO and DC allow for the advertisement of HTTP links.  ISO's CI_OnlineResource construct allows for a certain level of granularity to express links (linkage, protocol, applicationProfile, name, description, function).  Dublin Core allows for dct:references [0..*], which has a scheme attribute.  There is no further granularity within dct:references.
 
-Implementations have used dc:URI, however dc:URI is a non-standard element of DC record model in CSW 2.0.2
+Implementations have used dc:URI, however dc:URI is a non-standard element used in some CSW record responses.
 
 A finer model is required to communicate different types of links (opaque, binding parameters, etc.).  
 
