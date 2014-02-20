@@ -4,7 +4,7 @@
 
 ### Background 
 
-The OGC CSW 2.0.2 standard provides a discovery mechanism of geospatial metadata.  For the HTTP protocol binding, the baseline information model is the Dublin Core (DC) Metadata Element Set.  Additional profiles (such as APISO 1.0) exist to support specific information models (i.e. ISO 19139:2007) and output schemas.
+The OGC CSW 2.0.2 standard provides a discovery mechanism of geospatial metadata.  For the HTTP protocol binding, the baseline information model is the Dublin Core (DC) Metadata Element Set.  Additional profiles (such as APISO 1.0) exist to support specific information models (i.e. ISO 19115:2006) and output schemas (e.g. ISO19139:2007, OGC APISO, ISO EBRIM, ISO OWL).
 
 Both ISO and DC allow for the advertisement of HTTP links.  ISO's CI_OnlineResource construct allows for a certain level of granularity to express links (linkage, protocol, applicationProfile, name, description, function).  Dublin Core allows for dct:references [0..*], which has a scheme attribute.  There is no further granularity within dct:references.
 
