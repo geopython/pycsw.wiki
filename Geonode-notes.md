@@ -6,11 +6,11 @@
 
 The OGC CSW 2.0.2 standard provides a discovery mechanism of geospatial metadata.  For the HTTP protocol binding, the baseline information model is the Dublin Core (DC) Metadata Element Set.  Additional profiles (such as APISO 1.0) exist to support specific information models (i.e. ISO 19115:2006) and output schemas (e.g. ISO19139:2007, OGC APISO, ISO EBRIM, ISO OWL).
 
-Both ISO and DC allow for the advertisement of HTTP links.  ISO's CI_OnlineResource construct allows for a certain level of granularity to express links (linkage, protocol, applicationProfile, name, description, function).  Dublin Core allows for dct:references [0..*], which has a scheme attribute.  There is no further granularity within dct:references.
+Both ISO and DC allow for the advertisement of HTTP links.  ISO's CI_OnlineResource construct allows for a certain level of granularity to express links (linkage, protocol, applicationProfile, name, description, function).  Dublin Core defines a 'dct:references' [0..*] with the comment "A related resource that is referenced, cited, or otherwise pointed to by the described resource." This elements is typically used to encode URL's to get described resources in CSW record implementations. The csw:record XML implementation of the Dublin Core elements and terms allows any element to have a 'scheme' attribute of type xs:anyURI (see http://schemas.opengis.net/csw/2.0.2/rec-dcmes.xsd).  There is no further granularity within dct:references.
 
 Implementations have used dc:URI, however dc:URI is a non-standard element used in some CSW record responses.
 
-A finer model is required to communicate different types of links (opaque, binding parameters, etc.).  
+A finer model is required to communicate different types of links (opaque, binding parameters, etc.). For an in depth discussion of Machine actionable Links, look [Machine actionable links, hypermedia affordances in metadata](https://github.com/usgin/usginspecs/blob/master/MetadataAsHypermediaApp.docx?raw=true).
 
 ### Motivation 
 
