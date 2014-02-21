@@ -37,7 +37,7 @@ Where:
 ## Alternate proposal. 
 
 The scheme attribute documentation in the [rec-dcmes.xsd](http://schemas.opengis.net/csw/2.0.2/rec-dcmes.xsd) schema states "The scheme attribute may be used as a qualifier to reference an encoding scheme that describes the value domain for a given property.", it would be more consistent to make the JSON object in the dct:references element contain all the necessary information to understand the link. There are a number of proposals out there for JSON encoding of machine-actionable links (hypermedia profiles):
-[HAL](http://tools.ietf.org/html/draft-kelly-json-hal), [SIREN](https://github.com/kevinswiber/siren), [Hydra](http://www.markus-lanthaler.com/hydra/).  The 'scheme' URI would identify which of these schemes was being used for the JSON in the dct:references element content. Multiple dct:references could be provided using different schemes.
+[HAL](http://tools.ietf.org/html/draft-kelly-json-hal), [SIREN](https://github.com/kevinswiber/siren), [Hydra](http://www.markus-lanthaler.com/hydra/).  The 'scheme' URI would identify which of these schemes was being used for the JSON in the dct:references element content. Multiple dct:references could be provided using different schemes. (needs example...)
 
 ### Protocol enumeration and description
 
