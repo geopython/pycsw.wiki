@@ -8,7 +8,7 @@ The OGC CSW 2.0.2 standard provides a discovery mechanism of geospatial metadata
 
 Both ISO and DC allow for the advertisement of HTTP links.  ISO's CI_OnlineResource construct allows for a certain level of granularity to express links (linkage, protocol, applicationProfile, name, description, function).  Dublin Core defines a 'dct:references' [0..*] with the comment "A related resource that is referenced, cited, or otherwise pointed to by the described resource." This elements is typically used to encode URL's to get described resources in CSW record implementations. The csw:record XML implementation of the Dublin Core elements and terms allows any element to have a 'scheme' attribute of type xs:anyURI (see http://schemas.opengis.net/csw/2.0.2/rec-dcmes.xsd).  There is no further granularity within dct:references.
 
-Implementations have used dc:URI, however dc:URI is a non-standard element used in some CSW record responses.
+Implementations have used dc:URI, however dc:URI is not actually defined as a Dublin Core element (its not standard).
 
 A finer model is required to communicate different types of links (opaque, binding parameters, etc.). For an in depth discussion of Machine actionable Links, look [here](https://github.com/usgin/usginspecs/blob/master/MetadataAsHypermediaApp.docx?raw=true).
 
@@ -33,6 +33,11 @@ Where:
   * description: a human-readable description.
   * protocol: the type assigned to the URL, from the GeoNetwork gmd:online/gmd:CI_OnlineResource/gmd:protocol enumeration *
   * linkage: the URL of the resource.  In the case of an OWS, this should be the service endpoint with query parameters
+
+## Alternate proposal. 
+
+The scheme attribute documentation in the [rec-dcmes.xsd](http://schemas.opengis.net/csw/2.0.2/rec-dcmes.xsd) schema states "The scheme attribute may be used as a qualifier to reference an encoding scheme that describes the value domain for a given property.", it would be more consistent to make the JSON object in the dct:references element contain all the necessary information to understand the link. There are a number of proposals out there for JSON encoding of machine-actionable links (hypermedia profiles):
+[HAL](http://tools.ietf.org/html/draft-kelly-json-hal), [SIREN](https://github.com/kevinswiber/siren), [Hydra](http://www.markus-lanthaler.com/hydra/).  The 'scheme' URI would identify which of these schemes was being used for the JSON in the dct:references element content. Multiple dct:references could be provided using different schemes.
 
 ### Protocol enumeration and description
 
