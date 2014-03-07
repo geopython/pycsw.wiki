@@ -57,7 +57,7 @@ Does the Project Steering Committee have documentation on project procedures for
     N/A
 
 How many active developers are there? Are they from multiple organizations?
-    Number of active developers: 2 Organizations: Environment Canada, National Technical University of Athens
+    Number of active developers: 2 Organizations: Environment Canada, National Technical University of Athens  In the last 12 months there have been 7 active contributors (source: Ohloh http://www.ohloh.net/p/pycsw/contributors?sort=latest_commit&time_span=12+months) 
 
 Foundation Membership
 ---------------------
