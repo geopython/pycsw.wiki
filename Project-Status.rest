@@ -36,7 +36,7 @@ Is the OSGeo mailing list manager (http://lists.osgeo.org/) being used for the p
     Yes (http://lists.osgeo.org/mailman/listinfo/pycsw-devel).  There are currently 30 registered members.
 
 Is the OSGeo SVN being used for the project?
-    No, pycsw uses Git/GitHub (https://github.com/geopython/pycsw) for scm, wiki and issues as part of modernization.
+    No, pycsw uses Git/GitHub (https://github.com/geopython/pycsw) for source code management, wiki and issues.
 
 Are binary and source downloads available from http://download.osgeo.org ?
     Yes (http://download.osgeo.org/pycsw/)
