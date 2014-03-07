@@ -10,7 +10,7 @@ Document Status
 Purpose
 -------
 
-The project representative and mentor (Jeff McKenna) will use this template to inform the IncCom of pycsw's project status on a periodic basis. The state of the pycsw project, as reported using this template, will be the initial indication that a project is reaching graduation.
+The project representative and mentor (Jeff McKenna) will use this template to inform the IncCom of pycsw's project status on a periodic basis. The state of the pycsw project, as reported using this template, will be the initial indication that pycsw is reaching graduation.
 
 General
 -------
