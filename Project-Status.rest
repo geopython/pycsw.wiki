@@ -21,8 +21,8 @@ Has the project been approved for incubation by the OSGeo board?
 Has an Incubation Mentor been assigned to the project?
     Yes (`Jeff McKenna <http://wiki.osgeo.org/wiki/User:Jmckenna>`_).
 
-Infrastructure Transition
--------------------------
+pycsw Infrastructure Transition
+-------------------------------
 
 Note, for each of the following it isn't necessary to move to foundation infrastructure, but if you aren't a reason should be provided.
 
@@ -41,8 +41,8 @@ Is the OSGeo SVN being used for the project?
 Are binary and source downloads available from http://download.osgeo.org ?
     Yes (http://download.osgeo.org/pycsw/)
 
-Community Functioning
----------------------
+pycsw Community Functioning
+---------------------------
 
 Is there a functioning user support mechanisms (ie. mailing list)? indicate the available user support mechanisms, and whether they seem to be functioning well (are getting used and get answers). 
     Yes.  The mailing list is very active.  
@@ -65,8 +65,8 @@ How many active developers are there? Are they from multiple organizations?
 
     In the last 12 months there have been *7 active contributors* (source: Ohloh http://www.ohloh.net/p/pycsw/contributors?sort=latest_commit&time_span=12+months) 
 
-Foundation Membership
----------------------
+pycsw Foundation Membership
+---------------------------
 
 Have project documents been updated to reflect membership in the foundation, and the relationship of the project to the foundation?
     N/A
@@ -74,8 +74,8 @@ Have project documents been updated to reflect membership in the foundation, and
 Has an effort been made to brand the project web site with OSGeo foundation web styling and branding marks?
     The site does contain a "OSGeo: Project in Incubation" graphic (bottom right of http://pycsw.org/)
 
-Code Copyright Review
----------------------
+pycsw Code Copyright Review
+---------------------------
 
 Has a Code Provenance Review document been prepared for the project?
     No 
