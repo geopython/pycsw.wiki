@@ -45,7 +45,9 @@ Community Functioning
 ---------------------
 
 Is there a functioning user support mechanisms (ie. mailing list)? indicate the available user support mechanisms, and whether they seem to be functioning well (are getting used and get answers). 
-    Yes.  The mailing list is very active.  There is also a very thorough Workshop to follow (http://geopython.github.io/pycsw-workshop), and there are also several live demos of pycsw in action (http://demo.pycsw.org/), including a jQuery/Leaflet viewer (http://demo.pycsw.org/viewer/index.html).
+    Yes.  The mailing list is very active.  
+
+    There is also a very thorough Workshop to follow (http://geopython.github.io/pycsw-workshop), and there are also several live demos of pycsw in action (http://demo.pycsw.org/), including a jQuery/Leaflet viewer (http://demo.pycsw.org/viewer/index.html).
 
 Are source and binary downloads for the package available?
     Yes. Source is available at http://pycsw.org/download/ pycsw is available on the OSGeo-Live project (http://live.osgeo.org/en/overview/pycsw_overview.html), and packages exist for openSUSE and Ubuntu.
