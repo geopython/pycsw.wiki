@@ -66,7 +66,7 @@ Have project documents been updated to reflect membership in the foundation, and
     N/A
 
 Has an effort been made to brand the project web site with OSGeo foundation web styling and branding marks?
-    N/A
+    The site does contain a "OSGeo: Project in Incubation" graphic (bottom right of http://pycsw.org/)
 
 Code Copyright Review
 ---------------------
