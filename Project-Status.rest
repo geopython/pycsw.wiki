@@ -63,6 +63,7 @@ How many active developers are there? Are they from multiple organizations?
 
     *Organizations:* National Technical University of Athens, Azavea, volunteer contributors
 
+
     In the last 12 months there have been *7 active contributors* (source: Ohloh http://www.ohloh.net/p/pycsw/contributors?sort=latest_commit&time_span=12+months) 
 
 pycsw Foundation Membership
