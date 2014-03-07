@@ -45,23 +45,23 @@ pycsw Community Functioning
 ---------------------------
 
 Is there a functioning user support mechanisms (ie. mailing list)? indicate the available user support mechanisms, and whether they seem to be functioning well (are getting used and get answers). 
-    Yes.  The mailing list is very active.  
+    Yes.  The mailing list is very active.  There is also considerable activity in projects like GeoNode and CKAN, given pycsw can be embedded in downstream applications.
 
-    There is also a very thorough Workshop to follow (http://geopython.github.io/pycsw-workshop), and there are also several live demos of pycsw in action (http://demo.pycsw.org/), including a jQuery/Leaflet viewer (http://demo.pycsw.org/viewer/index.html).
+    There is also a very thorough Workshop to follow (http://geopython.github.io/pycsw-workshop), as well as several live demos of pycsw in action (http://demo.pycsw.org/), including a jQuery/Leaflet viewer (http://demo.pycsw.org/viewer/index.html).
 
 Are source and binary downloads for the package available?
-    Yes. Source is available at http://pycsw.org/download/ pycsw is available on the OSGeo-Live project (http://live.osgeo.org/en/overview/pycsw_overview.html), and packages exist for openSUSE and Ubuntu.
+    Yes. Source is available at http://pycsw.org/download/ pycsw is available on the OSGeo-Live project (http://live.osgeo.org/en/overview/pycsw_overview.html), and packages exist for openSUSE and Ubuntu.  pycsw is also available on the Python Package Index (PyPI)
 
 Has a Project Steering Committee been formed, and given control of the project?
-    No, a PSC has not been formed yet.  Initial discussion of membership has occurred however.
+    No, a PSC has not been formed yet.  Initial discussion of membership has occurred.
 
 Does the Project Steering Committee have documentation on project procedures for PSC decisions, contributor guidelines, etc.
     N/A
 
 How many active developers are there? Are they from multiple organizations?
-    *Number of active developers:* 2 
+    *Number of active developers:* 3
 
-    *Organizations:* Environment Canada, National Technical University of Athens  
+    *Organizations:* National Technical University of Athens, Azavea, volunteer contributors
 
     In the last 12 months there have been *7 active contributors* (source: Ohloh http://www.ohloh.net/p/pycsw/contributors?sort=latest_commit&time_span=12+months) 
 
