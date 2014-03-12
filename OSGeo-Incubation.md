@@ -1,6 +1,7 @@
 * [Incubation Application](http://trac.osgeo.org/osgeo/ticket/1029)
 * [Motion](http://lists.osgeo.org/pipermail/incubator/2013-March/002167.html)
 * [Project Status](Project-Status)
+* [Project Graduation Checklist](Project-Graduation-Checklist)
 
 ## Links / References
  
