@@ -1,6 +1,8 @@
 |Name                                  | URL                                                                                                    |Location
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
-|NOAA Data Catalog                     | https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                            |38.907231,-77.036464|
+|Data.gov Catalog (collections)        |https://catalog.data.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                          |38.907231,-77.036464|
+|Data.gov Catalog (all metadata)       |https://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                      |38.907231,-77.036464|
+|NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.907231,-77.036464|
 |US National Geothermal Data System    |http://demo.geothermaldatasystem.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities              |32.221743,-110.926479|
 |Sistema de Informações Geográficas CIGA |http://mapas.ciga.sc.gov.br/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities           | -27.596904,-48.549454|
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities           |43.097217,-89.504288|
