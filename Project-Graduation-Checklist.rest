@@ -2,6 +2,9 @@
 
 Incubation Checklist
 ====================
+
+Last updated: 2014-03-21
+
 Open
 ----
 The project has demonstrated that it has an open, active and healthy user and developer community:
