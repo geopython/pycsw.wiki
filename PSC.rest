@@ -1,11 +1,11 @@
 pycsw RFC 1: Project Steering Committee Guidelines
 ==================================================
 
-:date: 2013-08-01
+:date: YYYY-MM-DD
 :author: Tom Kralidis
-:contact: tomkralidis@hotmail.com
+:contact: tomkralidis@gmail.com
 :status: draft
-:modified: 2013-08-01
+:modified: YYYY-MM-DD
 
 Summary
 -------
