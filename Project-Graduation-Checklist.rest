@@ -20,6 +20,8 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [ ] Open decision making process.
 
+  - No, not yet fully defined.  A Project Steering Committee has been spoken of, but has not yet been created.  A process for Request for Proposals (RFP) for significant changes to the source code has not yet been set up.
+
 2. Active and healthy community:
 
 - [ ] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
