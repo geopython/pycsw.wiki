@@ -9,11 +9,15 @@ The project has demonstrated that it has an open, active and healthy user and de
 1. Open: projects are expected to function in an open and public manner and include:
 
 - [ ] Open source license(s),
-  - yes, MIT
+
+  -  yes, MIT
+
 - [ ]Open communication channels,
+  
   - mailing list http://lists.osgeo.org/mailman/listinfo/pycsw-devel
   - IRC #pycsw
   - google +
+
 - [ ] Open decision making process.
 
 2. Active and healthy community:
