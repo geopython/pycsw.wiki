@@ -42,6 +42,9 @@ Copyright and License
 We need to ensure that the project owns or otherwise has obtained the ability to release the project code by completing the following steps:
 
 #. [ ] All project source code is available under an Open Source license.
+
+  - yes, MIT
+
 #. [ ] Project documentation is available under an open license. Eg. Creative Commons
 #. [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
 #. [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document.
