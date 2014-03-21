@@ -19,7 +19,7 @@ The project has demonstrated that it has an open, active and healthy user and de
   
   - mailing list http://lists.osgeo.org/mailman/listinfo/pycsw-devel
   - IRC #pycsw
-  - google +
+  - google+
 
 - [ ] Open decision making process.
 
@@ -46,19 +46,43 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 - yes, MIT
 
 #. [ ] Project documentation is available under an open license. Eg. Creative Commons
+
+- yes, MIT
+
 #. [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
+
+- not yet, required.
+
 #. [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document.
+
+- not yet, required.
+
 #. [ ] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
+
+- not yet, required.
 
 Processes
 ---------
 
 #. [ ] The project has code under configuration management. Eg, subversion, git.
+
+- yes, Git
+
 #. [ ] The project uses an issue tracker and keeps the status of the issue tracker up to date.
+
+- yes, GitHub
+
 #. [ ] The project has documented its management processes. This is typically done within a Developers Guide or Project Management Plan.
 
+- yes, http://pycsw.org/docs/latest/contributing.html, release planning https://github.com/geopython/pycsw/wiki/Release-Plans, release packaging management https://github.com/geopython/pycsw/wiki/Release-Packaging
+
 - The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
+
+- no PSC yet, required.
+
 - The project uses public communication channels for decision making to maintain transparency.  E.g. archived email list(s), archived IRC channel(s), public issue tracker.
+
+- yes, irc, mailing list, GitHub issues
 
 Documentation
 -------------
