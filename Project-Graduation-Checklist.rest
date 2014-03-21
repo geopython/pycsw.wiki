@@ -33,6 +33,8 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [ ] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organisations. Eg. The project is resilient enough to sustain loss of a developer or supporting organisation, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
 
+  - the project has core developers from 3 organizations and other contributors from downstream projects/organizations such as CKAN and GeoNode.  Decisions are made openly via mailing lists/irc, however there is no PSC established yet.
+
 Copyright and License
 ---------------------
 
