@@ -60,7 +60,7 @@ When is a Vote Required?
 Observations
 ------------
 
-* The Chair is the ultimate adjudicator is things break down
+* The Chair is the ultimate adjudicator if things break down
 * The absolute majority rule can be used to override an obstructionist veto, but it is intended that in normal circumstances vetoers need to be convinced to withdraw their veto.  We are trying to reach consensus
 * It is anticipated that seperate activities will exist to manage conferences, presentations, websites, demos, etc.
 
