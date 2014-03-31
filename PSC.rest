@@ -110,11 +110,11 @@ Tom Kralidis is declared initial Chair of the PSC.
 
 Initial PSC members are (in alphabetical order):
 
-Paolo Corti
-Adam Hinz
-Tom Kralidis
-Adrià Mercader
-Angelos Tzotsos
+* Paolo Corti
+* Adam Hinz
+* Tom Kralidis
+* Adrià Mercader
+* Angelos Tzotsos
 
 Updates
 ^^^^^^^^
