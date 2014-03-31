@@ -42,7 +42,7 @@ Detailed Process
 * The Chair gets a vote
 * The Chair is responsible for keeping track of who is a member of the PSC.  The authoritative and current PSC membership list is maintained at :ref:<development/psc>
 * Addition and removal of members from the PSC, including selection of a Chair should be handled as a proposal to the committee
-* The Chris adjudicates in cases of disputes about voting
+* The Chair adjudicates in cases of disputes about voting
 
 When is a Vote Required?
 ------------------------
