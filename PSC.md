@@ -8,7 +8,7 @@
 
 ## Summary
 
-This RFC describes the pycsw Project Steering Committee rules of engagement and decision making process for all aspects of the project.
+This RFC describes the pycsw Project Steering Committee (PSC) rules of engagement and decision making process for all aspects of the project.
 
 Examples of PSC responsibilities:
 
