@@ -26,6 +26,7 @@ In brief the project team votes on proposals on pycsw-devel.  Proposals are avai
 
 * Proposals are written and submitted to the pycsw-devel mailing list for discussion and voting, by anyone
 * Proposals need to be available for review for a least two business days before a final decision can be made
+* RFCs can be drafted on the pycsw wiki, and once voted on, cast on website at http://pycsw.org/development/rfc/rfc-xxx.html
 * Respondants may vote using the following rubric:
  * +1: support the proposal and a willingness to support implementation
  * -1: veto the proposal, but must provide clear reasoning and alternate approaches to resolving issues within the two days
@@ -37,7 +38,7 @@ In brief the project team votes on proposals on pycsw-devel.  Proposals are avai
 * If a proposal is vetoed, and it cannot be revised to satisfy all parties, then it can be resubmitted for an override vote in which a majority of all eligible votes indicating +1 is sufficient to pass it.  Note that this is a majority of all committee members, not just those who actively vote
 * Upon completion of discussion and voting the author should announce whether they are proceeding (proposal accepted) or are withdrawing (vetoed)
 * The Chair gets a vote
-* The Chair is responsible for keeping track of who is a member of the PSC.  The authoritative and current PSC membership list is maintained at :ref:<development/psc>
+* The Chair is responsible for keeping track of who is a member of the PSC.  The authoritative and current PSC membership list is maintained at http://pycsw.org/development/psc.html
 * Addition and removal of members from the PSC, including selection of a Chair should be handled as a proposal to the committee
 * The Chair adjudicates in cases of disputes about voting
 
