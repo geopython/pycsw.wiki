@@ -91,7 +91,7 @@ PSC members are expected to be active on the pycsw-devel mailing list.  Non-deve
 
 ### Bootstrapping
 
-Prior to the PSC anoiting itself the PSC this RFC must be distributed before the pycsw community via pycsw-devel for review and comment.  Any and all substantive comments are encouraged to be discussed via pycsw-devel or IRC.
+Prior to forming the PSC, this RFC must be distributed before the pycsw community via pycsw-devel for review and comment.  Any and all substantive comments are encouraged to be discussed via pycsw-devel or IRC.
 
 Tom Kralidis is declared initial Chair of the PSC.
 
