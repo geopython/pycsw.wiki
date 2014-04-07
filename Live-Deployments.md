@@ -3,7 +3,7 @@
 |Data.gov Catalog (collections)        |http://catalog.data.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                          |38.907231,-77.036464|
 |Data.gov Catalog (all metadata)       |http://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                      |38.907231,-77.036464|
 |NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.907231,-77.036464|
-|US National Geothermal Data System    |http://demo.geothermaldatasystem.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities              |32.221743,-110.926479|
+|US National Geothermal Data System    |http://geothermaldatasystem.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities              |32.221743,-110.926479|
 |Sistema de Informações Geográficas CIGA |http://mapas.ciga.sc.gov.br/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities           | -27.596904,-48.549454|
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities           |43.097217,-89.504288|
 |La Infraestructura de Datos Espaciales de la Universidad del Bio-Bio|http://ide.ubiobio.cl/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-36.818938,-73.050319|
