@@ -27,14 +27,14 @@ Create a release tag against master:
     $ git push origin master # or branch if releasing from a branch
     ```
 
-    * in `website` branch, update:
+    * in the `pycsw.org` repository, update:
      * `docs/index.md` <-- only if this is a final release
      * `download/index.md` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
 
     ```
-    # in branch website
+    # in pycsw.org repository
     $ git commit -am 'update release version'
-    $ git push origin website
+    $ git push origin master
     $ ./publish.sh $OSGEO_USERID
     ```
 
@@ -121,13 +121,13 @@ If applicable (for final releases only, not beta or rc releases), update master 
 #### Step 11
 
 If major release:
- * in `website` branch:
+ * in `pycsw.org` repository branch:
   * # create `development/announce/x.y.z.md` by pasting release announcement
   * git add development/announce/x.y.z.md
   * # ref new page in `development/announce/index.md`
   * vi development/announce/index.md
   * git commit -m 'add release announcement page' development/
-  * git push origin website
+  * git push origin master
   * make html
   * ./publish.sh $OSGEO_USERID
 
