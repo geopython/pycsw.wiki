@@ -16,7 +16,7 @@ Create a release tag against master:
     * update desired branch with `x.y.z` in the following files:
      * `VERSION.txt`
      * `pycsw/__init__.py:__version__`
-     * `etc/dist/opensuse/pycsw.spec` <-- only if this is a final release
+     * `etc/dist/opensuse/python-pycsw.spec` <-- only if this is a final release
      * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
      * `etc/dist/debian/changelog` <-- only if this is a final release
     * commit the above updates:
