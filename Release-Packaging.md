@@ -101,7 +101,7 @@ $ ssh $OSGEO_USERID@pycsw.org
 ...
 $ mkdir /osgeo/pycsw/pycsw-web/docs/x.y.z
 
-$ scp -r build/html/* $USERID@pycsw.org:/osgeo/pycsw/pycsw-web/docs/x.y.z
+$ scp -r _build/html/* $USERID@pycsw.org:/osgeo/pycsw/pycsw-web/docs/x.y.z
 ```
 #### Step 9
 Create a release branch if this is major release.
