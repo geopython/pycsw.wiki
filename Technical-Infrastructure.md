@@ -16,6 +16,6 @@ IRC | * irc://irc.freenode.net/#pycsw * http://irclogs.geoapt.com/pycsw/ | @kalx
 Open Build Service Packaging / OBS | https://build.opensuse.org/project/show?project=home%3Apycsw | @kalxas
 Launchpad.net Packaging / PPA | https://launchpad.net/~pycsw | @kalxas
 Ohloh.net | http://www.ohloh.net/p/pycsw | @tomkralidis
-wiki.gis.com Entry | http://wiki.gis.com/wiki/index.php/Pycsw | @tomkralidis
+Wikipedia Entry | https://en.wikipedia.org/wiki/Pycsw | @tomkralidis
 OGC Compliance | http://www.opengeospatial.org/resource/products/details/?pid=1104 | @kalxas
 OGC Reference Implementation | http://cite.opengeospatial.org/reference | @kalxas
