@@ -248,7 +248,7 @@ $ python setup.py sdist upload -r https://testpypi.python.org/pypi # if package 
 
 #### Step 16
 
-Update http://wiki.gis.com/wiki/index.php/Pycsw (for final releases)
+Update https://en.wikipedia.org/wiki/Pycsw (for final releases)
 
 * release information
 * history (for major and minor releases)
