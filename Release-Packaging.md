@@ -87,7 +87,13 @@ scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo/d
 ```
 
 #### Step 8
-Trigger a build of the master documentation on readthedocs.org and make the new version an active build.
+Add the x.y.z documentation to readthedocs.org
+* go to https://readthedocs.org/projects/pycsw/
+* under 'Build a version', select 'latest' and click 'Build'
+ * this will cause readthedocs.org to sync release tags, new version will appear
+* go to https://readthedocs.org/dashboard/pycsw/versions/
+* find x.y.z
+* click 'Active' and ensure visibility is set to 'Public'
 
 #### Step 9
 Create a release branch if this is major release.
