@@ -74,6 +74,7 @@ paver gen_tests_html
 Package the distribution:
 
 ```
+cd ..
 tar cf pycsw-x.y.z.tar pycsw-x.y.z
 gzip pycsw-x.y.z.tar
 zip -r pycsw-x.y.z.zip pycsw-x.y.z
