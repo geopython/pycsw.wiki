@@ -1,11 +1,11 @@
 |Name                                  | URL                                                                                                    |Location
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
-|Data.gov Catalog (collections)        |http://catalog.data.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                          |38.907231,-77.036464|
-|Data.gov Catalog (all metadata)       |http://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                      |38.907231,-77.036464|
+|Data.gov Catalog (collections)        |http://catalog.data.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                           |38.907231,-77.036464|
+|Data.gov Catalog (all metadata)       |http://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                       |38.907231,-77.036464|
 |NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.907231,-77.036464|
-|US National Geothermal Data System    |http://geothermaldatasystem.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities              |32.221743,-110.926479|
+|US National Geothermal Data System    |http://geothermaldata.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities                         |32.221743,-110.926479|
 |Sistema de Informações Geográficas CIGA |http://mapas.ciga.sc.gov.br/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities           | -27.596904,-48.549454|
-|USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities           |43.097217,-89.504288|
+|USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities      |43.097217,-89.504288|
 |La Infraestructura de Datos Espaciales de la Universidad del Bio-Bio|http://ide.ubiobio.cl/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-36.818938,-73.050319|
 |UNESCO SIPLAN Venezia e la sua laguna |http://siplan.veniceandlagoon.org/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW       |45.440847,12.315515|
 |Dominode.net                          |http://dominode.net/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |15.36895,-61.391602|
@@ -16,7 +16,7 @@
 |Collaborative Research Centre 806 Database|http://sfb806ckan.geographie.uni-koeln.de/csw?service=CSW&version=2.0.2&request=GetCapabilities     |50.937531,6.960279|
 |Pacific Risk Information System       |http://pcrafi.spc.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                   |-10.728072,179.472656|
 |INSIDE Idaho Geospatial Catalog       |http://insideidaho.org/ogccsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities                  |43.618710,-116.214607|
-|OGC Climatology-Hydrology Information Sharing Pilot|http://184.73.217.132/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities        |51.045325,-114.058101|
+|OGC Climatology-Hydrology Information Sharing Pilot|http://184.73.217.132/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities       |51.045325,-114.058101|
 |Open Data for the Horn (OpenDRI)      |http://horn.rcmrd.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                   |-1.292066,36.821946|
 |SDI for Syria Crisis Assessment       |http://geonode.jrc.ec.europa.eu/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities         |45.817903,8.607788|
 |SIB-ESS-C MODIS Metadata Catalogue    |http://artemis.geogr.uni-jena.de/pycsw/csw-modis.py?service=CSW&version=2.0.2&request=GetCapabilities   |50.927054,11.589237
@@ -25,6 +25,6 @@
 |Universidad de Alcala                 |http://ide.geogra.uah.es/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                |40.416775,-3.70379|
 |Columbia Sala de Situación Humanitaria|http://geonode.colombiassh.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities          |4.598056,-74.075833|
 |Open San Diego                        |http://maps.opensandiego.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities            |32.715329,-117.157255|
-|Istituto Geografico Militare (beta test) |http://www.igmi.org/cgi-bin/csw?service=CSW&version=2.0.2&request=GetCapabilities|43.77731667,11.26031667|
+|Istituto Geografico Militare (beta test) |http://www.igmi.org/cgi-bin/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |43.77731667,11.26031667|
 |CLIMB Geoportal                       |http://lgi-climbsrv.geographie.uni-kiel.de/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|48.136720 , 11.576754|
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
