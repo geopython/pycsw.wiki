@@ -95,6 +95,7 @@ Add the x.y.z documentation to readthedocs.org
 * go to https://readthedocs.org/dashboard/pycsw/versions/
 * find x.y.z
 * click 'Active' and ensure visibility is set to 'Public'
+* click 'Submit'
 
 #### Step 9
 Create a release branch if this is major release.
