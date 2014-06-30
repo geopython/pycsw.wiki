@@ -5,7 +5,7 @@
 |NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.907231,-77.036464|
 |US National Geothermal Data System    |http://geothermaldata.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities                         |32.221743,-110.926479|
 |Sistema de Informações Geográficas CIGA |http://mapas.ciga.sc.gov.br/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities           | -27.596904,-48.549454|
-|USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/qa/coastalhazards/csw/?service=CSW&version=2.0.2&request=GetCapabilities      |43.097217,-89.504288|
+|USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/coastalchangehazardsportal/csw/?service=CSW&version=2.0.2&request=GetCapabilities      |43.097217,-89.504288|
 |La Infraestructura de Datos Espaciales de la Universidad del Bio-Bio|http://ide.ubiobio.cl/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-36.818938,-73.050319|
 |UNESCO SIPLAN Venezia e la sua laguna |http://siplan.veniceandlagoon.org/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW       |45.440847,12.315515|
 |Dominode.net                          |http://dominode.net/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |15.36895,-61.391602|
