@@ -2,7 +2,7 @@
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
 |Data.gov Catalog (collections)        |http://catalog.data.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                           |38.907231,-77.036464|
 |Data.gov Catalog (all metadata)       |http://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                       |38.907231,-77.036464|
-|NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.907231,-77.036464|
+|NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.990666,-77.026088|
 |DOI Data Catalog                      |https://data.doi.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                              |38.907192,-77.036871|
 |US National Geothermal Data System    |http://geothermaldata.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities                         |32.221743,-110.926479|
 |Sistema de Informações Geográficas CIGA |http://mapas.ciga.sc.gov.br/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities           | -27.596904,-48.549454|
