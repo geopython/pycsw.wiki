@@ -128,7 +128,6 @@ Email announcement to:
  * OSGeo-discuss <-- only for final releases
  * slashgeo.org <-- only for final releases
  * freegis-list <-- only for final releases
- * If applicable (for final releases only, not beta or rc releases), add reference to announcement in `docs/en/announcements.inc`
  * Twitter
  * Google+
 
