@@ -81,4 +81,7 @@ The manual review should be backed up with an automated QA check.
 This is a list compiled through the Provenance Review, of all copyright holders listed in the source files.
 This list is of essentially everyone who would need to agree to relicense the project.
 
--
+|**Copyright Holder**           | Component|
+|--------------------|------------|
+| Tom Kralidis    | /bin utilities |
+| Angelos Tzotsos    | /bin utilities |
