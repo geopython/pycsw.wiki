@@ -27,10 +27,11 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 
 ## <a name="source"></a>1a. Source Code
 
--   :grey_question:
-    [https://github.com/geopython/pycsw/tree/master/bin](https://github.com/geopython/pycsw/tree/master/bin) JM
+-   :grey_question: 
+    [https://github.com/geopython/pycsw/tree/master/bin](https://github.com/geopython/pycsw/tree/master/bin)
 
-**/etc**
+-   :grey_question: 
+    [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc)
 
 **/pycsw**
 
