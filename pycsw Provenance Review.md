@@ -29,7 +29,7 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 
 **/bin**
 
--   :grey_question: 
+-   :question: 
     [https://github.com/geopython/pycsw/tree/master/bin](https://github.com/geopython/pycsw/tree/master/bin)
 
 **/etc**
