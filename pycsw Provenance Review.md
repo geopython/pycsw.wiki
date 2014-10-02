@@ -4,8 +4,8 @@
 * [1b.   Documentation](#docs)
 * [1c.   Data](#data)
 
-Description
------------
+About this Document
+-------------------
 
 pycsw code providence review, covering issues raised for each module
 in pycsw. The goal here is to check the headers (fill them in if
