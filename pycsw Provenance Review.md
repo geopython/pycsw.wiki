@@ -31,6 +31,7 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 
 **/etc**
 
+**/pycsw**
 
 ## <a name="docs"></a>1b. Documentation
 
