@@ -1,5 +1,8 @@
 **TABLE OF CONTENTS**
-* [Manual Review](#manrev)
+* [1. Manual Review](#manrev)
+* [1a.   Source](#source)
+* [1b.   Documentation](#docs)
+* [1c.   Data](#data)
 
 Description
 -----------
@@ -19,22 +22,22 @@ needed) and confirm that the information is correct.  The associated ticket is [
 
 Review [need link] to understand what a pycsw header is expected to look like, and examples of how we can fix common mistakes.
 
-<a name="manrev"></a>Manual Review
-===============================
+<a name="manrev"></a>1. Manual Review
+=====================================
 
-Source Code
------------
+<a name="source"></a>1a. Source Code
+-----------------------------------
 
-Documentation
--------------
+<a name="docs"></a>1b. Documentation
+------------------------------------
 
 Documentation is expected to be under a license such as Creative Commons
 by Attribution:
 
 -  
 
-Data
-----
+<a name="data"></a>1c. Data
+---------------------------
 
 This is the data we distribute, we want to ensure we have obtained
 permission
