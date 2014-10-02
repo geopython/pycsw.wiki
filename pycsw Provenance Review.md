@@ -33,6 +33,11 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 
 **/pycsw**
 
+**/pycsw/formats**
+
+**/pycsw/plugins**
+
+
 ## <a name="docs"></a>1b. Documentation
 
 Documentation is expected to be under a license such as Creative Commons
