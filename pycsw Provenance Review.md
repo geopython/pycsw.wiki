@@ -33,13 +33,18 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 -   :grey_question: 
     [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc)
 
-**/pycsw**
+-   :grey_question: 
+    [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw)
 
-**/pycsw/formats**
 
-**/pycsw/plugins**
+-   :grey_question: 
+    [https://github.com/geopython/pycsw/tree/master/pycsw/formats](https://github.com/geopython/pycsw/tree/master/pycsw/formats)
 
-**/pycsw/schemas**
+-   :grey_question: 
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins](https://github.com/geopython/pycsw/tree/master/pycsw/plugins)
+
+-   :grey_question: 
+    [https://github.com/geopython/pycsw/tree/master/pycsw/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/schemas)
 
 
 ## <a name="docs"></a>1b. Documentation
