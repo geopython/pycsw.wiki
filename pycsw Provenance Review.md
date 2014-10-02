@@ -40,3 +40,10 @@ The manual review should be backed up with an automated QA check.
 
 **Searches Used**
 
+Copyright Holders
+=================
+
+This is a list compiled through the Provenance Review, of all copyright holders listed in the source files.
+This list is of essentially everyone who would need to agree to relicense the project.
+
+-
