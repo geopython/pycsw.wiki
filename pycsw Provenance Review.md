@@ -1,3 +1,6 @@
+**TABLE OF CONTENTS**
+* [Manual Review](#manrev)
+
 pycsw code providence review, covering issues raised for each module
 in pycsw. The goal here is to check the headers (fill them in if
 needed) and confirm that the information is correct.  The associated ticket is [#275](../issues/275)
@@ -13,8 +16,8 @@ needed) and confirm that the information is correct.  The associated ticket is [
 
 Review [need link] to understand what a pycsw header is expected to look like, and examples of how we can fix common mistakes.
 
-Manual Review
-=============
+<a name="manrev"></a>Manual Review
+===============================
 
 Source Code
 -----------
