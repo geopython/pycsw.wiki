@@ -27,6 +27,8 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 
 ## <a name="source"></a>1a. Source Code
 
+** /bin  (utility scripts)
+
 ## <a name="docs"></a>1b. Documentation
 
 Documentation is expected to be under a license such as Creative Commons
