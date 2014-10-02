@@ -7,8 +7,8 @@
 
 # About this Document
 
-pycsw code providence review, covering issues raised for each module
-in pycsw. The goal here is to check the file headers (fill them in if
+This is the pycsw code providence review, covering issues raised for each module
+in pycsw, during the OSGeo Incubation process. The goal here is to check the file headers (fill them in if
 needed) and confirm that the information is correct.  The associated ticket is [#275](../issues/275)
 
 |**Key**           | Definition |
