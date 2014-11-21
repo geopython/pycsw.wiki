@@ -21,7 +21,7 @@ needed) and confirm that the information is correct.  The associated ticket is [
 | :white_check_mark: :heavy_exclamation_mark: | checked, warning (missing information) |
 | :white_check_mark: :bangbang: | checked, fix me! requires developer attention |
 
-Review [need link] to understand what a pycsw header is expected to look like, and examples of how we can fix common mistakes.
+A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/master/bin/pycsw-admin.py#L1-L31
 
 # <a name="manrev"></a>1. Manual Review
 
@@ -29,7 +29,7 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 
 **/bin**
 
--   :question: 
+-   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/bin](https://github.com/geopython/pycsw/tree/master/bin)
 
 **/etc**
@@ -63,7 +63,8 @@ Review [need link] to understand what a pycsw header is expected to look like, a
 Documentation is expected to be under a license such as Creative Commons
 by Attribution:
 
--  
+- Docs are in https://github.com/geopython/pycsw/tree/master/docs
+- under licensed under a Creative Commons Attribution 4.0 International License: https://github.com/geopython/pycsw/blob/master/docs/conf.py#L45
 
 ## <a name="data"></a>1c. Data
 
@@ -83,5 +84,8 @@ This list is of essentially everyone who would need to agree to relicense the pr
 
 |**Copyright Holder**           | Component|
 |--------------------|------------|
-| Tom Kralidis    | /bin utilities |
-| Angelos Tzotsos    | /bin utilities |
+| [Tom Kralidis](https://github.com/tomkralidis)   | Overall |
+| [Angelos Tzotsos](https://github.com/kalxas)   | INSPIRE, APISO profiles, Packaging |
+| [Adam Hinz](https://github.com/ahinz)   | WSGI/Server Deployment |
+
+
