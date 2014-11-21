@@ -76,6 +76,12 @@ permission
 The manual review should be backed up with an automated QA check.
 
 **Searches Used**
+```bash
+# find all code files
+find . -type f -name "*.py" | grep -v "./docs"
+# find all code files that do not have copyright assigned
+find . -name "*.py" | grep -v "./docs" | xargs egrep -L -i -H '(.+)Copyright \(c\) (.+)'
+```
 
 # <a name="copyhold"></a>3. Copyright Holders
 
