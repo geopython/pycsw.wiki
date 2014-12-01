@@ -4,6 +4,8 @@
 |Data.gov Catalog (all metadata)       |http://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                       |38.907231,-77.036464|
 |NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.990666,-77.026088|
 |DOI Data Catalog                      |https://data.doi.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                              |38.907192,-77.036871|
+|DOI Data Catalog                      |https://data.doi.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                              |38.907192,-77.036871|
+|World Ozone and Ultraviolet Radiation Data Centre (WOUDC)|http://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetCapabilities           |43.782039,-79.468857|
 |US National Geothermal Data System    |http://geothermaldata.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities                         |32.221743,-110.926479|
 |Sistema de Informações Geográficas CIGA |http://mapas.ciga.sc.gov.br/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities           | -27.596904,-48.549454|
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/coastalchangehazardsportal/csw/?service=CSW&version=2.0.2&request=GetCapabilities      |43.097217,-89.504288|
@@ -27,6 +29,7 @@
 |Columbia Sala de Situación Humanitaria|http://geonode.colombiassh.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities          |4.598056,-74.075833|
 |Open San Diego                        |http://maps.opensandiego.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities            |32.715329,-117.157255|
 |Istituto Geografico Militare (beta test) |http://www.igmi.org/cgi-bin/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |43.77731667,11.26031667|
-|CLIMB Geoportal                       |http://lgi-climbsrv.geographie.uni-kiel.de/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|48.136720 , 11.576754|
+|CLIMB Geoportal                       |http://lgi-climbsrv.geographie.uni-kiel.de/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|48.136720,11.576754|
 |Pacific Islands Ocean Observing System (PacIOOS)|http://oos.soest.hawaii.edu/pacioos/ogc/csw.py?service=CSW&version=2.0.2.&request=GetCapabilities|21.2979,-157.8161|
+|SECOORA Geospatial Catalogue          |http://pycsw.secoora.org/?service=CSW&version=2.0.2.&request=GetCapabilities                            |32.776475,-79.931051|
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
