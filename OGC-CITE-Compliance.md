@@ -34,6 +34,7 @@
 
 * you must ensure that pycsw is running with the CITE test data.  pycsw comes shipped with an SQLite database of the CSW test data in `tests/suites/cite/data/records.db`.  In `default.cfg`, 
 set `repository.database` to `tests/suites/cite/data/records.db`.
+ * ensure that `server.maxrecords` is NOT enabled
  * ensure that Atom support is not enabled (the OGC CITE tests provide the Atom namespace as a value which should return error, but pycsw supports Atom as valid if enabled.  This should get fixed in the CITE tests
 * go to http://cite.opengeospatial.org/teamengine/
 * Click "Start Testing"
