@@ -19,7 +19,7 @@ set `repository.database` to `tests/suites/cite/data/records.db`.
  * Organization: OGC
  * Standard: CSW
  * Version: 2.0.2
- * Test Suite Rev: <choose latest revision>
+ * Test Suite Rev: `<choose latest revision>`
 * Click "Start a New Test Session"
 * Enter the full GetCapabiilties URL (i.e. http://host/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities)
 
