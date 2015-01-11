@@ -40,57 +40,57 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 **/etc**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc)
+    [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc) - tomkralidis, kalxas
 
 **/pycsw**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw)
+    [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw) - tomkralidis, kalxas
 
 **/pycsw/formats**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/formats](https://github.com/geopython/pycsw/tree/master/pycsw/formats)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/formats](https://github.com/geopython/pycsw/tree/master/pycsw/formats) - tomkralidis, kalxas
 
 **/pycsw/plugins**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins](https://github.com/geopython/pycsw/tree/master/pycsw/plugins)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins](https://github.com/geopython/pycsw/tree/master/pycsw/plugins) - tomkralidis, kalxas
 
 **/pycsw/plugins/outputschemas**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas) - tomkralidis, kalxas
 
 **/pycsw/plugins/profiles**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles) - tomkralidis, kalxas
 
 **/pycsw/plugins/profiles/apiso**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso) - tomkralidis, kalxas
 
 **/pycsw/plugins/profiles/ebrim**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim) - tomkralidis, kalxas
 
 **/pycsw/plugins/repository**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository) - tomkralidis, kalxas
 
 **/pycsw/plugins/repository/geonode**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode) - tomkralidis, kalxas
 
 **/pycsw/plugins/repository/odc**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc)
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc) - tomkralidis, kalxas
 
 ## <a name="docs"></a>1b. Documentation
 
