@@ -29,7 +29,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/**
 
--   :white_check_mark: :heavy_check_mark:
+-   :question:
     [https://github.com/geopython/pycsw/tree/master/](https://github.com/geopython/pycsw/tree/master/) - tomkralidis,kalxas
 
 **/bin**
@@ -137,5 +137,4 @@ This list is of essentially everyone who would need to agree to relicense the pr
 | [Tom Kralidis](https://github.com/tomkralidis)   | Overall |
 | [Angelos Tzotsos](https://github.com/kalxas)   | INSPIRE, APISO profiles, Packaging |
 | [Adam Hinz](https://github.com/ahinz)   | WSGI/Server Deployment |
-
 
