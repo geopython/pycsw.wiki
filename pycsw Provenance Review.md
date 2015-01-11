@@ -63,6 +63,9 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 -   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw) - tomkralidis
+    -   :heavy_exclamation_mark:
+        [https://github.com/geopython/pycsw/blob/master/pycsw/util.py#L315](https://github.com/geopython/pycsw/blob/master/pycsw/util.py#L315)
+        reference to bitbucket code
 
 **/pycsw/formats**
 
