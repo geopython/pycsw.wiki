@@ -39,29 +39,58 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/etc**
 
--   :question: 
+-   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc)
 
 **/pycsw**
 
--   :grey_question: 
+-   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw)
 
 **/pycsw/formats**
 
--   :grey_question: 
+-   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw/formats](https://github.com/geopython/pycsw/tree/master/pycsw/formats)
 
 **/pycsw/plugins**
 
--   :grey_question: 
+-   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw/plugins](https://github.com/geopython/pycsw/tree/master/pycsw/plugins)
 
-**/pycsw/schemas**
+**/pycsw/plugins/outputschemas**
 
--   :grey_question: 
-    [https://github.com/geopython/pycsw/tree/master/pycsw/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/schemas)
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas)
 
+**/pycsw/plugins/profiles**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles)
+
+**/pycsw/plugins/profiles/apiso**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso)
+
+**/pycsw/plugins/profiles/ebrim**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim)
+
+**/pycsw/plugins/repository**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository)
+
+**/pycsw/plugins/repository/geonode**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode)
+
+**/pycsw/plugins/repository/odc**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc)
 
 ## <a name="docs"></a>1b. Documentation
 
@@ -85,7 +114,7 @@ The manual review should be backed up with an automated QA check.
 # find all code files
 find . -type f -name "*.py" | grep -v "./docs"
 # find all code files that do not have copyright assigned
-find . -name "*.py" | grep -v "./docs" | xargs egrep -L -i -H '(.+)Copyright \(c\) [0-9]{4} (.+)'
+find . -name "*.py" | grep -v "./docs" | xargs egrep -L -i -H '(.+)Copyright \(c\) 2015 (.+)'
 ```
 
 # <a name="copyhold"></a>3. Copyright Holders
