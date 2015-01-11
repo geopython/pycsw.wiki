@@ -43,9 +43,9 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
     [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc) - tomkralidis, kalxas
 -   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/etc/dist/debian](https://github.com/geopython/pycsw/tree/master/etc/dist/debian) - tomkralidis, kalxas
--   :white_check_mark: :heavy_exclamation_mark:
+-   :white_check_mark: :bangbang:
     [https://github.com/geopython/pycsw/tree/master/etc/dist/install_script](https://github.com/geopython/pycsw/tree/master/etc/dist/install_script) - tomkralidis, kalxas
-    -   :white_check_mark: :heavy_exclamation_mark:
+    -   :white_check_mark: :bangbang:
         [#302](https://github.com/geopython/pycsw/issues/302)
         install_script.sh uses OSGeoLive LGPL header
 -   :white_check_mark: :heavy_check_mark:
@@ -53,9 +53,9 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
     -   :white_check_mark: :heavy_check_mark:
         [#303](https://github.com/geopython/pycsw/issues/303)
         python-pycsw.spec header needs to be fixed
--   :white_check_mark: :heavy_exclamation_mark:
+-   :white_check_mark: :bangbang:
     [https://github.com/geopython/pycsw/tree/master/etc/dist/osgeolive](https://github.com/geopython/pycsw/tree/master/etc/dist/osgeolive) - tomkralidis, kalxas
-    -   :white_check_mark: :heavy_exclamation_mark:
+    -   :white_check_mark: :bangbang:
         [#302](https://github.com/geopython/pycsw/issues/302)
         install_script.sh uses OSGeoLive LGPL header
 
