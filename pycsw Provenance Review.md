@@ -34,7 +34,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/etc**
 
--   :grey_question: 
+-   :question: 
     [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc)
 
 **/pycsw**
