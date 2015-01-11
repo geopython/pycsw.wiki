@@ -39,7 +39,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/etc**
 
--   :white_check_mark: :heavy_check_mark:
+-   :question: :heavy_exclamation_mark:
     [https://github.com/geopython/pycsw/tree/master/etc](https://github.com/geopython/pycsw/tree/master/etc) - tomkralidis, kalxas
 -   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/etc/dist/debian](https://github.com/geopython/pycsw/tree/master/etc/dist/debian) - tomkralidis, kalxas
@@ -61,7 +61,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/pycsw**
 
--   :white_check_mark: :heavy_check_mark:
+-   :question: :heavy_exclamation_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw) - tomkralidis
     -   :heavy_exclamation_mark:
         [https://github.com/geopython/pycsw/blob/master/pycsw/util.py#L315](https://github.com/geopython/pycsw/blob/master/pycsw/util.py#L315)
