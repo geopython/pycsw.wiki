@@ -29,9 +29,9 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/**
 
--   :white_check_mark: :bangbang:
+-   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/](https://github.com/geopython/pycsw/tree/master/) - tomkralidis,kalxas
-    -   :white_check_mark: :bangbang:
+    -   :white_check_mark: :heavy_check_mark:
         [#305](https://github.com/geopython/pycsw/issues/305)
         Update License.txt as an outcome of the OSGeo Code Provenance Review
 
