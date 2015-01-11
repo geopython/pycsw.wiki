@@ -177,7 +177,7 @@ The manual review should be backed up with an automated QA check.
 **Searches Used**
 ```bash
 # find all code files
-find . -type f -name "*.py" | grep -v "./docs"
+find . -type f -name "*.py"
 # find all code files that do not have copyright assigned
 find . -name "*.py" | xargs egrep -L -i -H '(.+)Copyright \(c\) 2015 (.+)'
 ```
