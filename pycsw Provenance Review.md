@@ -97,7 +97,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/pycsw/plugins/profiles/apiso/schemas**
 
--   :white_check_mark: :heavy_check_mark:
+-   :white_check_mark: :bangbang:
     [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso/schemas) - tomkralidis, kalxas
     -   :white_check_mark: :bangbang:
         [#306](https://github.com/geopython/pycsw/issues/306)
@@ -110,7 +110,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/pycsw/plugins/profiles/ebrim/schemas**
 
--   :white_check_mark: :heavy_check_mark:
+-   :white_check_mark: :bangbang:
     [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim/schemas) - tomkralidis, kalxas
     -   :white_check_mark: :bangbang:
         [#306](https://github.com/geopython/pycsw/issues/306)
