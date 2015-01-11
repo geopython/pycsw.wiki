@@ -103,7 +103,17 @@ by Attribution:
 ## <a name="data"></a>1c. Data
 
 This is the data we distribute, we want to ensure we have obtained
-permission
+permission.  The priority is the data bundled with our application.
+
+**/tests/suites/cite/data**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/blob/master/tests/suites/cite/data/README.txt](https://github.com/geopython/pycsw/blob/master/tests/suites/cite/data/README.txt) - tomkralidis, kalxas
+
+**/tests/suites/apiso/data**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/blob/master/tests/suites/apiso/data/README.txt](https://github.com/geopython/pycsw/blob/master/tests/suites/apiso/data/README.txt) - tomkralidis, kalxas
 
 # <a name="autorev"></a>2. Automated Review
 
