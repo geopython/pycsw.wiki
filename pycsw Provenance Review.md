@@ -27,6 +27,11 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 ## <a name="source"></a>1a. Source Code
 
+**/**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/](https://github.com/geopython/pycsw/tree/master/)
+
 **/bin**
 
 -   :white_check_mark: :heavy_check_mark:
