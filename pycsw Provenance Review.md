@@ -108,7 +108,7 @@ permission.  The priority is the data bundled with our application.
 **/tests/suites/cite/data**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/blob/master/tests/suites/cite/data/README.txt](https://github.com/geopython/pycsw/blob/master/tests/suites/cite/data/README.txt) - tomkralidis, kalxas
+    [https://github.com/geopython/pycsw/blob/master/tests/suites/cite/data/README.txt](https://github.com/geopython/pycsw/blob/master/tests/suites/cite/data/README.txt) - tomkralidis
 
 **/tests/suites/apiso/data**
 
