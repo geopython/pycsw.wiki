@@ -73,32 +73,48 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 **/pycsw/formats**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/formats](https://github.com/geopython/pycsw/tree/master/pycsw/formats) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/formats](https://github.com/geopython/pycsw/tree/master/pycsw/formats) - tomkralidis, kalxas
 
 **/pycsw/plugins**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins](https://github.com/geopython/pycsw/tree/master/pycsw/plugins) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins](https://github.com/geopython/pycsw/tree/master/pycsw/plugins) - tomkralidis, kalxas
 
 **/pycsw/plugins/outputschemas**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/outputschemas) - tomkralidis, kalxas
 
 **/pycsw/plugins/profiles**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles) - tomkralidis, kalxas
 
 **/pycsw/plugins/profiles/apiso**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso) - tomkralidis, kalxas
+
+**/pycsw/plugins/profiles/apiso/schemas**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso/schemas) - tomkralidis, kalxas
+    -   :white_check_mark: :bangbang:
+        [#306](https://github.com/geopython/pycsw/issues/306)
+        Code includes OGC schemas
 
 **/pycsw/plugins/profiles/ebrim**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim) - tomkralidis, kalxas
+
+**/pycsw/plugins/profiles/ebrim/schemas**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim/schemas) - tomkralidis, kalxas
+    -   :white_check_mark: :bangbang:
+        [#306](https://github.com/geopython/pycsw/issues/306)
+        Code includes OGC schemas
 
 **/pycsw/plugins/repository**
 
