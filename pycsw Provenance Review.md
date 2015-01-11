@@ -45,7 +45,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
     [https://github.com/geopython/pycsw/tree/master/etc/dist/debian](https://github.com/geopython/pycsw/tree/master/etc/dist/debian) - tomkralidis, kalxas
 -   :question: :heavy_exclamation_mark:
     [https://github.com/geopython/pycsw/tree/master/etc/dist/install_script](https://github.com/geopython/pycsw/tree/master/etc/dist/install_script) - tomkralidis, kalxas
-    -   :white_check_mark:
+    -   :heavy_exclamation_mark:
         [#302](https://github.com/geopython/pycsw/issues/302)
         install_script.sh uses OSGeoLive LGPL header
 -   :question: :heavy_exclamation_mark:
