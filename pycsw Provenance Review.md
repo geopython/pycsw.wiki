@@ -1,8 +1,8 @@
 **TABLE OF CONTENTS**
 * [1. Manual Review](#manrev)
-* [1a.   Source](#source)
-* [1b.   Documentation](#docs)
-* [1c.   Data](#data)
+ * [1a.   Source](#source)
+ * [1b.   Documentation](#docs)
+ * [1c.   Data](#data)
 * [2. Automated Review](#autorev)
 * [3. Copyright Holders](#copyhold)
 
