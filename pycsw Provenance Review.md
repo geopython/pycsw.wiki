@@ -29,7 +29,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/**
 
--   :question:
+-   :white_check_mark: :heavy_check_mark:
     [https://github.com/geopython/pycsw/tree/master/](https://github.com/geopython/pycsw/tree/master/) - tomkralidis,kalxas
 
 **/bin**
