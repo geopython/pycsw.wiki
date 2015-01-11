@@ -62,7 +62,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 **/pycsw**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw](https://github.com/geopython/pycsw/tree/master/pycsw) - tomkralidis, kalxas
     -   :white_check_mark: :heavy_check_mark:
         [#304](https://github.com/geopython/pycsw/issues/304)
         Check license for external BitBucket reference
