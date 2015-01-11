@@ -142,6 +142,11 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
         [#307](https://github.com/geopython/pycsw/issues/307)
         Code includes W3C schemas
 
+**/tests**
+
+-   :white_check_mark: :heavy_check_mark:
+    [https://github.com/geopython/pycsw/tree/master/tests](https://github.com/geopython/pycsw/tree/master/tests) - tomkralidis,kalxas
+
 ## <a name="docs"></a>1b. Documentation
 
 Documentation is expected to be under a license such as Creative Commons
