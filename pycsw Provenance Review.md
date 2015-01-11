@@ -119,17 +119,28 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 **/pycsw/plugins/repository**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository) - tomkralidis, kalxas
 
 **/pycsw/plugins/repository/geonode**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/geonode) - tomkralidis, kalxas
 
 **/pycsw/plugins/repository/odc**
 
 -   :white_check_mark: :heavy_check_mark:
-    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc) - tomkralidis
+    [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/repository/odc) - tomkralidis, kalxas
+
+**/pycsw/schemas**
+
+-   :white_check_mark: :bangbang:
+    [https://github.com/geopython/pycsw/tree/master/pycsw/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/schemas) - tomkralidis, kalxas
+    -   :white_check_mark: :bangbang:
+        [#306](https://github.com/geopython/pycsw/issues/306)
+        Code includes OGC schemas
+    -   :white_check_mark: :bangbang:
+        [#307](https://github.com/geopython/pycsw/issues/307)
+        Code includes W3C schemas
 
 ## <a name="docs"></a>1b. Documentation
 
