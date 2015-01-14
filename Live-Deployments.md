@@ -13,6 +13,7 @@
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/coastalchangehazardsportal/csw/?service=CSW&version=2.0.2&request=GetCapabilities      |43.097217,-89.504288|
 |La Infraestructura de Datos Espaciales de la Universidad del Bio-Bio|http://ide.ubiobio.cl/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-36.818938,-73.050319|
 |UNESCO SIPLAN Venezia e la sua laguna |http://siplan.veniceandlagoon.org/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW       |45.440847,12.315515|
+|Uganda Open Data                      |http://maps.data.ug/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |0.3156,32.5656|
 |Dominode.net                          |http://dominode.net/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                     |15.36895,-61.391602|
 |Mapa Educativo Nacional - Inicio      |http://nodo.mapaeducativo.edu.ar/catalogue/csw?request=GetCapabilities&version=2.0.2&service=CSW        |-34.603723,-58.381593|
 |Open Data Cincinnati                  |http://www.opendatacincy.org/catalog/csw?service=CSW&version=2.0.2&request=GetCapabilities              |39.103118,-84.51202|
