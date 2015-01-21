@@ -42,38 +42,38 @@ Copyright and License
 
 We need to ensure that the project owns or otherwise has obtained the ability to release the project code by completing the following steps:
 
-#. [x] All project source code is available under an Open Source license.
+1. [x] All project source code is available under an Open Source license.
 
 - yes, MIT
 
-#. [x] Project documentation is available under an open license. Eg. Creative Commons
+2. [x] Project documentation is available under an open license. Eg. Creative Commons
 
 - yes, Attribution 4.0 International (CC BY 4.0)
 
-#. [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
+3. [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
 
 - Done.  See https://github.com/geopython/pycsw/wiki/pycsw-Provenance-Review.  Issues documented at https://github.com/geopython/pycsw/labels/osgeo-incubation
 
-#. [x] The project maintains a list of all copyright holders identified in the Provenance Review Document.
+4. [x] The project maintains a list of all copyright holders identified in the Provenance Review Document.
 
 - Done.  See https://github.com/geopython/pycsw/wiki/pycsw-Provenance-Review#copyhold
 
-#. [ ] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
+5. [ ] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
 
 - TODO: need clarification
 
 Processes
 ---------
 
-#. [x] The project has code under configuration management. Eg, subversion, git.
+1. [x] The project has code under configuration management. Eg, subversion, git.
 
 - yes, git
 
-#. [x] The project uses an issue tracker and keeps the status of the issue tracker up to date.
+2. [x] The project uses an issue tracker and keeps the status of the issue tracker up to date.
 
 - yes, GitHub
 
-#. [x] The project has documented its management processes. This is typically done within a Developers Guide or Project Management Plan.
+3. [x] The project has documented its management processes. This is typically done within a Developers Guide or Project Management Plan.
 
 - yes, http://docs.pycsw.org/en/latest/contributing.html, release planning https://github.com/geopython/pycsw/wiki/Release-Plans, release packaging management https://github.com/geopython/pycsw/wiki/Release-Packaging
 
@@ -123,7 +123,7 @@ Board
 -----
 The `OSGeo Board <http://wiki.osgeo.org/wiki/Board_of_Directors>`_ holds ultimate responsibility for all OSGeo activities. The Board requests:
 
-#. [x] A project provide a Project Officer as a contract point:
+1. [x] A project provide a Project Officer as a contract point:
 
  - the project officer is Angelos Tzotsos
 
