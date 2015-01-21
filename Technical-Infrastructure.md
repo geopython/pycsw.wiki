@@ -15,7 +15,7 @@ Nabble forum | http://osgeo-org.1560.x6.nabble.com/pycsw-devel-f5055821.html vis
 IRC | * irc://irc.freenode.net/#pycsw * http://irclogs.geoapt.com/pycsw/ | @kalxas, @tomkralidis
 Open Build Service Packaging / OBS | https://build.opensuse.org/project/show?project=home%3Apycsw | @kalxas
 Launchpad.net Packaging / PPA | https://launchpad.net/~pycsw | @kalxas
-OSGeo-live | http://live.osgeo.org/en/overview/pycsw_overview.html * | @kalxas
+OSGeo-live | http://live.osgeo.org/en/overview/pycsw_overview.html | @kalxas
 PyPI | https://pypi.python.org/pypi/pycsw | @tomkralidis
 Ohloh.net | http://www.ohloh.net/p/pycsw | @tomkralidis
 Wikipedia Entry | https://en.wikipedia.org/wiki/Pycsw | @tomkralidis
