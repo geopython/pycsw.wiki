@@ -123,9 +123,9 @@ Board
 -----
 The `OSGeo Board <http://wiki.osgeo.org/wiki/Board_of_Directors>`_ holds ultimate responsibility for all OSGeo activities. The Board requests:
 
-1. [x] A project provide a Project Officer as a contract point:
+1. [x] A project provide a Project Officer as a contact point:
 
- - the project officer is Angelos Tzotsos
+- the project officer is Angelos Tzotsos
 
 - The Project Officer should be listed at `Officers and Board of Directors <http://www.osgeo.org/content/foundation/board_and_officers.html>`_ and `Contacts <http://wiki.osgeo.org/wiki/Contacts#Software_Projects>`_
 - This person is established when the incubation committee recommends the project for graduation
@@ -142,9 +142,10 @@ Access to OSGeo's `Marketing_Committee <http://wiki.osgeo.org/wiki/Marketing_Com
 - Logo
 - Graphical Image
 
-2. [x] Ideally, stable version(s) of executable applications are bundled with appropriate distributions. In most cases, this will at least include `OSGeo-Live <http://live.osgeo.org/>`_, but may also include `DebianGISm <http://wiki.debian.org/DebianGis>`_, `UbuntuGIS <https://wiki.ubuntu.com/UbuntuGIS>`_, and/or `osgeo4w <http://trac.osgeo.org/osgeo4w/>`_, `ms4w <http://www.maptools.org/ms4w/>`_, etc.)
+2. [x] Ideally, stable version(s) of executable applications are bundled with appropriate distributions. In most cases, this will at least include `OSGeo-Live <http://live.osgeo.org/>`_, but may also include `DebianGIS <http://wiki.debian.org/DebianGis>`_, `UbuntuGIS <https://wiki.ubuntu.com/UbuntuGIS>`_, and/or `osgeo4w <http://trac.osgeo.org/osgeo4w/>`_, `ms4w <http://www.maptools.org/ms4w/>`_, etc.)
 
-- pycsw is part of OSGeo-Live, UbuntuGIS, and DebianGIS
+- pycsw is part of OSGeo-Live, UbuntuGIS, and DebianGIS, openSUSE Application:Geo, PyPI.  See http://pycsw.org/download/
+
 Projects
 --------
 
@@ -160,7 +161,8 @@ The `System Administration Committee <http://wiki.osgeo.org/wiki/SAC>`_ is avail
 
 1. [ ] The following should be set up:
 
-- A http://projectname.osgeo.org domain name TODO: do we need this, or is direct link ok?
+- A http://projectname.osgeo.org domain name
+- TODO: do we need this, or is direct link ok?
 
 2. [x] A project may optionally request SAC help to make use of:
 
