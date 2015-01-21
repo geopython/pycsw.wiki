@@ -13,7 +13,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [x] Open source license(s),
 
-  -  yes, MIT
+  -  yes, MIT for code, Attribution 4.0 International (CC BY 4.0) for docs
 
 - [x]Open communication channels,
   
@@ -48,11 +48,11 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 #. [x] Project documentation is available under an open license. Eg. Creative Commons
 
-- yes, MIT
+- yes, Attribution 4.0 International (CC BY 4.0)
 
 #. [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
 
-- Done.  See https://github.com/geopython/pycsw/wiki/pycsw-Provenance-Review
+- Done.  See https://github.com/geopython/pycsw/wiki/pycsw-Provenance-Review.  Issues documented at https://github.com/geopython/pycsw/labels/osgeo-incubation
 
 #. [x] The project maintains a list of all copyright holders identified in the Provenance Review Document.
 
@@ -60,7 +60,7 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 #. [ ] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
 
-- TODO
+- TODO: need clarification
 
 Processes
 ---------
