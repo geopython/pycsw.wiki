@@ -161,8 +161,8 @@ The `System Administration Committee <http://wiki.osgeo.org/wiki/SAC>`_ is avail
 
 1. [ ] The following should be set up:
 
-- A http://projectname.osgeo.org domain name
-- TODO: do we need this, or is direct link ok?
+- A http://pycsw.osgeo.org domain name
+- not requested: the osgeo.org website should link to pycsw.org
 
 2. [x] A project may optionally request SAC help to make use of:
 
