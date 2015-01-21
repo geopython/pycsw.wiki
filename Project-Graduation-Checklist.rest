@@ -3,7 +3,7 @@
 Incubation Checklist
 ====================
 
-Last updated: 2014-09-13
+Last updated: 2015-01-20
 
 Open
 ----
@@ -50,13 +50,13 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 - yes, MIT
 
-#. [ ] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
+#. [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
 
-- TODO
+- Done.  See https://github.com/geopython/pycsw/wiki/pycsw-Provenance-Review
 
-#. [ ] The project maintains a list of all copyright holders identified in the Provenance Review Document.
+#. [x] The project maintains a list of all copyright holders identified in the Provenance Review Document.
 
-- TODO
+- Done.  See https://github.com/geopython/pycsw/wiki/pycsw-Provenance-Review#copyhold
 
 #. [ ] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
 
@@ -75,15 +75,15 @@ Processes
 
 #. [x] The project has documented its management processes. This is typically done within a Developers Guide or Project Management Plan.
 
-- yes, http://pycsw.org/docs/latest/contributing.html, release planning https://github.com/geopython/pycsw/wiki/Release-Plans, release packaging management https://github.com/geopython/pycsw/wiki/Release-Packaging
+- yes, http://docs.pycsw.org/en/latest/contributing.html, release planning https://github.com/geopython/pycsw/wiki/Release-Plans, release packaging management https://github.com/geopython/pycsw/wiki/Release-Packaging
 
 - The project has a suitable open governance policy ensuring decisions are made, documented and adhered to in a public manner. This typically means a Project Management Committee has been established with a process for adding new members. A robust Project Management Committee will typically draw upon developers, users and key stakeholders from multiple organisations as there will be a greater variety of technical visions and the project is more resilient to a sponsor leaving.
 
-- Yes, PSC and RFC mechanisms exist
+- Yes, PSC (http://pycsw.org/community/psc.html) and RFC (http://pycsw.org/development/rfc/) mechanisms exist
 
 - The project uses public communication channels for decision making to maintain transparency.  E.g. archived email list(s), archived IRC channel(s), public issue tracker.
 
-- yes, irc, mailing list, GitHub issues
+- yes, irc, mailing list, GitHub issues.  See http://pycsw.org/community/
 
 Documentation
 -------------
@@ -144,6 +144,7 @@ Access to OSGeo's `Marketing_Committee <http://wiki.osgeo.org/wiki/Marketing_Com
 
 2. [x] Ideally, stable version(s) of executable applications are bundled with appropriate distributions. In most cases, this will at least include `OSGeo-Live <http://live.osgeo.org/>`_, but may also include `DebianGISm <http://wiki.debian.org/DebianGis>`_, `UbuntuGIS <https://wiki.ubuntu.com/UbuntuGIS>`_, and/or `osgeo4w <http://trac.osgeo.org/osgeo4w/>`_, `ms4w <http://www.maptools.org/ms4w/>`_, etc.)
 
+- pycsw is part of OSGeo-Live, UbuntuGIS, and DebianGIS
 Projects
 --------
 
@@ -151,19 +152,21 @@ Projects
 
 As an example the PostGIS release procedure asks that the release be checked with MapServer, GeoServer and others.
 
+- pycsw works with projects such (upstream: Shapely, OWSLib, pyproj; downstream: CKAN, GeoNode, Open Data Catalog)
+
 SAC
 ---
 The `System Administration Committee <http://wiki.osgeo.org/wiki/SAC>`_ is available to help infrastructure and facilities. Information for this committee is collected as part of the `Project Status Template <http://wiki.osgeo.org/wiki/Project_Status_Template>`_.
 
 1. [ ] The following should be set up:
 
-- A http://projectname.osgeo.org domain name
+- A http://projectname.osgeo.org domain name TODO: do we need this, or is direct link ok?
 
-2. [ ] A project may optionally request SAC help to make use of:
+2. [x] A project may optionally request SAC help to make use of:
 
 - OSGeo issue tracker
 - OSGeo mailing list
 - OSGeo svn
 - http://downloads.osgeo.org
 
-- pycsw uses http://download.osgeo.org/pycsw for downloads and the Projects VM for demo.pycsw.org.  Full details are at https://github.com/geopython/pycsw/wiki/Technical-Infrastructure
+- Done.  pycsw uses http://download.osgeo.org/pycsw for downloads and the Projects VM for demo.pycsw.org.  Full details are at https://github.com/geopython/pycsw/wiki/Technical-Infrastructure .
