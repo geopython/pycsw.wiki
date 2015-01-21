@@ -171,4 +171,4 @@ The `System Administration Committee <http://wiki.osgeo.org/wiki/SAC>`_ is avail
 - OSGeo svn
 - http://downloads.osgeo.org
 
-- Done.  pycsw uses http://download.osgeo.org/pycsw for downloads, http://lists.osgeo.org/pipermail/pycsw-devel for mailing list, and the Projects VM for demo.pycsw.org.  SCM and issue tracker and wiki via GitHub.  Full details are at https://github.com/geopython/pycsw/wiki/Technical-Infrastructure .
+- Done.  pycsw uses http://download.osgeo.org/pycsw for downloads, http://lists.osgeo.org/pipermail/pycsw-devel for mailing list, and the Projects VM for http://demo.pycsw.org.  SCM and issue tracker and wiki via GitHub.  Full details are at https://github.com/geopython/pycsw/wiki/Technical-Infrastructure .
