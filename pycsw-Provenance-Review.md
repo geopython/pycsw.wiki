@@ -71,7 +71,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
         Check license for external BitBucket reference
     -   :white_check_mark: :bangbang:
         [#310](https://github.com/geopython/pycsw/issues/310)
-        check license for external GeoNode reference
+        external GeoNode reference uses GPL
 
 **/pycsw/formats**
 
