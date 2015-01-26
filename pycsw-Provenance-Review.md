@@ -34,7 +34,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
     -   :white_check_mark: :heavy_check_mark:
         [#305](https://github.com/geopython/pycsw/issues/305)
         Update License.txt as an outcome of the OSGeo Code Provenance Review
-    -   :white_check_mark: :bangbang:
+    -   :white_check_mark: :heavy_check_mark:
         [#310](https://github.com/geopython/pycsw/issues/310)
         external GeoNode reference uses GPL
 
