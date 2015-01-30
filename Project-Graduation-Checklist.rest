@@ -60,7 +60,7 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 5. [ ] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
 
-- TODO: need clarification
+- TODO: in progress https://github.com/geopython/pycsw/issues/312
 
 Processes
 ---------
