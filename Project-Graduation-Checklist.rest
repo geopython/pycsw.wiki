@@ -38,7 +38,14 @@ The project has demonstrated that it has an open, active and healthy user and de
   - The project has core developers from 4 organizations and other contributors from downstream projects/organizations such as CKAN and GeoNode.
   - Some statistics for the project can be found at https://www.openhub.net/p/pycsw 
   - Decisions are made openly via mailing lists/IRC
-  - The project powers CSW implementation of data.gov/geoplatform.gov and receives many contributions/fixes through GitHub.
+  - The project powers CSW implementation of numerous high profile activities:
+    - data.gov and geoplatform.gov
+    - data.noaa.gov
+    - numerous deployments in support of US IOOS (http://ioos.noaa.gov)
+    - USGS
+    - US National Geothermal Data System
+    - WMO World Ozone and Ultraviolet Radiation Data Centre
+    and receives many contributions/fixes through GitHub.
 
 Copyright and License
 ---------------------
