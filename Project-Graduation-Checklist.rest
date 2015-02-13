@@ -126,6 +126,8 @@ In order to maintain a consistent level of quality, the project should follow de
 
   - the second step of the release process is to make sure the source passes all OGC CITE tests (steps to run own tests at https://github.com/geopython/pycsw/wiki/OGC-CITE-Compliance)
 
+  - release plans are documented (https://github.com/geopython/pycsw/wiki/Release-Plans)
+
 2. The project follows a documented testing process.
 
 - [x] Ideally, this includes both automated and manual testing
