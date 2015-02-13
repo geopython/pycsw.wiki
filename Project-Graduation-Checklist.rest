@@ -92,16 +92,18 @@ Documentation
 
 - [x] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
 
-  - Substantial user documentation, distributed through GitHub (https://github.com/geopython/pycsw/tree/master/docs) and currently hosted through 'Read the Docs' (http://docs.pycsw.org/en/1.10.1/)
+  - yes, substantial user documentation, distributed through GitHub (https://github.com/geopython/pycsw/tree/master/docs) and currently hosted through 'Read the Docs' (http://docs.pycsw.org/en/1.10.1/)
 
 2. The project has developer documentation:
 
 - [x] Including checkout and build instructions.
 
-  - Checkout and build instructions are outlined with examples: http://docs.pycsw.org/en/1.10.1/installation.html#installing-from-source
+  - yes, checkout and build instructions are outlined with examples: http://docs.pycsw.org/en/1.10.1/installation.html#installing-from-source
 
 - [x] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python applications.
 - [x] Providing sufficient detail for an experience programmer to contribute patches or a new module in accordance with the project's programming conventions.
+
+  - yes, including Coding Guidelines, as well as GitHub Commit Guidelines (http://docs.pycsw.org/en/1.10.1/contributing.html)
 
 Release Procedure
 -----------------
