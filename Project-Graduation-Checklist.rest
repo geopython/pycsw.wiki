@@ -148,6 +148,8 @@ In order to maintain a consistent level of quality, the project should follow de
 
 3. [x] Release and testing processes provide sufficient detail for an experienced programmer to follow.
 
+  - yes, as noted above
+
 OSGeo Committees and Community
 ==============================
 
