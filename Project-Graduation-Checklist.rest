@@ -92,6 +92,8 @@ Documentation
 
 - [x] Including sufficient detail to guide a new user through performing the core functionality provided by the application.
 
+  - Substantial user documentation, distributed through GitHub (https://github.com/geopython/pycsw/tree/master/docs) and currently hosted through 'Read the Docs' (http://docs.pycsw.org/en/1.10.1/)
+
 2. The project has developer documentation:
 
 - [x] Including checkout and build instructions.
