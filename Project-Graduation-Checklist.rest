@@ -97,6 +97,9 @@ Documentation
 2. The project has developer documentation:
 
 - [x] Including checkout and build instructions.
+
+  - Checkout and build instructions are outlined with examples: http://docs.pycsw.org/en/1.10.1/installation.html#installing-from-source
+
 - [x] Including commented code, ideally published for developer use. Examples: javadocs for Java applications, or Sphinx documentation for Python applications.
 - [x] Providing sufficient detail for an experience programmer to contribute patches or a new module in accordance with the project's programming conventions.
 
