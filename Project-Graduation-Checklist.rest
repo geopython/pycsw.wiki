@@ -142,6 +142,8 @@ In order to maintain a consistent level of quality, the project should follow de
 
   - yes, automated testing through travis-ci (http://travis-ci.org/#!/geopython/pycsw) occurs, so that every commit to master must pass
 
+  - manual testing occurs through the OGC-CITE tests
+
   - unit tests exist at https://github.com/geopython/pycsw/tree/master/tester 
 
 - [x] Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests.
