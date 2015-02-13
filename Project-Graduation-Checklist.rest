@@ -3,7 +3,7 @@
 Incubation Checklist
 ====================
 
-Last updated: 2015-01-20
+Last updated: 2015-02-13
 
 Open
 ----
@@ -18,8 +18,8 @@ The project has demonstrated that it has an open, active and healthy user and de
 - [x]Open communication channels,
   
   - mailing list http://lists.osgeo.org/mailman/listinfo/pycsw-devel
-  - IRC #pycsw
-  - google+
+  - IRC #pycsw (on freenode.net)
+  - Google+ Community (https://plus.google.com/communities/104084873011085696113)
 
 - [x] Open decision making process.
 
