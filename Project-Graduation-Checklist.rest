@@ -30,7 +30,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
 
   - release processes are open and documented at https://github.com/geopython/pycsw/wiki/Release-Plans
-  - bugs and features on GitHub 
+  - bugs and features on GitHub at https://github.com/geopython/pycsw/issues
   - discussion in mailing lists both upstream and downstream of pycsw as well as across GitHub https://github.com/search?q=pycsw&type=Issues&utf8=%E2%9C%93
 
 - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Eg. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
