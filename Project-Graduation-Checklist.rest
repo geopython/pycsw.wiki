@@ -35,7 +35,10 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Eg. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
 
-  - the project has core developers from 4 organizations and other contributors from downstream projects/organizations such as CKAN and GeoNode.  Decisions are made openly via mailing lists/irc
+  - The project has core developers from 4 organizations and other contributors from downstream projects/organizations such as CKAN and GeoNode.
+  - Some statistics for the project can be found at https://www.openhub.net/p/pycsw 
+  - Decisions are made openly via mailing lists/IRC
+  - The project is behind CSW implementation of data.gov and receives many contributions/fixes from GitHub.
 
 Copyright and License
 ---------------------
