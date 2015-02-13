@@ -39,6 +39,7 @@ The project has demonstrated that it has an open, active and healthy user and de
   - Some statistics for the project can be found at https://www.openhub.net/p/pycsw 
   - Decisions are made openly via mailing lists/IRC
   - The project powers CSW implementation of numerous high profile activities:
+
     - data.gov and geoplatform.gov
     - data.noaa.gov
     - numerous deployments in support of US IOOS (http://ioos.noaa.gov)
