@@ -122,6 +122,10 @@ In order to maintain a consistent level of quality, the project should follow de
 
 - [x] Which includes execution of the testing process before releasing a stable release.
 
+  - yes, the full release process is documented step-by-step (https://github.com/geopython/pycsw/wiki/Release-Packaging)
+
+  - the second step of the release process is to make sure the source passes all OGC CITE tests (steps to run own tests at https://github.com/geopython/pycsw/wiki/OGC-CITE-Compliance)
+
 2. The project follows a documented testing process.
 
 - [x] Ideally, this includes both automated and manual testing
