@@ -94,6 +94,8 @@ Documentation
 
   - yes, substantial user documentation, distributed through GitHub (https://github.com/geopython/pycsw/tree/master/docs) and currently hosted through 'Read the Docs' (http://docs.pycsw.org/en/1.10.1/)
 
+  - a wiki also exists (https://github.com/geopython/pycsw/wiki)
+
 2. The project has developer documentation:
 
 - [x] Including checkout and build instructions.
