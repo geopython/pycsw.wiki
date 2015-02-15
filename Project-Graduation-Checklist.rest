@@ -23,7 +23,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [x] Open decision making process.
 
-  - Yes.  A Project Steering Committee has been formed.  A process for Request for Proposals (RFP) for significant changes to the source code has been articulated and in operation.
+  - Yes.  A Project Steering Committee has been formed (http://pycsw.org/development/rfc/rfc-1.html).  A process for Request for Proposals (RFP) for significant changes to the source code has been articulated and in operation (http://pycsw.org/development/rfc/).
 
 2. Active and healthy community:
 
