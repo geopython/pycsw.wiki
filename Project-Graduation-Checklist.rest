@@ -38,6 +38,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 
   - The project has 5 core developers from 4 organizations (Environment Canada, National Technical University of Athens, Azavea and OKFN) and 15 contributors from downstream projects/organizations (OKFN, JRC, GSA, Boundless, USGS, World Bank etc).
   - Some statistics (including number of contributors) for the project can be found at https://www.openhub.net/p/pycsw 
+  - Professional Service Providers are already available http://www.osgeo.org/search_profile?SET=1&MUL_TECH%5B%5D=00107 
   - Decisions are made openly via mailing lists/IRC
   - The project powers CSW implementation of numerous high profile activities:
 
