@@ -30,6 +30,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 - [x] The project should have a community of developers and users who actively collaborate and support each other in a healthy way. Eg. collaboration on project activities such as testing, release and feature development.
 
   - Release processes are open and documented at https://github.com/geopython/pycsw/wiki/Release-Plans
+  - Guidelines for creating a release are documented at https://github.com/geopython/pycsw/wiki/Release-Packaging/
   - Bugs and features on GitHub at https://github.com/geopython/pycsw/issues
   - Discussion in mailing lists both upstream and downstream of pycsw as well as across GitHub https://github.com/search?q=pycsw&type=Issues&utf8=%E2%9C%93
 
