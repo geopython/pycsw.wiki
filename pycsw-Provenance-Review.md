@@ -141,7 +141,7 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
     -   :white_check_mark: :bangbang:
         [#306](https://github.com/geopython/pycsw/issues/306)
         Code includes OGC schemas
-    -   :white_check_mark: :bangbang:
+    -   :white_check_mark: :heavy_check_mark:
         [#307](https://github.com/geopython/pycsw/issues/307)
         Code includes W3C schemas
 
