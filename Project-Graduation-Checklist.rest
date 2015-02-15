@@ -71,9 +71,9 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 - Done.  See https://github.com/geopython/pycsw/wiki/pycsw-Provenance-Review#copyhold
 
-5. [ ] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
+5. [x] All code contributors have agreed to abide by the project's license policy, and this agreement has been documented and archived.
 
-- TODO: in progress https://github.com/geopython/pycsw/issues/312
+- Included as part of contribution agreement and tracked under an open ticket on GitHub: https://github.com/geopython/pycsw/issues/312
 
 Processes
 ---------
