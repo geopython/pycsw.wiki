@@ -100,9 +100,9 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/pycsw/plugins/profiles/apiso/schemas**
 
--   :white_check_mark: :bangbang:
+-   :white_check_mark: :heavy_exclamation_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/apiso/schemas) - tomkralidis, kalxas
-    -   :white_check_mark: :bangbang:
+    -   :white_check_mark: :heavy_exclamation_mark:
         [#306](https://github.com/geopython/pycsw/issues/306)
         Code includes OGC schemas
 
@@ -113,9 +113,9 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/pycsw/plugins/profiles/ebrim/schemas**
 
--   :white_check_mark: :bangbang:
+-   :white_check_mark: :heavy_exclamation_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/plugins/profiles/ebrim/schemas) - tomkralidis, kalxas
-    -   :white_check_mark: :bangbang:
+    -   :white_check_mark: :heavy_exclamation_mark:
         [#306](https://github.com/geopython/pycsw/issues/306)
         Code includes OGC schemas
 
@@ -136,9 +136,9 @@ A typical pycsw header can be found in https://github.com/geopython/pycsw/blob/m
 
 **/pycsw/schemas**
 
--   :white_check_mark: :bangbang:
+-   :white_check_mark: :heavy_exclamation_mark:
     [https://github.com/geopython/pycsw/tree/master/pycsw/schemas](https://github.com/geopython/pycsw/tree/master/pycsw/schemas) - tomkralidis, kalxas
-    -   :white_check_mark: :bangbang:
+    -   :white_check_mark: :heavy_exclamation_mark:
         [#306](https://github.com/geopython/pycsw/issues/306)
         Code includes OGC schemas
     -   :white_check_mark: :heavy_check_mark:
