@@ -13,7 +13,7 @@ The project has demonstrated that it has an open, active and healthy user and de
 
 - [x] Open source license(s),
 
-  -  Yes, MIT for code, Attribution 4.0 International (CC BY 4.0) for docs
+  -  Yes, MIT (https://github.com/geopython/pycsw/blob/master/LICENSE.txt) for code, Attribution 4.0 International (CC BY 4.0) (https://github.com/geopython/pycsw/blob/master/docs/license.rst) for docs
 
 - [x]Open communication channels,
   
@@ -33,6 +33,7 @@ The project has demonstrated that it has an open, active and healthy user and de
   - Guidelines for creating a release are documented at https://github.com/geopython/pycsw/wiki/Release-Packaging/
   - Bugs and features on GitHub at https://github.com/geopython/pycsw/issues
   - Discussion in mailing lists both upstream and downstream of pycsw as well as across GitHub https://github.com/search?q=pycsw&type=Issues&utf8=%E2%9C%93
+  - http://pycsw.org/community provides an avenue for community evolution as well a live deployments map / gallery
 
 - [x] Long term viability of the project is demonstrated by showing participation and direction from multiple developers, who come from multiple organizations. Eg. The project is resilient enough to sustain loss of a developer or supporting organization, often referred to as having a high bus factor. Decisions are made openly instead of behind closed doors, which empowers all developers to take ownership of the project and facilitates spreading of knowledge between current and future team members.
 
@@ -42,12 +43,12 @@ The project has demonstrated that it has an open, active and healthy user and de
   - Decisions are made openly via mailing lists/IRC
   - The project powers CSW implementation of numerous high profile activities:
 
-    - data.gov and geoplatform.gov
-    - data.noaa.gov
+    - http://data.gov and http://geoplatform.gov
+    - http://data.noaa.gov
     - numerous deployments in support of US IOOS (http://ioos.noaa.gov)
     - USGS
-    - US National Geothermal Data System
-    - WMO World Ozone and Ultraviolet Radiation Data Centre
+    - US National Geothermal Data System (http://geothermaldata.org/)
+    - WMO World Ozone and Ultraviolet Radiation Data Centre (http://woudc.org)
     and receives many contributions/fixes through GitHub.
 
 Copyright and License
@@ -57,11 +58,11 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 1. [x] All project source code is available under an Open Source license.
 
-- Yes, MIT
+- Yes, MIT (https://github.com/geopython/pycsw/blob/master/LICENSE.txt)
 
 2. [x] Project documentation is available under an open license. Eg. Creative Commons
 
-- Yes, Attribution 4.0 International (CC BY 4.0)
+- Yes, Attribution 4.0 International (CC BY 4.0) (https://github.com/geopython/pycsw/blob/master/docs/license.rst)
 
 3. [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
 
@@ -88,11 +89,11 @@ Processes
 
 1. [x] The project has code under configuration management. Eg, subversion, git.
 
-- Yes, git
+- Yes, git (https://github.com/geopython/pycsw.git)
 
 2. [x] The project uses an issue tracker and keeps the status of the issue tracker up to date.
 
-- Yes, GitHub
+- Yes, GitHub  (https://github.com/geopython/pycsw/issues)
 
 3. [x] The project has documented its management processes. This is typically done within a Developers Guide or Project Management Plan.
 
@@ -152,15 +153,15 @@ In order to maintain a consistent level of quality, the project should follow de
 
   - Yes, automated testing through travis-ci (http://travis-ci.org/#!/geopython/pycsw) occurs, so that every commit to master must pass
 
-  - Manual testing occurs through the OGC-CITE tests
+  - Manual testing occurs through the OGC-CITE (http://cite.opengeospatial.org) tests
 
-  - Integration tests also occur as part of downstream tools like CKAN and GeoNode
+  - Integration tests also occur as part of downstream tools like CKAN and GeoNode (https://github.com/GeoNode/geonode/blob/master/geonode/tests/csw.py)
 
   - Unit tests exist at https://github.com/geopython/pycsw/tree/master/tester 
 
 - [x] Ideally this includes documented conformance to set quality goals, such as reporting Percentage Code Coverage of Unit Tests.
 
-  - Yes, as pycsw is the OGC CSW reference implementation, therefore the goal is always 100% OGC compliance.
+  - Yes, as pycsw is the OGC CSW reference implementation (http://www.opengeospatial.org/resource/products/details/?pid=1104) , therefore the goal is always 100% OGC compliance.
 
 3. [x] Release and testing processes provide sufficient detail for an experienced programmer to follow.
 
