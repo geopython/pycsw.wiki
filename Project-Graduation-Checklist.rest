@@ -46,7 +46,7 @@ The project has demonstrated that it has an open, active and healthy user and de
     - http://data.gov and http://geoplatform.gov
     - http://data.noaa.gov
     - numerous deployments in support of US IOOS (http://ioos.noaa.gov)
-    - USGS
+    - USGS (Coastal Hazards: http://cida.usgs.gov/coastalchangehazardsportal, Coastal and Marine Geology: TBD)
     - US National Geothermal Data System (http://geothermaldata.org/)
     - WMO World Ozone and Ultraviolet Radiation Data Centre (http://woudc.org)
     and receives many contributions/fixes through GitHub.
