@@ -62,7 +62,7 @@ We need to ensure that the project owns or otherwise has obtained the ability to
 
 2. [x] Project documentation is available under an open license. Eg. Creative Commons
 
-- Yes, Attribution 4.0 International (CC BY 4.0) (https://github.com/geopython/pycsw/blob/master/docs/license.rst)
+- Yes, "The documentation is released under the Creative Commons Attribution 4.0 International (CC BY 4.0) license." (https://github.com/geopython/pycsw/blob/master/docs/license.rst)
 
 3. [x] The project code, documentation and data has been adequately vetted to assure it is all properly licensed, and a copyright notice included. As per a `Provenance Review <http://www.osgeo.org/incubator/proces/codereview.html>`_
 
