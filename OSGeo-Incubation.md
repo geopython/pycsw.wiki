@@ -6,7 +6,8 @@
 * Tickets related to Incubation
  * [Open](https://github.com/geopython/pycsw/issues?q=is%3Aopen+is%3Aissue+label%3Aosgeo-incubation)
  * [All](https://github.com/geopython/pycsw/issues?q=is%3Aissue+label%3Aosgeo-incubation)
-* [Motion to Graduate](http://osgeo-org.1560.x6.nabble.com/Recommend-pycsw-Graduation-td5187547.html)
+* [Recommendation to Graduate](http://osgeo-org.1560.x6.nabble.com/Recommend-pycsw-Graduation-td5187547.html)
+* [Motion to Graduate](http://osgeo-org.1560.x6.nabble.com/motion-for-pycsw-graduation-td5188265.html)
 
 ## Links / References
 
