@@ -9,6 +9,7 @@
 * Graduation
  * [Recommendation](http://osgeo-org.1560.x6.nabble.com/Recommend-pycsw-Graduation-td5187547.html)
  * [Motion](http://osgeo-org.1560.x6.nabble.com/motion-for-pycsw-graduation-td5188265.html)
+ * [Board Approval](http://wiki.osgeo.org/wiki/Board_Meeting_2015-03-05#Motions_.28to_be_confirmed_by_email.29)
 
 ## Links / References
 
