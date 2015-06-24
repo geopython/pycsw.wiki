@@ -37,3 +37,4 @@
 |Pacific Islands Ocean Observing System (PacIOOS)|http://oos.soest.hawaii.edu/pacioos/ogc/csw.py?service=CSW&version=2.0.2.&request=GetCapabilities|21.2979,-157.8161|
 |SECOORA Geospatial Catalogue          |http://pycsw.secoora.org/?service=CSW&version=2.0.2.&request=GetCapabilities                            |32.776475,-79.931051|
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
+|UN WFP GeoNode           |http://geonode.wfp.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                                                                                 |41.9, 12.5|
