@@ -9,7 +9,9 @@
 
 * you must ensure that pycsw is running with the CITE test data.  pycsw comes shipped with an SQLite database of the CSW test data in `tests/suites/cite/data/records.db`.  In `default.cfg`, 
 set `repository.database` to `tests/suites/cite/data/records.db`.
- * ensure that `server.maxrecords` is NOT enabled
+ * ensure the following settings
+  * `server.maxrecords` is NOT enabled
+  * `metadata:inspire.enabled` is NOT enabled or set to `false`
 * go to http://cite.opengeospatial.org/teamengine/
 * Click "Start Testing"
 * You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
