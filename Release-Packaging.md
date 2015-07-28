@@ -127,7 +127,6 @@ Email announcement to:
  * pycsw-devel
  * OSGeo-discuss <-- only for final releases
  * OSGeo-announce <-- only for final releases
- * slashgeo.org <-- only for final releases
  * freegis-list <-- only for final releases
  * Twitter
  * Google+
