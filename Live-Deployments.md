@@ -6,6 +6,7 @@
 |NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.990666,-77.026088|
 |DOI Data Catalog                      |https://data.doi.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                              |38.907192,-77.036871|
 |USGS Coastal and Marine Geoscience Portal|http://geoport.whoi.edu/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |41.526498,-70.673086|
+|U.S. Department of State|http://geonode.state.gov/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |39.0437,-77.4875|
 |World Ozone and Ultraviolet Radiation Data Centre (WOUDC)|http://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetCapabilities           |43.782039,-79.468857|
 |SMART Aquifer Characterisation Programme (Journals)|http://portal.smart-project.info/mycsw/csw?service=CSW&version=2.0.2&request=GetCapabilities          |-38.685692,176.07021|
 |SMART Aquifer Characterisation Programme (Services)|http://portal.smart-project.info/pycsw/csw?service=CSW&version=2.0.2&request=GetCapabilities          |-38.685692,176.07021|
