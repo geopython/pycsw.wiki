@@ -11,7 +11,7 @@ Continuous Integration | http://travis-ci.org/#!/geopython/pycsw | @tomkralidis
 Issue Tracker / Wiki | * https://github.com/geopython/pycsw/issues * https://github.com/geopython/pycsw/wiki | @kalxas, @tomkralidis, @ahinz
 Mailing List | http://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo | @kalxas, @tomkralidis
 Google+ Community | https://plus.google.com/communities/104084873011085696113 | @kalxas
-Nabble forum | http://osgeo-org.1560.x6.nabble.com/pycsw-devel-f5055821.html vis OSGeo forum | @jsanz
+Nabble forum | http://osgeo-org.1560.x6.nabble.com/pycsw-devel-f5055821.html via OSGeo forum | @jsanz
 IRC | * irc://irc.freenode.net/#pycsw * http://irclogs.geoapt.com/pycsw/ | @kalxas, @tomkralidis
 Open Build Service Packaging / OBS | https://build.opensuse.org/project/show?project=home%3Apycsw | @kalxas
 Launchpad.net Packaging / PPA | https://launchpad.net/~pycsw | @kalxas
