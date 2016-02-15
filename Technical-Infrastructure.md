@@ -17,7 +17,7 @@ Open Build Service Packaging / OBS | https://build.opensuse.org/project/show?pro
 Launchpad.net Packaging / PPA | https://launchpad.net/~pycsw | @kalxas
 OSGeo-live | http://live.osgeo.org/en/overview/pycsw_overview.html | @kalxas
 PyPI | https://pypi.python.org/pypi/pycsw | @tomkralidis
-Ohloh.net | http://www.ohloh.net/p/pycsw | @tomkralidis
+Open Hub| http://www.ohloh.net/p/pycsw | @tomkralidis
 Wikipedia Entry | https://en.wikipedia.org/wiki/Pycsw | @tomkralidis
 OGC Compliance | http://www.opengeospatial.org/resource/products/details/?pid=1104 | @kalxas
 OGC Reference Implementation | http://cite.opengeospatial.org/reference | @kalxas
