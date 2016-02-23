@@ -9,6 +9,7 @@
 |USGS Coastal and Marine Geoscience Portal|http://geoport.whoi.edu/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |41.526498,-70.673086|
 |U.S. Department of State|http://geonode.state.gov/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |39.0437,-77.4875|
 |World Ozone and Ultraviolet Radiation Data Centre (WOUDC)|http://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetCapabilities           |43.782039,-79.468857|
+|U.S. Naval Research Laboratory|http://geoint.nrlssc.navy.mil/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities           |30.388758,-89.512008|
 |SMART Aquifer Characterisation Programme (Journals)|http://portal.smart-project.info/mycsw/csw?service=CSW&version=2.0.2&request=GetCapabilities          |-38.685692,176.07021|
 |SMART Aquifer Characterisation Programme (Services)|http://portal.smart-project.info/pycsw/csw?service=CSW&version=2.0.2&request=GetCapabilities          |-38.685692,176.07021|
 |US National Geothermal Data System    |http://search.geothermaldata.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities                         |32.221743,-110.926479|
