@@ -16,9 +16,6 @@ Create a release tag against master:
     * update desired branch with `x.y.z` in the following files:
      * `VERSION.txt`
      * `pycsw/__init__.py:__version__`
-     * `etc/dist/opensuse/python-pycsw.spec` <-- only if this is a final release
-     * `etc/dist/osgeolive/install_pycsw.sh` <-- only if this is a final release
-     * `etc/dist/debian/changelog` <-- only if this is a final release
     * commit the above updates:
 
     ```
@@ -170,62 +167,6 @@ http://pycsw.org/
 ```
 
 #### Step 12
-Update OSGeo-Live (for final releases only, not beta or rc releases):
-
-* update pycsw files in http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk as appropriate:
-* http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/bin/install_pycsw.sh
-* http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/overview/pycsw_overview.rst (images if required)
-* http://trac.osgeo.org/osgeo/browser/livedvd/gisvm/trunk/doc/en/quickstart/pycsw_quickstart.rst (images if required)
-
-#### Step 13
-Update openSUSE packages (for final releases only, not beta or rc releases):
-
-* Login to [Open Build Service](https://build.opensuse.org)
-* Branch the pycsw package from [Application:Geo](https://build.opensuse.org/package/show?package=pycsw&project=Application%3AGeo) repository
-* Replace the package [spec file](https://build.opensuse.org/package/view_file?file=pycsw.spec&package=pycsw&project=Application%3AGeo) with the updated `etc/dist/opensuse/pycsw.spec`
-* Update the [changes file](https://build.opensuse.org/package/view_file?file=pycsw.changes&package=pycsw&project=Application%3AGeo)
-* Upload the latest `pycsw-x.y.z.tar.gz` file
-* Wait for the build results and make corrections to `etc/dist/opensuse/pycsw.spec` in case of failures or warnings.
-* If successful submit a pull request to [Application:Geo](https://build.opensuse.org/project/show?project=Application%3AGeo)
-
-#### Step 14
-Update Ubuntu packages (for final releases only, not beta or rc releases):
-
-* Install packaging tools:
-```
-sudo apt-get install devscripts build-essential fakeroot debhelper gnupg pbuilder dh-make
-```
-* Create account and login to [Launchpad](http://launchpad.net)
-* Setup your account with OpenPGP and SSH keys in order to be able to sign off your changes.
-* Download the latest source, rename (as per Debian rules) and unpack:
-```
-wget http://download.osgeo.org/pycsw/pycsw-x.y.z.tar.gz
-mv pycsw-x.y.z.tar.gz pycsw_x.y.z.orig.tar.gz
-tar zxvf pycsw_x.y.z.orig.tar.gz
-```
-* Update the debian installation files in `etc/dist/debian` using your name and e-mail address as published in OpenPGP key above or the packaging will fail.
-* Move debian folder to top level:
-```
-cd pycsw-x.y.z
-mv etc/dist/debian ./
-```
-* Execute debuild to create the package and sign off the .changes and .dsc files
-```
-$ debuild -S
-```
-* Build locally to make sure everything works before publishing the package (optional but recommended):
-```
-cd ..
-sudo pbuilder --build pycsw_x.y.z-0.dsc
-```
-* Upload the sources to Launchpad with:
-```
-dput ppa:pycsw/devel pycsw_x.y.z-0.changes
-```
-* Wait for package to [build](https://launchpad.net/~pycsw/+archive/devel/+packages) successfully
-* After testing the created deb files, contact [UbuntuGIS](https://launchpad.net/~ubuntugis) team to pull the new pycsw packages to official repository.
-
-#### Step 15
 Upload to PyPi (for final releases)
 ```
 git checkout x.y.z
@@ -239,7 +180,7 @@ python setup.py sdist register -r https://testpypi.python.org/pypi  # (testpypi 
 python setup.py sdist upload -r https://testpypi.python.org/pypi
 ```
 
-#### Step 16
+#### Step 13
 
 Update https://en.wikipedia.org/wiki/Pycsw (for final releases)
 
