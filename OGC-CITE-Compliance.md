@@ -33,7 +33,7 @@ set `repository.database` to `tests/suites/cite/data/records.db`.
 At this point the OGC CITE tests will execute and results for the session will be returned.
 
 ## Demo Server
-The demo server at http://demo.pycsw.org/cite/csw?service=CSW&version=2.0.2&request=GetCapabilities is configured with the CITE CSW test data.  You can use the demo server against CITE for checking against latest master in Git.  The demo server is pycsw's official [OGC Reference Implementation](http://www.opengeospatial.org/resource/products/details/?pid=1104).
+The demo server at http://demo.pycsw.org/cite/csw is configured with the CITE CSW test data.  You can use the demo server against CITE for checking against latest master in Git.  The demo server is pycsw's official [OGC Reference Implementation](http://www.opengeospatial.org/resource/products/details/?pid=1104).
 
 ### Access
 ssh to `demo.pycsw.org` using your OSGeo username/password.  The entire setup is in `/osgeo/demo.pycsw.org/` as a Python virtualenv as per https://github.com/geopython/demo.pycsw.org where:
