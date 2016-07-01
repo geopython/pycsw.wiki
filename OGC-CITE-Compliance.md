@@ -7,7 +7,7 @@
 
 ## OGC CSW 3.0.0
 * Test suite info: http://cite.opengeospatial.org/te2/about/cat30/3.0.0/site/
-* The test suite is designed to run with any test data
+* The test suite is designed to run with any test data.  The CITE data that comes with pycsw works just fine
  
 ## How to run your own CITE Tests
 
