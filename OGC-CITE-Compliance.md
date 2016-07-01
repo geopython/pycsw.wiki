@@ -2,10 +2,11 @@
 * TEAM Engine: http://cite.opengeospatial.org/teamengine/
 
 ## OGC CSW 2.0.2 
-* Test suite: http://cite.opengeospatial.org/test_engine/csw/2.0.2
-* Test data: http://cite.opengeospatial.org/files/data-csw-2.0.2.zip
+* Test suite info: http://cite.opengeospatial.org/te2/about/csw/2.0.2/site/
+* Test data: http://cite.opengeospatial.org/te2/about/csw/2.0.2/site/data/csw-2.0.2-data.zip
 
 ## OGC CSW 3.0.0
+* Test suite info: http://cite.opengeospatial.org/te2/about/cat30/3.0.0/site/
 * The test suite is designed to run with any test data
  
 ## How to run your own CITE Tests
