@@ -4,14 +4,18 @@
 ## OGC CSW 2.0.2 
 * Test suite: http://cite.opengeospatial.org/test_engine/csw/2.0.2
 * Test data: http://cite.opengeospatial.org/files/data-csw-2.0.2.zip
+
+## OGC CSW 3.0.0
+* The test suite is designed to run with any test data
  
-## To run your own CITE Test
+## How to run your own CITE Tests
 
 * you must ensure that pycsw is running with the CITE test data.  pycsw comes shipped with an SQLite database of the CSW test data in `tests/suites/cite/data/records.db`.  In `default.cfg`, 
 set `repository.database` to `tests/suites/cite/data/records.db`.
  * ensure the following settings
   * `server.maxrecords` is NOT enabled
   * `metadata:inspire.enabled` is NOT enabled or set to `false`
+  * `metadata:main:contact_email` is set to an email address value (CITE CSW 3.0 test requirement).  The email is not used per se by CITE, but CITE checks for the email pattern in the CSW 3.0 OpenSearch tests.
 * go to http://cite.opengeospatial.org/teamengine/
 * Click "Start Testing"
 * You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
@@ -19,10 +23,11 @@ set `repository.database` to `tests/suites/cite/data/records.db`.
 * Set the following:
  * Organization: OGC
  * Standard: CSW
- * Version: 2.0.2
- * Test Suite Rev: `<choose latest revision>`
+ * Version: 2.0.2 or 3.0.0
 * Click "Start a New Test Session"
-* Enter the full GetCapabiilties URL (i.e. http://host/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities)
+* Enter the full GetCapabilities URL
+ * CSW 2.0.2: http://host/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities
+ * CSW 3.0.0: http://host/pycsw/csw.py
 
 At this point the OGC CITE tests will execute and results for the session will be returned.
 
