@@ -17,6 +17,9 @@ set `repository.database` to `tests/suites/cite/data/records.db`.
   * `server.maxrecords` is NOT enabled
   * `metadata:inspire.enabled` is NOT enabled or set to `false`
   * `metadata:main:contact_email` is set to an email address value (CITE CSW 3.0 test requirement).  The email is not used per se by CITE, but CITE checks for the email pattern in the CSW 3.0 OpenSearch tests
+
+### Using CITE services
+
 * go to http://cite.opengeospatial.org/teamengine/
 * Click "Start Testing"
 * You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
@@ -31,6 +34,10 @@ set `repository.database` to `tests/suites/cite/data/records.db`.
  * CSW 3.0.0: http://host/pycsw/csw.py
 
 At this point the OGC CITE tests will execute and results for the session will be returned.
+
+### Running CITE locally
+
+See the following [Gist](https://gist.github.com/tomkralidis/58cb3ff0a383f9579f46) which allows for downloading the CITE tests locally and executing them on the command line.
 
 ## Demo Server
 The demo server at http://demo.pycsw.org/cite/csw is configured with the CITE CSW test data.  You can use the demo server against CITE for checking against latest master in Git.  The demo server is pycsw's official [OGC Reference Implementation](http://www.opengeospatial.org/resource/products/details/?pid=1104).
