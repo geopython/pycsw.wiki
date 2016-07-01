@@ -16,7 +16,7 @@ set `repository.database` to `tests/suites/cite/data/records.db`.
  * ensure the following settings
   * `server.maxrecords` is NOT enabled
   * `metadata:inspire.enabled` is NOT enabled or set to `false`
-  * `metadata:main:contact_email` is set to an email address value (CITE CSW 3.0 test requirement).  The email is not used per se by CITE, but CITE checks for the email pattern in the CSW 3.0 OpenSearch tests.
+  * `metadata:main:contact_email` is set to an email address value (CITE CSW 3.0 test requirement).  The email is not used per se by CITE, but CITE checks for the email pattern in the CSW 3.0 OpenSearch tests
 * go to http://cite.opengeospatial.org/teamengine/
 * Click "Start Testing"
 * You will be asked to login.  If you do not have a CITE username/password, you must register to continue                           
