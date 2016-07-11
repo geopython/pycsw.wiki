@@ -78,7 +78,7 @@ zip -r pycsw-x.y.z.zip pycsw-x.y.z
 ```
 
 #### Step 7
-Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/
+Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/pycsw
 
 ```
 scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo/download/pycsw
