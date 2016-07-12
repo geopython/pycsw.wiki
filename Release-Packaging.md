@@ -125,6 +125,7 @@ Email announcement to:
  * OSGeo-discuss <-- only for final releases
  * OSGeo-announce <-- only for final releases
  * freegis-list <-- only for final releases
+ * GeoPython <-- only for final releases
  * Twitter
  * Google+
 
