@@ -1,3 +1,5 @@
+### 11 March 2015: pycsw became an OSGeo project.  The pages below are for reference.  Thanks to @jmckenna for mentoring the project through incubation!
+
 * [Incubation Application](http://trac.osgeo.org/osgeo/ticket/1029)
 * [Motion to enter Incubation](http://osgeo-org.1560.x6.nabble.com/Motion-for-pycsw-to-enter-Incubation-process-td5041717.html) -- [passed](http://osgeo-org.1560.x6.nabble.com/motion-passed-pycsw-to-enter-OSGeo-Incubation-td5043830.html)
 * [Project Status](Project-Status)
