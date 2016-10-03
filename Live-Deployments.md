@@ -39,6 +39,7 @@
 |Open San Diego                        |http://maps.opensandiego.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities            |32.715329,-117.157255|
 |Istituto Geografico Militare (beta test) |http://www.igmi.org/cgi-bin/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |43.77731667,11.26031667|
 |CLIMB Geoportal                       |http://lgi-climbsrv.geographie.uni-kiel.de/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|48.136720,11.576754|
+|Rolling Deck to Repository (R2R) Program                       |http://api.rvdata.us/catalog?service=CSW&version=2.0.2&request=GetCapabilities|41.011308,-73.913293|
 |Pacific Islands Ocean Observing System (PacIOOS)|http://oos.soest.hawaii.edu/pacioos/ogc/csw.py?service=CSW&version=2.0.2.&request=GetCapabilities|21.2979,-157.8161|
 |SECOORA Geospatial Catalogue          |http://pycsw.secoora.org/?service=CSW&version=2.0.2.&request=GetCapabilities                            |32.776475,-79.931051|
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
