@@ -46,3 +46,4 @@
 |pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
 |UN WFP GeoNode           |http://geonode.wfp.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                                                                                 |41.9, 12.5|
 |geopole.org Geospatial Catalogue     |http://csw.geopole.org/?service=CSW&version=2.0.2&request=GetCapabilities                           |47.376887,8.541694|
+|Copernicus Atmosphere Monitoring Service Product Catalogue|http://cams-dev.ecmwf.int:8080/?service=CSW&version=2.0.2&request=GetCapabilities|51.454265,-0.978130|
