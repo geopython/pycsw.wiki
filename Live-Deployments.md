@@ -9,7 +9,7 @@
 |DOI Data Catalog                      |https://data.doi.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                              |38.907192,-77.036871|
 |USGS Coastal and Marine Geoscience Portal|http://geoport.whoi.edu/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |41.526498,-70.673086|
 |U.S. Department of State|http://geonode.state.gov/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |39.0437,-77.4875|
-|Harvard Hypermap|http://hh.worldmap.harvard.edu/registry/search/csw?service=CSW&version=2.0.2&request=GetCapabilities|42.373616,-71.109734|
+|Harvard Hypermap|http://hh.worldmap.harvard.edu/registry/hypermap/csw?service=CSW&version=2.0.2&request=GetCapabilities|42.373616,-71.109734|
 |World Ozone and Ultraviolet Radiation Data Centre (WOUDC)|http://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetCapabilities           |43.782039,-79.468857|
 |U.S. Naval Research Laboratory|http://geoint.nrlssc.navy.mil/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities           |30.388758,-89.512008|
 |GMU-CSISS Catalogue Service for Unidata|http://cube.csiss.gmu.edu/srv/csw?service=CSW&version=2.0.2&request=GetCapabilities           |38.846224,-77.306373|
