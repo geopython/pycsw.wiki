@@ -4,4 +4,8 @@ OSGeo participates in the [Google Summer of Code (GSoC)](https://developers.goog
 
 This page lists pycsw ideas for inclusion in OSGeo's yearly submissions to GSoC.
 
-## 2017 
+## 2017
+* OGC Filter abstraction (pyfes)
+* ElasticSearch backend
+* admin HTTP API
+
