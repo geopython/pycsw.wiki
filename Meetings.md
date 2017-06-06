@@ -1,6 +1,8 @@
 ## Dev Meetings
-- [2017-01-09](Meetings-2017-01-09)
-- [2017-02-06](Meetings-2017-02-06)
-- [2017-03-06](Meetings-2017-03-06)
-- [2017-05-10](Meetings-2017-05-10)
+
+> Note: list order is date descending
 - [2017-06-12](Meetings-2017-06-12)
+- [2017-05-10](Meetings-2017-05-10)
+- [2017-03-06](Meetings-2017-03-06)
+- [2017-02-06](Meetings-2017-02-06)
+- [2017-01-09](Meetings-2017-01-09)
