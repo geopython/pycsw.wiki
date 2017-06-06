@@ -15,7 +15,6 @@ Create a release tag against master:
 
     * update desired branch with `x.y.z` in the following files:
      * `VERSION.txt`
-     * `pycsw/__init__.py:__version__`
     * commit the above updates:
 
     ```
@@ -105,7 +104,6 @@ git push origin x.y
 If applicable (for final releases only, not beta or rc releases), update master with the development version to `x.y-dev` in the following files:
 
  * `VERSION.txt`
- * `pycsw/__init__.py:__version__`
 
 ...and then `git push origin master`
 
