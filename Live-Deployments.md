@@ -47,3 +47,4 @@
 |UN WFP GeoNode           |http://geonode.wfp.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                                                                                 |41.9, 12.5|
 |geopole.org Geospatial Catalogue     |http://csw.geopole.org/?service=CSW&version=2.0.2&request=GetCapabilities                           |47.376887,8.541694|
 |Copernicus Atmosphere Monitoring Service Product Catalogue|http://apps.ecmwf.int/csw/?service=CSW&version=2.0.2&request=GetCapabilities |51.454265,-0.978130|
+|EODC Data Catalogue                    |https://pycsw.eodc.eu|48.196017,16.369543|
