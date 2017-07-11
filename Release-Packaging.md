@@ -176,12 +176,11 @@ Upload to PyPi (for final releases)
 git checkout x.y.z
 python setup.py sdist upload
 ```
-* Note: for alpha/beta/rc releases, use [TestPyPI](https://wiki.python.org/moin/TestPyPI)
+* Note: for alpha/beta/rc releases, use [TestPyPI](https://test.pypi.org)
 ```
 git checkout x.y.z-beta1
 # if package is not registered
-python setup.py sdist register -r https://testpypi.python.org/pypi  # (testpypi gets wiped clean regularly)
-python setup.py sdist upload -r https://testpypi.python.org/pypi
+python setup.py sdist upload -r https://test.pypi.org/legacy/
 ```
 
 #### Step 13
