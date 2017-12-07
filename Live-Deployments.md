@@ -7,7 +7,7 @@
 |IOOS Catalog                          |https://data.ioos.us/csw?service=CSW&version=2.0.2&request=GetCapabilities |39.004150,-77.039175|
 |NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.990666,-77.026088|
 |DOI Data Catalog                      |https://data.doi.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                              |38.907192,-77.036871|
-|USGS Coastal and Marine Geoscience Portal|http://geoport.whoi.edu/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |41.526498,-70.673086|
+|USGS Coastal and Marine Geoscience Portal|http://gamone.whoi.edu/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |41.526498,-70.673086|
 |U.S. Department of State|http://geonode.state.gov/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                        |39.0437,-77.4875|
 |Harvard Hypermap|http://hh.worldmap.harvard.edu/registry/hypermap/csw?service=CSW&version=2.0.2&request=GetCapabilities |42.373616,-71.109734|
 |World Ozone and Ultraviolet Radiation Data Centre (WOUDC)|http://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetCapabilities           |43.782039,-79.468857|
