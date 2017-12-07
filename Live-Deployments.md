@@ -13,8 +13,7 @@
 |World Ozone and Ultraviolet Radiation Data Centre (WOUDC)|http://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetCapabilities           |43.782039,-79.468857|
 |U.S. Naval Research Laboratory|http://geoint.nrlssc.navy.mil/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities           |30.388758,-89.512008|
 |GMU-CSISS Catalogue Service for Unidata|http://cube.csiss.gmu.edu/srv/csw?service=CSW&version=2.0.2&request=GetCapabilities           |38.846224,-77.306373|
-|SMART Aquifer Characterisation Programme (Journals)|http://portal.smart-project.info/mycsw/csw?service=CSW&version=2.0.2&request=GetCapabilities          |-38.685692,176.07021|
-|SMART Aquifer Characterisation Programme (Services)|http://portal.smart-project.info/pycsw/csw?service=CSW&version=2.0.2&request=GetCapabilities          |-38.685692,176.07021|
+|SMART Aquifer Characterisation Groundwater Hub Data Catalogue|http://portal.smart-project.info/pycsw/csw?service=CSW&version=2.0.2&request=GetCapabilities          |-38.685692,176.07021|
 |US National Geothermal Data System    |http://search.geothermaldata.org/csw?service=CSW&Version=2.0.2&request=GetCapabilities                         |32.221743,-110.926479|
 |Sistema de Informações Geográficas CIGA |http://mapas.ciga.sc.gov.br/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities           | -27.596904,-48.549454|
 |USGS Coastal Hazards Geospatial Catalogue  |http://cida.usgs.gov/coastalchangehazardsportal/csw/?service=CSW&version=2.0.2&request=GetCapabilities      |43.097217,-89.504288|
