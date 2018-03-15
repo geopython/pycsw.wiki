@@ -4,3 +4,5 @@ The pycsw team will meet at the [OSGeo Code Sprint 2018](https://wiki.osgeo.org/
 - elasticsearch repository plugin
 - roadmap to pycsw 3
 - [bug fixes](https://github.com/geopython/pycsw/issues)
+- performance improvements (database model)
+- profile extensions
