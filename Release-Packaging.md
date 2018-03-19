@@ -8,7 +8,7 @@ The following are step by step instructions on how to package a release.
 Make sure the source builds and works locally, and the docs build with no errors
 
 #### Step 2
-Make sure the source passes all OGC CITE tests (see [[OGC-CITE-Compliance]] for instructions) and unit tests (`paver test`)
+Make sure the source passes all OGC CITE tests (see [[OGC-CITE-Compliance]] for instructions) and unit tests (`py.test -k "not harvesting"`)
 
 #### Step 3
 Create a release tag against master:
