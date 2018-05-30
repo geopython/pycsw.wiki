@@ -6,7 +6,7 @@ End: [Wednesday 11 July 2018 1500h UTC](https://www.timeanddate.com/worldclock/m
 
 ## Location
 
-- Athens, Greece, NTUA campus
+- [Athens, Greece, NTUA campus](https://www.openstreetmap.org/node/1077953249#map=18/37.97747/23.78249)
 - Online: https://gitter.im/geopython/pycsw
 
 ## Attendees
