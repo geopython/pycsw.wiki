@@ -28,6 +28,7 @@ End: [Wednesday 11 July 2018 1500h UTC](https://www.timeanddate.com/worldclock/m
 
 ### 11 July 2018
 - 3.x roadmap definition (continued)
+- draft model
 - implementation plan
 - meeting review (results, next steps, reporting)
 
