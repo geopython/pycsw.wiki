@@ -22,6 +22,7 @@ End: [Wednesday 11 July 2018 1500h UTC](https://www.timeanddate.com/worldclock/m
 
 ### 10 July 2018
 - review of future requirements for 3.x
+ - https://github.com/geopython/pycsw/wiki/pycsw-3
 - review / relation to forthcoming OGC CSW 4 efforts
 - 3.x roadmap definition
 
