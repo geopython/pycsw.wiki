@@ -1,6 +1,7 @@
 ## Dev Meetings
 
 > Note: list order is date descending
+- [2018-09-24](Meetings-2018-09-24)
 - [2018 pycsw 3 roadmap / dev](2018-pycsw-3-roadmap-dev-meeting)
 - [2018-06-04](Meetings-2018-06-04)
 - [2018-04-23](Meetings-2018-04-23)
