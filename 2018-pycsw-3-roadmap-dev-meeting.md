@@ -34,17 +34,17 @@ End: [Wednesday 11 July 2018 1500h UTC](https://www.timeanddate.com/worldclock/m
 
 ## Notes
 - OGC CSW 4 efforts slowly building
- - so far it appears that CSW 4 will be similar to WFS 3 (OpenAPI, JSON) with a different information model
- - extension mechanism for CSW 4 (search)
+  - so far it appears that CSW 4 will be similar to WFS 3 (OpenAPI, JSON) with a different information model
+  - extension mechanism for CSW 4 (search)
 - similar architecture as WFS 3 (clean break from traditional OGC service architecture)
 - should pycsw 3 be a clean break as well?
- - should pycsw 3 support ONLY CSW 4 or previous versions of CSW as well?
- - should pycsw 2.x support ONLY CSW 3 and less?
+  - should pycsw 3 support ONLY CSW 4 or previous versions of CSW as well?
+  - should pycsw 2.x support ONLY CSW 3 and less?
 - provide an autorun functionality to run pycsw by loading a directory of metadata
 - pygeoapi provides WFS 3 server functionality
 - pycsw 3 could be a pygeoapi implementation with additions for CSW 4 specifics
- - information model
- - search
+  - information model
+  - search
 
 ## Decisions
 
