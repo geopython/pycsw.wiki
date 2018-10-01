@@ -45,6 +45,10 @@ End: [Wednesday 11 July 2018 1500h UTC](https://www.timeanddate.com/worldclock/m
 - pycsw 3 could be a pygeoapi implementation with additions for CSW 4 specifics
   - information model
   - search
+- backends: PostGIS, SQLite3, ElasticSearch with default being SQLite as in pycsw 2.x basically what we discussed was that we need to keep Postgres around, most production systems use it
+ - we need to make the SQLite3 fulltext story better
+
+
 
 ## Decisions
 
