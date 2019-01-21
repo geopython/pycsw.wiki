@@ -1,9 +1,9 @@
 Component | Details | Project Contact
 --- | --- | ---
 Domain Name Registration / DNS | [http://godaddy.com](https://www.whois.com/whois/pycsw.org) | @tomkralidis
-Website | http://pycsw.org/ (runs https://github.com/geopython/pycsw.org) via GitHub pages.  Blog on http://planet.osgeo.org | @kalxas, @tomkralidis
+Website | https://pycsw.org/ (runs https://github.com/geopython/pycsw.org) via GitHub pages.  Blog on http://planet.osgeo.org | @kalxas, @tomkralidis
 Website Analytics | Google Analytics | @tomkralidis
-Read the Docs | https://pycsw.readthedocs.org (CNAME from http://docs.pycsw.org) | @kalxas, @tomkralidis
+Read the Docs | https://pycsw.readthedocs.io (CNAME from https://docs.pycsw.org) | @kalxas, @tomkralidis
 Demo Server | http://demo.pycsw.org/ (runs https://github.com/geopython/demo.pycsw.org) via [OSGeo Adhoc VM](http://wiki.osgeo.org/wiki/AdhocVM) (`adhoc.osgeo.osuosl.org:/osgeo/demo.pycsw.org`) | @kalxas, @tomkralidis
 Downloads | http://download.osgeo.org/pycsw/ via [OSGeo Download Server](http://wiki.osgeo.org/wiki/Download_Server (`download.osgeo.org:/osgeo/download/pycsw/`) | @kalxas, @tomkralidis
 Source Code Management | https://github.com/geopython/pycsw | @kalxas, @tomkralidis, @ahinz
