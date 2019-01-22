@@ -1,4 +1,4 @@
-![pycsw](http://pycsw.org/img/pycsw-logo.png)
+![pycsw](https://pycsw.org/img/pycsw-logo-vertical.png)
 
 ![Certified OGC Compliant](http://portal.opengeospatial.org/public_ogc/compliance/Certified_OGC_Compliant_Logo_Web.gif)
 
