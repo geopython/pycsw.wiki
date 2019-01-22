@@ -9,15 +9,15 @@ Downloads | http://download.osgeo.org/pycsw/ via [OSGeo Download Server](http://
 Source Code Management | https://github.com/geopython/pycsw | @kalxas, @tomkralidis, @ahinz
 Continuous Integration | http://travis-ci.org/#!/geopython/pycsw | @tomkralidis
 Issue Tracker / Wiki | * https://github.com/geopython/pycsw/issues * https://github.com/geopython/pycsw/wiki | @kalxas, @tomkralidis, @ahinz
-Mailing List | http://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo | @kalxas, @tomkralidis
+Mailing List | https://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo | @kalxas, @tomkralidis
 Google+ Community | https://plus.google.com/communities/104084873011085696113 | @kalxas
 Nabble forum | http://osgeo-org.1560.x6.nabble.com/pycsw-devel-f5055821.html via OSGeo forum | @jsanz
 IRC | * irc://irc.freenode.net/#pycsw * http://irclogs.geoapt.com/pycsw/ | @kalxas, @tomkralidis
 Open Build Service Packaging / OBS | https://build.opensuse.org/project/show?project=home%3Apycsw | @kalxas
 Launchpad.net Packaging / PPA | https://launchpad.net/~pycsw | @kalxas
-OSGeo-live | http://live.osgeo.org/en/overview/pycsw_overview.html | @kalxas
+OSGeo-live | https://live.osgeo.org/en/overview/pycsw_overview.html | @kalxas
 PyPI | https://pypi.python.org/pypi/pycsw | @tomkralidis
-Open Hub| http://www.ohloh.net/p/pycsw | @tomkralidis
+Open Hub| https://www.openhub.net/p/pycsw | @tomkralidis
 Wikipedia Entry | https://en.wikipedia.org/wiki/Pycsw | @tomkralidis
-OGC Compliance | http://www.opengeospatial.org/resource/products/details/?pid=1104 | @kalxas
-OGC Reference Implementation | http://cite.opengeospatial.org/reference | @kalxas
+OGC Compliance | https://www.opengeospatial.org/resource/products/details/?pid=1104 | @kalxas
+OGC Reference Implementation | https://cite.opengeospatial.org/reference | @kalxas
