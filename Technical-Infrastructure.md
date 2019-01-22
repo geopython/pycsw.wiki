@@ -1,6 +1,6 @@
 Component | Details | Project Contact
 --- | --- | ---
-Domain Name Registration / DNS | [http://godaddy.com](https://www.whois.com/whois/pycsw.org) | @tomkralidis
+Domain Name Registration / DNS | [https://godaddy.com](https://www.whois.com/whois/pycsw.org) | @tomkralidis
 Website | https://pycsw.org/ (runs https://github.com/geopython/pycsw.org) via GitHub pages.  Blog on http://planet.osgeo.org | @kalxas, @tomkralidis
 Website Analytics | Google Analytics | @tomkralidis
 Read the Docs | https://pycsw.readthedocs.io (CNAME from https://docs.pycsw.org) | @kalxas, @tomkralidis
