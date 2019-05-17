@@ -174,7 +174,8 @@ pycsw is Open Source, released under an MIT license, and runs on all major platf
 Upload to PyPi (for final releases)
 ```
 git checkout x.y.z
-python setup.py sdist upload
+python setup.py sdist bdist_wheel --universal
+twine upload dist/*.gz dist/*.whl
 ```
 * Note: for alpha/beta/rc releases, use [TestPyPI](https://test.pypi.org)
 ```
