@@ -49,4 +49,4 @@
 |EODC Data Catalogue                    |https://csw.eodc.eu/?service=CSW&version=2.0.2&request=GetCapabilities|48.196017,16.369543|
 |Discovery Metadata System,<br/> British Antarctic Survey|https://api.bas.ac.uk/data/metadata/csw/v1?service=CSW&version=2.0.2&request=GetCapabilities |52.213,0.080|
 |World Glacier Monitoring Service CSW Catalogue|https://geoserver.geo.uzh.ch/wgms/csw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities|47.376888,8.541694|
-|EU Ecopotential Project|http://95.216.157.254:8081/?service=CSW&version=2.0.2&request=GetCapabilities|50.850346,4.351721|
+|EU Ecopotential Project|http://data.ecopotential-project.eu:8081/?service=CSW&version=2.0.2&request=GetCapabilities|50.850346,4.351721|
