@@ -1,1 +1,1 @@
-[http://pycsw.org](http://pycsw.org)
+[https://pycsw.org](https://pycsw.org)
