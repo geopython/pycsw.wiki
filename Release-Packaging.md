@@ -110,13 +110,13 @@ If applicable (for final releases only, not beta or rc releases), update master 
 #### Step 11
 
 If major release:
- * in `pycsw.org` repository branch:
-  * # create `development/announce/x.y.z.md` by pasting release announcement
-  * git add development/announce/x.y.z.md
-  * # ref new page in `development/announce/index.md`
-  * vi development/announce/index.md
-  * git commit -m 'add release announcement page' development/
-  * git push origin gh-pages
+ * in `pycsw.org` repository `gh-pages` branch:
+   * # create `development/announce/x.y.z.md` by pasting release announcement
+   * git add development/announce/x.y.z.md
+   * # ref new page in `development/announce/index.md`
+   * vi development/announce/index.md
+   * git commit -m 'add release announcement page' development/
+   * git push origin gh-pages
 
 Email announcement to:
  * pycsw-devel
