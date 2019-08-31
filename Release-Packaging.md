@@ -88,7 +88,7 @@ Add the x.y.z documentation to readthedocs.org
 * go to https://readthedocs.org/projects/pycsw/
 * under 'Build a version', select 'latest' and click 'Build'
  * this will cause readthedocs.org to sync release tags, new version will appear
-* go to https://readthedocs.org/dashboard/pycsw/versions/
+* go to https://readthedocs.org/projects/pycsw/versions/
 * find x.y.z
 * click 'Active' and ensure visibility is set to 'Public'
 * click 'Submit'
