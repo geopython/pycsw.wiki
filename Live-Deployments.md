@@ -3,7 +3,7 @@
 |Data.gov Catalog (collections)        |https://catalog.data.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                           |38.907231,-77.036464|
 |Data.gov Catalog (all metadata)       |https://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                       |38.907231,-77.036464|
 |LINZ Data Service                     |http://data.linz.govt.nz/services/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |-41.286460,174.776236|
-|Data.gov.uk                   |http://data.gov.uk/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |51.507351,-0.127758|
+|Data.gov.uk                   |https://data.gov.uk/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |51.507351,-0.127758|
 |Geodata.gov.gr geodata.gov.gr CSW Geospatial Catalogue|http://geodata.gov.gr/csw?service=CSW&version=2.0.2&request=GetCapabilities             |38.054956,23.807655|
 |IOOS Catalog                          |https://data.ioos.us/csw?service=CSW&version=2.0.2&request=GetCapabilities |39.004150,-77.039175|
 |NOAA Data Catalog                     |https://data.noaa.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                             |38.990666,-77.026088|
