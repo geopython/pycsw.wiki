@@ -108,6 +108,20 @@ If applicable (for final releases only, not beta or rc releases), update master 
 ...and then `git push origin master`
 
 #### Step 11
+Upload to PyPi (for final releases)
+```
+git checkout x.y.z
+python setup.py sdist bdist_wheel --universal
+twine upload dist/*.gz dist/*.whl
+```
+* Note: for alpha/beta/rc releases, use [TestPyPI](https://test.pypi.org)
+```
+git checkout x.y.z-beta1
+# if package is not registered
+python setup.py sdist upload -r https://test.pypi.org/legacy/
+```
+
+#### Step 12
 
 If major release:
  * in `pycsw.org` repository `gh-pages` branch:
@@ -122,10 +136,7 @@ Email announcement to:
  * pycsw-devel
  * OSGeo-discuss <-- only for final releases
  * OSGeo-announce <-- only for final releases
- * freegis-list <-- only for final releases
- * GeoPython <-- only for final releases
  * Twitter
- * Google+
 
 ### Message Template
 
@@ -155,7 +166,7 @@ Testers and developers are welcome.
 
 The pycsw developer team.
 
-http://pycsw.org/
+https://pycsw.org
 ```
 Note: for announcing to new communities, add:
 
@@ -167,22 +178,8 @@ pycsw fully implements the OpenGIS Catalogue Service Implementation Specificatio
 pycsw allows for the publishing and discovery of [[geospatial]] metadata via numerous APIs (CSW 2/CSW 3, OpenSearch, OAI-PMH, SRU). Existing repositories of geospatial metadata can also be exposed, providing a standards-based metadata and catalogue component of spatial data infrastructures.
 
 pycsw is Open Source, released under an MIT license, and runs on all major platforms (Windows, Linux, Mac OS X).
-
 ```
 
-#### Step 12
-Upload to PyPi (for final releases)
-```
-git checkout x.y.z
-python setup.py sdist bdist_wheel --universal
-twine upload dist/*.gz dist/*.whl
-```
-* Note: for alpha/beta/rc releases, use [TestPyPI](https://test.pypi.org)
-```
-git checkout x.y.z-beta1
-# if package is not registered
-python setup.py sdist upload -r https://test.pypi.org/legacy/
-```
 
 #### Step 13
 
