@@ -25,7 +25,7 @@ Create a release tag against master:
 
     * in the `pycsw.org` repository, update:
      * `docs/index.md` <-- only if this is a final release
-     * `download/index.md` to set the current release URL to http://download.osgeo.org/pycsw-x.y.z.tar.gz and http://download.osgeo.org/pycsw-x.y.z.zip
+     * `download/index.md` to set the current release URL to https://download.osgeo.org/pycsw-x.y.z.tar.gz and https://download.osgeo.org/pycsw-x.y.z.zip
 
     ```
     # in pycsw.org repository
@@ -77,7 +77,7 @@ zip -r pycsw-x.y.z.zip pycsw-x.y.z
 ```
 
 #### Step 7
-Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on http://download.osgeo.org/pycsw
+Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on https://download.osgeo.org/pycsw
 
 ```
 scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo/download/pycsw
@@ -153,7 +153,7 @@ Source and binary downloads:
 
 The source code is available at:
 
-http://pycsw.org/download.html
+https://pycsw.org/download.html
 
 
 Version x.y.z (YYYY-MM-DD):
