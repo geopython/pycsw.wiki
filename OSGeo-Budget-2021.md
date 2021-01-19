@@ -10,6 +10,8 @@ January 2021: as an OSGeo Project, pycsw requests 2000 for 2021, to cover:
 - attendance to code sprints: 450
 - pycsw.org domain name renewal: 50
 
+Total: 2000$
+
 # Allocation
 
 TBD
