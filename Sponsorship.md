@@ -1,6 +1,6 @@
 ## Sponsorship
 
-[![](https://pygeoapi.io/img/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GBTEECH2NB3GC&source=url)
+[![](https://pycsw.org/img/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GBTEECH2NB3GC&source=url)
 
 The pycsw [Project Steering Committee](https://pycsw.org/community/psc) has an annual [budget](Budget) used to fund maintenance activities, code sprints, and research and development that is beyond the reach of an individual contributor.  The project will also announce specific activities throughout the year, being sure to thank sponsors when describing functionality in release notes and presentations.
 
@@ -46,7 +46,7 @@ Sponsorship via invoice: email treasurer@osgeo.org:
 
 Donation via PayPal:
 
-> 1. PayPal donate button: <br/> [![](https://pygeoapi.io/img/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GBTEECH2NB3GC&source=url)
+> 1. PayPal donate button: <br/> [![](https://pycsw.org/img/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GBTEECH2NB3GC&source=url)
 > 2. Check the currency when donating (USD rates are provided above). <br/> ![](pycsw-paypal.png)
 
 The OSGeo Treasurer will contact both you and the pycsw PSC to acknowledge your sponsorship.
