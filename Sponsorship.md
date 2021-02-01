@@ -47,7 +47,7 @@ Sponsorship via invoice: email treasurer@osgeo.org:
 Donation via PayPal:
 
 > 1. PayPal donate button: <br/> [![](https://pygeoapi.io/img/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GBTEECH2NB3GC&source=url)
-> 2. Check the currency when donating (USD rates are provided above). <br/> ![](pygeoapi-paypal.png)
+> 2. Check the currency when donating (USD rates are provided above). <br/> ![](pycsw-paypal.png)
 
 The OSGeo Treasurer will contact both you and the pycsw PSC to acknowledge your sponsorship.
 
