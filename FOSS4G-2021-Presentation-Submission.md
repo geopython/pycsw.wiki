@@ -9,6 +9,10 @@ pycsw is an OGC CSW server implementation written in Python and is an official O
 
 The project currently powers numerous high profile catalogues such as US data.gov, geoplatform.gov, IOOS, NGDS, NOAA, US Department of State, US Department of Interior, geodata.gov.gr, Met Norway and WMO WOUDC. This session starts with a status report of the project, followed by an open question answer session to give a chance to users to interact with members of the pycsw project team. This session will cover how the project PSC operates, what is the current project roadmap, and recent enhancements focused on Earth Observation discovery and OGC API - Records.
 
+## Authors
+
+Tom Kralidis, Angelos Tzotsos
+
 ## Speakers
 
 Tom Kralidis, Angelos Tzotsos
