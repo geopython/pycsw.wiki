@@ -19,7 +19,7 @@ Create a release tag against master:
 
     ```
     # in branch master
-    git commit -am 'update release version'
+    git commit -m 'update release version' VERSION.txt
     git push origin master # or branch if releasing from a branch
     ```
 
@@ -29,7 +29,7 @@ Create a release tag against master:
 
     ```
     # in pycsw.org repository
-    git commit -am 'update release version'
+    git commit -m 'update release version' docs/index.md download/index.md
     git push origin gh-pages
     ```
 
