@@ -1,6 +1,6 @@
 Welcome to the pycsw wiki!
 
-pycsw is an OGC CSW server implementation written in Python.
+pycsw is an OARec and OGC CSW server implementation written in Python.
 
 * Homepage: https://pycsw.org/
 * Documentation: https://pycsw.org/docs

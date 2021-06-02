@@ -171,7 +171,7 @@ https://pycsw.org
 Note: for announcing to new communities, add:
 
 ```
-pycsw is an OGC CSW server implementation written in Python.
+pycsw is an OARec and OGC CSW server implementation written in Python.
 
 pycsw fully implements the OpenGIS Catalogue Service Implementation Specification (Catalogue Service for the Web). Initial development started in 2010 (more formally announced in 2011). The project is certified OGC Compliant, and is an OGC Reference Implementation.  Since 2015, pycsw is an official OSGeo Project.
 
