@@ -24,4 +24,4 @@ pycsw is an OARec and OGC CSW server implementation written in Python.
 * [[GeoNode Notes|GeoNode-Notes]]
 
 ## Links
-[Producing Open Source Software by Karl Fogel](https://www.producingoss.org/)
+[Producing Open Source Software by Karl Fogel](https://producingoss.com)
