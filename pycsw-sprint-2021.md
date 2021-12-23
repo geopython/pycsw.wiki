@@ -13,6 +13,7 @@ TBD: online/virtual/met.no
 @kalxas
 @epifanio
 @tomkralidis
+@jmckenna
 
 ## Agenda (Draft)
 
