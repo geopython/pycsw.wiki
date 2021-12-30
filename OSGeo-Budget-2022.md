@@ -4,10 +4,10 @@
 
 # Request
 
-January 2022: as an OSGeo Project, pycsw requests 3500 for 2022, to cover:
+January 2022: as an OSGeo Project, pycsw requests 2500 for 2022, to cover:
 
-- Support for pycsw OGC - API Records implementation: 1500
-- attendance to code sprints: 2000
+- Support for pycsw OGC - API Records implementation: 1000
+- attendance to code sprints: 1500
 
 # Allocation
 
