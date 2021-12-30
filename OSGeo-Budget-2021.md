@@ -16,10 +16,8 @@ January 2021: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 
 # Actual
 
-TBD
+- December 2021: 1950 for OGC - API Records implementation and code sprint
 
-- **TOTAL: TBD/TBD**
+# Total
 
-TBD
-
-- **TOTAL: TBD**
+- 1950/2000
