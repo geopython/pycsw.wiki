@@ -22,3 +22,4 @@ Open Hub| https://www.openhub.net/p/pycsw | @tomkralidis
 Wikipedia Entry | https://en.wikipedia.org/wiki/Pycsw | @tomkralidis
 OGC Compliance | https://www.opengeospatial.org/resource/products/details/?pid=1104 | @kalxas
 OGC Reference Implementation | https://cite.opengeospatial.org/reference | @kalxas
+Zenodo (DOI)| https://zenodo.org/account/settings/github/repository/geopython/pycsw | @tomkralidis
