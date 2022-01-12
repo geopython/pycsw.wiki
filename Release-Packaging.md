@@ -180,8 +180,21 @@ pycsw allows for the publishing and discovery of [[geospatial]] metadata via num
 pycsw is Open Source, released under an MIT license, and runs on all major platforms (Windows, Linux, Mac OS X).
 ```
 
-
 #### Step 13
+
+Refresh Zenodo/DOI
+
+- Go to https://zenodo.org/account/settings/
+- Click "Sync now"
+- See newly minted DOI based on new pycsw version
+- update pycsw README
+  - click on "Get the DOI badge!"
+  - copy the Markdown
+  - update `README.md`
+  - `git commit -m 'update DOI' README.md && git push origin master`
+
+
+#### Step 14
 
 Update https://en.wikipedia.org/wiki/Pycsw (for final releases)
 
