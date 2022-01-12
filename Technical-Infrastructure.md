@@ -13,6 +13,7 @@ Mailing List | https://lists.osgeo.org/mailman/listinfo/pycsw-devel via OSGeo | 
 Google+ Community | https://plus.google.com/communities/104084873011085696113 | @kalxas
 Nabble forum | http://osgeo-org.1560.x6.nabble.com/pycsw-devel-f5055821.html via OSGeo forum | @jsanz
 IRC | * irc://irc.freenode.net/#pycsw * http://irclogs.geoapt.com/pycsw/ | @kalxas, @tomkralidis
+Zenodo (DOI)| https://zenodo.org/account/settings/github/repository/geopython/pycsw | @tomkralidis
 Open Build Service Packaging / OBS | https://build.opensuse.org/project/show?project=home%3Apycsw | @kalxas
 Launchpad.net Packaging / PPA | https://launchpad.net/~pycsw | @kalxas
 OSGeo-live | https://live.osgeo.org/en/overview/pycsw_overview.html | @kalxas
