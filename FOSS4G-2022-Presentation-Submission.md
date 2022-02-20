@@ -1,7 +1,7 @@
-# FOSS4G 2021 Presentation Submission
+# FOSS4G 2022 Presentation Submission
 
 ## Proposal Title
-pycsw project status 2021
+pycsw project status 2022
 
 ## Abstract
 
