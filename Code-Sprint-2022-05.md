@@ -1,6 +1,6 @@
 ## Overview
 
-The pycsw code sprint will be an open event
+The pycsw code sprint help focus on key components of the project as well as help pave the way for a 3.0 alpha release.
 
 ## Date
 
@@ -15,7 +15,7 @@ Virtual/online:
 
 ## Attendees
 
-The code sprint is free of charge but we kindly ask you to write down your name for better planning.
+The code sprint is free and open; we kindly ask you to add your name below to aid with planning.
 
 | No | Name | Email | Focus areas |
 |---| ------|-------|-------------|
