@@ -1,15 +1,24 @@
-## Date:
+## Overview
 
-21 - 23 May 2022
+The pycsw code sprint will be an open event
 
-## Location:
+## Date
 
-Virtual/online
+23 - 25 May 2022
 
-Attendees
+## Location
 
-| Name | Email | Focus areas |
-|------|-------|-------------|
-| Tom Kralidis | tomkralidis gmail.com | 3.0 release, JSON storage, XSLT transforms |
-|      |       |             |
-|      |       |             |
+Virtual/online:
+
+- Jitsi: https://meet.jit.si/pycsw
+- Gitter: https://gitter.im/geopython/pycsw
+
+## Attendees
+
+The code sprint is free of charge but we kindly ask you to write down your name for better planning.
+
+| No | Name | Email | Focus areas |
+|---| ------|-------|-------------|
+|1| Tom Kralidis | tomkralidis gmail.com | 3.0 release, JSON storage, XSLT transforms |
+||      |       |             |
+| |     |       |             |
