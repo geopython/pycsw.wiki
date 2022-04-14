@@ -10,8 +10,8 @@ The pycsw code sprint will be an open event
 
 Virtual/online:
 
-- Jitsi: https://meet.jit.si/pycsw
 - Gitter: https://gitter.im/geopython/pycsw
+- Jitsi: https://meet.jit.si/pycsw
 
 ## Attendees
 
