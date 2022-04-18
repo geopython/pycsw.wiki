@@ -19,6 +19,6 @@ The code sprint is free and open; we kindly ask you to add your name below to ai
 
 | No | Name | Email | Focus areas |
 |---| ------|-------|-------------|
-|1| Tom Kralidis | tomkralidis gmail.com | 3.0 release, JSON storage, XSLT transforms |
+|1| Tom Kralidis | tomkralidis gmail.com | 3.0 release, JSON storage, XSLT transforms, federated search |
 |2| Angelos Tzotsos | tzotsos gmail com  | 3.0 release, JSON storage |
 | |     |       |             |
