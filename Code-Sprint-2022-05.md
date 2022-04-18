@@ -1,10 +1,10 @@
 ## Overview
 
-The pycsw code sprint help focus on key components of the project as well as help pave the way for a 3.0 alpha release.
+The pycsw code sprint will be a virtual event to help focus on key components of the project as well as pave the way for a 3.0 alpha release.
 
-## Date
+## Dates
 
-23 - 25 May 2022
+23 - 25 May 2022 (6h - 15h UTC)
 
 ## Location
 
