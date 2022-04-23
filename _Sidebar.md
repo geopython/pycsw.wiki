@@ -6,4 +6,6 @@
 
 ![OGC CSW 2.0.2](https://portal.opengeospatial.org/public_ogc/compliance/badge.php?s=CAT%20CSW%202.0.2&amp;r=1)
 
+![GeoRSS 1.0](https://portal.opengeospatial.org/public_ogc/compliance/badge.php?s=GeoRSS%201.0)
+
 ![OSGeo Project](https://svn.osgeo.org/osgeo/marketing/logo/png8/150/OSGeo_project.png)
