@@ -16,7 +16,6 @@ Virtual/online:
 ## Attendees
 
 The code sprint is free and open; we kindly ask you to add your name below to aid with planning.
-
 | No | Name | Email | Focus areas |
 |---| ------|-------|-------------|
 |1| Tom Kralidis | tomkralidis gmail.com | 3.0 release, JSON storage, XSLT transforms, federated search |
@@ -25,3 +24,18 @@ The code sprint is free and open; we kindly ask you to add your name below to ai
 |4| Massimo Di Stefano | massimodisasha gmail.com | JSON storage, XSLT transforms, federated search |
 |5| Jeff McKenna | jmckenna gatewaygeomatics.com | Windows builds, Apache mod_wsgi/cgi testing, JSON-LD support |
 | |     |       |             |
+
+
+## Schedule (all times are in UTC)
+### Day 1 (23 May)
+- 7h: Introductions/welcome/planning (Jitsi)
+- 11h: checkpoint/standup (Jitsi)
+- 14h: checkpoint/standup (Jitsi)
+
+### Day 2 (24 May)
+- 7h: checkpoint/standup (Jitsi)
+- 14h: checkpoint/standup (Jitsi)
+### Day 3 (25 May)
+- 7h: checkpoint/standup (Jitsi)
+- 11h: checkpoint/standup (Jitsi)
+- 13h: summary/close (Jitsi)
