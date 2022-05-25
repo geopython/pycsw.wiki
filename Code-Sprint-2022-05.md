@@ -37,5 +37,4 @@ The code sprint is free and open; we kindly ask you to add your name below to ai
 - 14h: checkpoint/standup (Jitsi)
 ### Day 3 (25 May)
 - 7h: checkpoint/standup (Jitsi)
-- 11h: checkpoint/standup (Jitsi)
 - 13h: summary/close (Jitsi)
