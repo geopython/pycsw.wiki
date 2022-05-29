@@ -42,3 +42,7 @@ The code sprint is free and open; we kindly ask you to add your name below to ai
 ### Day 3 (25 May)
 - 7h: checkpoint/standup (Jitsi)
 - 13h: summary/close (Jitsi)
+
+## Communications
+- announcement: https://pycsw.org/2022/04/18/pycsw-may-2022-codesprint.html
+- summary: https://pycsw.org/2022/05/29/pycsw-may-2022-codesprint-report.html
