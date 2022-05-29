@@ -23,7 +23,11 @@ The code sprint is free and open; we kindly ask you to add your name below to ai
 |3| Francesco Bartoli | xbartolone gmail com  | 3.0 release, JSON storage, OARec as gazetteer |
 |4| Massimo Di Stefano | massimodisasha gmail.com | JSON storage, XSLT transforms, federated search |
 |5| Jeff McKenna | jmckenna gatewaygeomatics.com | Windows builds, Apache mod_wsgi/cgi testing, JSON-LD support |
-| |     |       |             |
+|6| Øystein Godøy     |  o.godoy met.no    | XSLT, federated search, SOLR backend |
+|7| Lara Ferrighi     |  l.ferrighi met.no  | XSLT, federated search, SOLR backend  |
+|8| tbd     |  tbd met.no    | XSLT, federated search, SOLR backend  |
+|9| tbd     |  tbd met.no    | XSLT, federated search, SOLR backend  |
+|10| Andreas Matheus      |am secure-dimensions.de  | access control/security, transactions |
 
 
 ## Schedule (all times are in UTC)
