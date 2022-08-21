@@ -6,12 +6,12 @@
 * [Project Graduation Checklist](Project-Graduation-Checklist)
 * [Project Provenance Review](pycsw-Provenance-Review)
 * Tickets related to Incubation
- * [Open](https://github.com/geopython/pycsw/issues?q=is%3Aopen+is%3Aissue+label%3Aosgeo-incubation)
- * [All](https://github.com/geopython/pycsw/issues?q=is%3Aissue+label%3Aosgeo-incubation)
+  * [Open](https://github.com/geopython/pycsw/issues?q=is%3Aopen+is%3Aissue+label%3Aosgeo-incubation)
+  * [All](https://github.com/geopython/pycsw/issues?q=is%3Aissue+label%3Aosgeo-incubation)
 * Graduation
- * [Recommendation](http://osgeo-org.1560.x6.nabble.com/Recommend-pycsw-Graduation-td5187547.html)
- * [Motion](https://lists.osgeo.org/pipermail/incubator/2015-February/002620.html) -- [passed](https://lists.osgeo.org/pipermail/incubator/2015-February/002639.html)
- * [Board Approval](http://wiki.osgeo.org/wiki/Board_Meeting_2015-03-05#Motions_.28to_be_confirmed_by_email.29)
+  * [Recommendation](http://osgeo-org.1560.x6.nabble.com/Recommend-pycsw-Graduation-td5187547.html)
+  * [Motion](https://lists.osgeo.org/pipermail/incubator/2015-February/002620.html) -- [passed](https://lists.osgeo.org/pipermail/incubator/2015-February/002639.html)
+  * [Board Approval](http://wiki.osgeo.org/wiki/Board_Meeting_2015-03-05#Motions_.28to_be_confirmed_by_email.29)
 
 ## Links / References
 
