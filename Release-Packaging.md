@@ -125,9 +125,9 @@ python setup.py sdist upload -r https://test.pypi.org/legacy/
 
 If major release:
  * in `pycsw.org` repository `gh-pages` branch:
-   * # create `development/announce/x.y.z.md` by pasting release announcement
+   * create `development/announce/x.y.z.md` by pasting release announcement
    * git add development/announce/x.y.z.md
-   * # ref new page in `development/announce/index.md`
+   * ref new page in `development/announce/index.md`
    * vi development/announce/index.md
    * git commit -m 'add release announcement page' development/
    * git push origin gh-pages
