@@ -17,7 +17,7 @@ Create a release tag against master:
      * `VERSION.txt`
     * commit the above updates:
 
-    ```
+    ```bash
     # in branch master
     git commit -m 'update release version' VERSION.txt
     git push origin master # or branch if releasing from a branch
@@ -27,7 +27,7 @@ Create a release tag against master:
      * `docs/index.md` <-- only if this is a final release
      * `download/index.md` to set the current release URL to https://download.osgeo.org/pycsw-x.y.z.tar.gz and https://download.osgeo.org/pycsw-x.y.z.zip
 
-    ```
+    ```bash
     # in pycsw.org repository
     git commit -m 'update release version' docs/index.md download/index.md
     git push origin gh-pages
@@ -37,14 +37,14 @@ Create a release tag against master:
 
     If releasing from master:
 
-    ```
+    ```bash
     git tag -a x.y.z -m 'tagging x.y.z'
     git push --tags
     ```
 
     If releasing from a branch:
 
-    ```
+    ```bash
     git checkout x.y
     git tag -a x.y.z -m 'tagging x.y.z'
     git push --tags
@@ -53,7 +53,7 @@ Create a release tag against master:
 
 Export the package:
 
-    ```
+    ```bash
     git archive --format=tar --prefix=pycsw-x.y.z/ x.y.z | (cd /tmp/ && tar xf -)
     cd /tmp/pycsw-x.y.z/
     ```
@@ -61,7 +61,7 @@ Export the package:
 #### Step 5
 Make the docs locally for the distribution and generate `tester/index.html`:
 
-```
+```bash
 paver refresh_docs
 paver gen_tests_html
 ```
@@ -69,7 +69,7 @@ paver gen_tests_html
 #### Step 6
 Package the distribution:
 
-```
+```bash
 cd ..
 tar cf pycsw-x.y.z.tar pycsw-x.y.z
 gzip pycsw-x.y.z.tar
@@ -79,7 +79,7 @@ zip -r pycsw-x.y.z.zip pycsw-x.y.z
 #### Step 7
 Copy `pycsw-x.y.z.tar.gz` and `pycsw-x.y.z.zip` to the download area on https://download.osgeo.org/pycsw
 
-```
+```bash
 scp pycsw-x.y.z.tar.gz pycsw-x.y.z.zip $OSGEO_USERID@download.osgeo.org:/osgeo/download/pycsw
 ```
 
@@ -96,7 +96,7 @@ Add the x.y.z documentation to readthedocs.org
 #### Step 9
 Create a release branch if this is major release.
 
-```
+```bash
 git branch x.y
 git push origin x.y
 ```
@@ -109,13 +109,13 @@ If applicable (for final releases only, not beta or rc releases), update master 
 
 #### Step 11
 Upload to PyPi (for final releases)
-```
+```bash
 git checkout x.y.z
 python setup.py sdist bdist_wheel --universal
 twine upload dist/*.gz dist/*.whl
 ```
 * Note: for alpha/beta/rc releases, use [TestPyPI](https://test.pypi.org)
-```
+```bash
 git checkout x.y.z-beta1
 # if package is not registered
 python setup.py sdist upload -r https://test.pypi.org/legacy/
@@ -182,6 +182,17 @@ pycsw is Open Source, released under an MIT license, and runs on all major platf
 
 #### Step 13
 
+Create a release on GitHub.
+
+- go to https://github.com/geopython/pycsw/releases
+- click 'Draft a new release'
+- under 'Tag Version' add the relevant release tag (x.y.z)
+- release title should be x.y.z
+- release description should be a copy/paste of the release message template
+- click 'Publish release'
+
+#### Step 14
+
 Refresh Zenodo/DOI
 
 - Go to https://zenodo.org/account/settings/
@@ -194,7 +205,7 @@ Refresh Zenodo/DOI
   - `git commit -m 'update DOI' README.md && git push origin master`
 
 
-#### Step 14
+#### Step 15
 
 Update https://en.wikipedia.org/wiki/Pycsw (for final releases)
 
