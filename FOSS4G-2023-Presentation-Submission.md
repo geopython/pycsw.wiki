@@ -11,10 +11,12 @@ The project currently powers numerous high profile catalogues such as IOOS, NGDS
 
 ## Authors
 
-Tom Kralidis - Open Source Geospatial Foundation
-Angelos Tzotsos - Open Source Geospatial Foundation
+- Tom Kralidis - Open Source Geospatial Foundation
+- Angelos Tzotsos - Open Source Geospatial Foundation
+- Paul van Genuchten - ISRIC
 
 ## Speakers
 
-Tom Kralidis - Open Source Geospatial Foundation
-Angelos Tzotsos - Open Source Geospatial Foundation
+- Tom Kralidis - Open Source Geospatial Foundation
+- Angelos Tzotsos - Open Source Geospatial Foundation
+- Paul van Genuchten - ISRIC
