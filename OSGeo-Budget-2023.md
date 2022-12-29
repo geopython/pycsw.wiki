@@ -1,0 +1,20 @@
+# Notes
+
+**All amounts are in USD**
+
+# Request
+
+January 2023: as an OSGeo Project, pycsw requests 2500 for 2023, to cover:
+
+- Support for pycsw OGC - API Records implementation: 1000
+- attendance to code sprints: 1500
+
+# Allocation
+
+January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2022#OSGeo_Projects) of TBD
+
+# Actual
+
+- TBD
+
+- **TOTAL: TBD/TBD**
