@@ -11,7 +11,7 @@ January 2023: as an OSGeo Project, pycsw requests 2500 for 2023, to cover:
 
 # Allocation
 
-January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2022#OSGeo_Projects) of TBD
+January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2023#OSGeo_Projects) of TBD
 
 # Actual
 
