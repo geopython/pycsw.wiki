@@ -15,6 +15,6 @@ January 2022: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 
 # Actual
 
-- May code sprint: 1950 (https://lists.osgeo.org/pipermail/pycsw-devel/2021-December/000914.html)
+- None
 
-- **TOTAL: 1950/2500**
+- **TOTAL: 0/2500**
