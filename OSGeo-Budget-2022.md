@@ -11,7 +11,7 @@ January 2022: as an OSGeo Project, pycsw requests 2500 for 2022, to cover:
 
 # Allocation
 
-January 2022: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2022#Community_Projects) of TBD
+January 2022: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2022#Community_Projects) of 2500
 
 # Actual
 
