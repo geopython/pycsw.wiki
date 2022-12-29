@@ -15,6 +15,6 @@ January 2022: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 
 # Actual
 
-TBD
+None
 
-- **TOTAL: TBD/TBD**
+- **TOTAL: 0/2500**
