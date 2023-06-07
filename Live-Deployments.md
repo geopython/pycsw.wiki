@@ -53,3 +53,4 @@
 |EU Ecopotential Project|http://data.ecopotential-project.eu:8081/?service=CSW&version=2.0.2&request=GetCapabilities|50.850346,4.351721|
 |AmeriGEOSS Community Platform DataHub|https://data.amerigeoss.org/csw?service=CSW&version=2.0.2&request=GetCapabilities|38.969730,-77.383873|
 |ESA Open Science Catalogue|https://catalog.opensciencedata.esa.int|50.8436923,4.3859602|
+|European Joint Programme on Agricultural Soil Management|https://catalogue.ejpsoil.eu|51.966667,5.666667|
