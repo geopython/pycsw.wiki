@@ -15,6 +15,6 @@ January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 
 # Actual
 
-- November: 2392.15 for [OSGeo Community Sprint 2023](https://wiki.osgeo.org/wiki/OSGeo_Community_Sprint_2023)
+- November: 2392.15 for [OSGeo Community Sprint 2023](https://wiki.osgeo.org/wiki/OSGeo_Community_Sprint_2023)/OGC API - Records updates
 
 - **TOTAL: 2392.15/2500**
