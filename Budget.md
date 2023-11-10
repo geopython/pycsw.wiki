@@ -1,3 +1,5 @@
+## OSGeo Budgets
+
 > Note: list order is date descending
 
 * [2023](OSGeo-Budget-2023)
