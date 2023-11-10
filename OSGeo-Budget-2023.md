@@ -15,6 +15,6 @@ January 2023: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo
 
 # Actual
 
-- TBD
+- November: 2392.15 for [OSGeo Community Sprint 2023](https://wiki.osgeo.org/wiki/OSGeo_Community_Sprint_2023)
 
-- **TOTAL: TBD/TBD**
+- **TOTAL: 2392.15/2500**
