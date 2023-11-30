@@ -1,3 +1,6 @@
+![Certified OGC Compliant](https://portal.ogc.org/public_ogc/compliance/OGC_Certified_Badge.png)
+
+
 [![DOI](https://zenodo.org/badge/2367090.svg)](https://zenodo.org/badge/latestdoi/2367090)
 
 ![pycsw](https://pycsw.org/img/pycsw-logo-vertical.png)
