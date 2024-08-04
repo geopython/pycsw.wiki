@@ -62,8 +62,8 @@ Export the package:
 Make the docs locally for the distribution and generate `tester/index.html`:
 
 ```bash
-paver refresh_docs
-paver gen_tests_html
+make clean
+make html
 ```
 
 #### Step 6
