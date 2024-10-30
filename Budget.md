@@ -2,6 +2,7 @@
 
 > Note: list order is date descending
 
+* [2025](OSGeo-Budget-2025)
 * [2024](OSGeo-Budget-2024)
 * [2023](OSGeo-Budget-2023)
 * [2022](OSGeo-Budget-2022)
