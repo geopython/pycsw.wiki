@@ -10,6 +10,7 @@ pycsw is an OARec and OGC CSW server implementation written in Python.
 * [[Live Deployments|Live-Deployments]]
 * [[Meetings|Meetings]]
 * [[Budget|Budget]]
+* [[Sponsorship|Sponsorship]]
 * [[Release Plans|Release-Plans]]
 * [[Release Packaging|Release-Packaging]]
 * [[OGC CITE Compliance|OGC-CITE-Compliance]]
