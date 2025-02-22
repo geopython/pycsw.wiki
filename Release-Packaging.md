@@ -190,7 +190,7 @@ Create a release on GitHub.
 - release title should be x.y.z
 - release description should be a copy/paste of the release message template
 - click 'Publish release'
-
+<!--
 #### Step 14
 
 Refresh Zenodo/DOI
@@ -203,9 +203,9 @@ Refresh Zenodo/DOI
   - copy the Markdown
   - update `README.md`
   - `git commit -m 'update DOI' README.md && git push origin master`
+-->
 
-
-#### Step 15
+#### Step 14
 
 Update https://en.wikipedia.org/wiki/Pycsw (for final releases)
 
