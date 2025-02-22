@@ -205,6 +205,7 @@ Refresh Zenodo/DOI
   - `git commit -m 'update DOI' README.md && git push origin master`
 -->
 
+<!--
 #### Step 14
 
 Update https://en.wikipedia.org/wiki/Pycsw (for final releases)
@@ -212,4 +213,4 @@ Update https://en.wikipedia.org/wiki/Pycsw (for final releases)
 * release information
 * history (for major and minor releases)
 * new features/enhancements
-
+-->
