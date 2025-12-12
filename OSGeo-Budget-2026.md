@@ -11,7 +11,7 @@ Year/month: as an OSGeo Project, pycsw requests 3000 for 2026, to cover:
 
 # Allocation
 
-Year/month: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2025#OSGeo_Projects) of TBD
+Year/month: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2026#OSGeo_Projects) of TBD
 
 # Actual
 TBD
