@@ -14,6 +14,7 @@ Year/month: as an OSGeo Project, pycsw requests 3000 for 2026, to cover:
 Year/month: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2026#OSGeo_Projects) of 3000
 
 # Actual
-TBD
+- FOSS4G Europe participation (presentations)
+  - 1828 (https://lists.osgeo.org/pipermail/pycsw-devel/2026-March/000993.html)
 
-- **TOTAL: TBD/3000**
+- **TOTAL: 1828/3000**
