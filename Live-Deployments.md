@@ -19,3 +19,10 @@
 |Comisión Económica para América Latina y El Caribe (CEPAL)|https://geoportal.cepal.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-33.4489,-70.6693|
 |Datos abiertos parael análisis territorial|https://geoportal.obraspublicas.gob.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-34.6037,-58.3821|
 |Flood Risk Information System for Adaptation Measures and Evaluation in Central Vietnam|https://framefavn.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|21.0285,105.8542|
+|EDP - MAPS platform|https://maps.eurac.edu/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|46.4949,11.3403|
+|Geoportal del Instituto Nacional de Tecnología Agropecuaria|https://geo-backend.inta.gob.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-34.6037,-58.3821|
+|Supporting Sustainable Mountain Development in the Caucasus|https://sustainable-caucasus.unepgrid.ch/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|46.2022,6.1457|
+|Interaktive Karten und Daten über das Leben in ländlichen Räumen|https://atlas.thuenen.de/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|52.2678,10.5246|
+|Fossil Fuel Atlas|https://www.fossilfuelatlasportal.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|59.3326,18.0649|
+|CILSS Geoportal|https://geoportal.cilss.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|12.3714,-1.5197|
+|Climate Risk Database|https://geonode.resilienceacademy.ac.tz/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-6.161184, 35.745426|
