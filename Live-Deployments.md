@@ -13,3 +13,7 @@
 |CIGNo data portal|http://cigno.ve.ismar.cnr.it/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|45.4408,12.3155|
 |IGAD Spatial Web Portal|https://geonode.igad.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|11.8251,42.5903|
 |Riskinfo|https://www.riskinfo.lk/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|6.93,79.84|
+|Alpine Convention Atlas|https://www.atlas.alpconv.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|47.2675,11.3910|
+|Dirección de Catastro|https://geonode.dpc.neuquen.gov.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-38.9500,-68.0667|
+|Geoportal Luján de Cuyo|https://geoportal.lujandecuyo.gob.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-33.036813, -68.890470|
+|Comisión Económica para América Latina y El Caribe (CEPAL)|https://geoportal.cepal.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-33.4489,-70.6693|
