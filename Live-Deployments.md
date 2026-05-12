@@ -8,6 +8,7 @@
 |EODC Data Catalogue                    |https://csw.eodc.eu/?service=CSW&version=2.0.2&request=GetCapabilities|48.196017,16.369543|
 |Discovery Metadata System,<br/> British Antarctic Survey|https://api.bas.ac.uk/data/metadata/csw/v2/published?service=CSW&version=2.0.2&request=GetCapabilities |52.213,0.080|
 |ESA Open Science Catalogue|https://catalog.opensciencedata.esa.int|50.8436923,4.3859602|
+|IW:LEARN Spatial Lab|http://geonode.iwlearn.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|48.8566,2.3522|
 |European Joint Programme on Agricultural Soil Management|https://catalogue.ejpsoil.eu|51.966667,5.666667|
 |CIGNo data portal|http://cigno.ve.ismar.cnr.it/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|45.4408,12.3155|
 |IGAD Spatial Web Portal|https://geonode.igad.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|11.8251,42.5903|
