@@ -2,7 +2,7 @@
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
 |Data.gov Catalog (collections)        |https://catalog.data.gov/csw?service=CSW&version=2.0.2&request=GetCapabilities                           |38.907231,-77.036464|
 |Data.gov Catalog (all metadata)       |https://catalog.data.gov/csw-all?service=CSW&version=2.0.2&request=GetCapabilities                       |38.907231,-77.036464|
-|LINZ Data Service                     |http://data.linz.govt.nz/services/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |-41.286460,174.776236|
+|LINZ Data Service                     |https://data.linz.govt.nz/services/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |-41.286460,174.776236|
 |Data.gov.uk                   |https://data.gov.uk/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |51.507351,-0.127758|
 |Geodata.gov.gr geodata.gov.gr CSW Geospatial Catalogue|http://geodata.gov.gr/csw?service=CSW&version=2.0.2&request=GetCapabilities             |38.054956,23.807655|
 |IOOS Catalog                          |https://data.ioos.us/csw?service=CSW&version=2.0.2&request=GetCapabilities |39.004150,-77.039175|
@@ -41,14 +41,14 @@
 |Istituto Geografico Militare (beta test) |http://www.igmi.org/cgi-bin/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |43.77731667,11.26031667|
 |CLIMB Geoportal                       |http://lgi-climbsrv.geographie.uni-kiel.de/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities |48.136720,11.576754|
 |Rolling Deck to Repository (R2R) Program                       |http://api.rvdata.us/catalog?service=CSW&version=2.0.2&request=GetCapabilities |41.011308,-73.913293|
-|Pacific Islands Ocean Observing System (PacIOOS)|http://www.pacioos.hawaii.edu/ogc/csw?service=CSW&version=2.0.2.&request=GetCapabilities |21.2979,-157.8161|
+|Pacific Islands Ocean Observing System (PacIOOS)|https://www.pacioos.hawaii.edu/ogc/csw?service=CSW&version=2.0.2.&request=GetCapabilities |21.2979,-157.8161|
 |SECOORA Geospatial Catalogue          |http://pycsw.secoora.org/?service=CSW&version=2.0.2.&request=GetCapabilities                            |32.776475,-79.931051|
-|pycsw demo server (various)           |http://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
-|UN WFP GeoNode           |http://geonode.wfp.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                                                                                 |41.9, 12.5|
+|pycsw demo server (various)           |https://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
+|UN WFP GeoNode           |https://geonode.wfp.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities                                                                                 |41.9, 12.5|
 |geopole.org Geospatial Catalogue     |http://csw.geopole.org/?service=CSW&version=2.0.2&request=GetCapabilities                           |47.376887,8.541694|
-|Copernicus Atmosphere Monitoring Service Product Catalogue|http://apps.ecmwf.int/csw/?service=CSW&version=2.0.2&request=GetCapabilities |51.454265,-0.978130|
+|Copernicus Atmosphere Monitoring Service Product Catalogue|https://apps.ecmwf.int/csw/?service=CSW&version=2.0.2&request=GetCapabilities |51.454265,-0.978130|
 |EODC Data Catalogue                    |https://csw.eodc.eu/?service=CSW&version=2.0.2&request=GetCapabilities|48.196017,16.369543|
-|Discovery Metadata System,<br/> British Antarctic Survey|https://api.bas.ac.uk/data/metadata/csw/v1?service=CSW&version=2.0.2&request=GetCapabilities |52.213,0.080|
+|Discovery Metadata System,<br/> British Antarctic Survey|https://api.bas.ac.uk/data/metadata/csw/v2/published?service=CSW&version=2.0.2&request=GetCapabilities |52.213,0.080|
 |World Glacier Monitoring Service CSW Catalogue|https://geoserver.geo.uzh.ch/wgms/csw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities|47.376888,8.541694|
 |EU Ecopotential Project|http://data.ecopotential-project.eu:8081/?service=CSW&version=2.0.2&request=GetCapabilities|50.850346,4.351721|
 |AmeriGEOSS Community Platform DataHub|https://data.amerigeoss.org/csw?service=CSW&version=2.0.2&request=GetCapabilities|38.969730,-77.383873|
