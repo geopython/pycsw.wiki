@@ -1,8 +1,6 @@
 |Name                                  | URL                                                                                                    |Location
 |--------------------------------------|--------------------------------------------------------------------------------------------------------|--------
 |LINZ Data Service                     |https://data.linz.govt.nz/services/csw?service=CSW&version=2.0.2&request=GetCapabilities                    |-41.286460,174.776236|
-|U.S. Naval Research Laboratory|https://geoint.nrlssc.navy.mil/pycsw/csw.py?service=CSW&version=2.0.2&request=GetCapabilities           |30.388758,-89.512008|
-|Open San Diego                        |http://maps.opensandiego.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities            |32.715329,-117.157255|
 |Pacific Islands Ocean Observing System (PacIOOS)|https://www.pacioos.hawaii.edu/ogc/csw?service=CSW&version=2.0.2.&request=GetCapabilities |21.2979,-157.8161|
 |pycsw demo server (various)           |https://demo.pycsw.org/                                                                                  |44.564566,-123.262044|
 |EODC Data Catalogue                    |https://csw.eodc.eu/?service=CSW&version=2.0.2&request=GetCapabilities|48.196017,16.369543|
