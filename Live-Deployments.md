@@ -11,3 +11,4 @@
 |European Joint Programme on Agricultural Soil Management|https://catalogue.ejpsoil.eu|51.966667,5.666667|
 |CIGNo data portal|http://cigno.ve.ismar.cnr.it/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|45.4408,12.3155|
 |IGAD Spatial Web Portal|https://geonode.igad.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|11.8251,42.5903|
+|Riskinfo|https://www.riskinfo.lk/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|6.93,79.84|
