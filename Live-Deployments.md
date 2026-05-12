@@ -17,3 +17,5 @@
 |Dirección de Catastro|https://geonode.dpc.neuquen.gov.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-38.9500,-68.0667|
 |Geoportal Luján de Cuyo|https://geoportal.lujandecuyo.gob.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-33.036813, -68.890470|
 |Comisión Económica para América Latina y El Caribe (CEPAL)|https://geoportal.cepal.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-33.4489,-70.6693|
+|Datos abiertos parael análisis territorial|https://geoportal.obraspublicas.gob.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-34.6037,-58.3821|
+|Flood Risk Information System for Adaptation Measures and Evaluation in Central Vietnam|https://framefavn.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|21.0285,105.8542|
