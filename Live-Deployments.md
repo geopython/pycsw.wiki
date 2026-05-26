@@ -24,3 +24,4 @@
 |Fossil Fuel Atlas|https://www.fossilfuelatlasportal.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|59.3326,18.0649|
 |CILSS Geoportal|https://geoportal.cilss.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|12.3714,-1.5197|
 |Climate Risk Database|https://geonode.resilienceacademy.ac.tz/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-6.161184, 35.745426|
+|African Coastal and Marine Atlas|https://acma.africanmarineatlas.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|1.2921,36.8219|
