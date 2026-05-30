@@ -25,3 +25,16 @@
 |CILSS Geoportal|https://geoportal.cilss.int/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|12.3714,-1.5197|
 |Climate Risk Database|https://geonode.resilienceacademy.ac.tz/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|-6.161184, 35.745426|
 |African Coastal and Marine Atlas|https://acma.africanmarineatlas.org/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities|1.2921,36.8219|
+|NySMAC collection of the Svalbard Integrated Arctic Earth Observing System Catalogue Interface|https://nysmac-sios.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|Troll Observing Network collection of the Norwegian Scientific Data Network Catalogue Interface|https://tone-nordatanet.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|Arctic Data Centre Catalogue Interface|https://adc.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|Norwegian Scientific Data Network Catalogue Interface|https://nordatanet.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|Svalbard Integrated Arctic Earth Observing System Catalogue Interface|http://sios.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|Norwegian National Ground Segment for Satellite Data Catalogue Interface|https://nbs.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|GCW Catalogue Interface|https://gcw.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|ESA CVL Catalogue Interface|https://cvl.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|SIOS - Blue Cloud endpoint|https://bluecloud-sios.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|noiso-adc endpoint|https://noiso-adc.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|Norwegian Meteorological Institute - NMDC node|https://nmdc.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|POLARIN metadata catalogue endpoint|https://polarin-sios.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
+|SAON/Arctic observing system catalogue Interface|https://arcticobserving.csw.met.no?service=CSW&version=2.0.2&request=GetCapabilities|59.9122,10.7313|
