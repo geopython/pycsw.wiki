@@ -15,6 +15,6 @@ Year/month: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_B
 
 # Actual
 - FOSS4G Europe participation (presentations)
-  - 1828 (https://lists.osgeo.org/pipermail/pycsw-devel/2026-March/000993.html)
+  - 2315 (https://lists.osgeo.org/pipermail/pycsw-devel/2026-March/000993.html)
 
-- **TOTAL: 1828/3000**
+- **TOTAL: 2315/3000**
