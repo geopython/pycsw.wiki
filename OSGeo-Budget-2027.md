@@ -1,0 +1,19 @@
+# Notes
+
+**All amounts are in USD**
+
+# Request
+
+Year/month: as an OSGeo Project, pycsw requests 3000 for 2027, to cover:
+
+- Support for pycsw OGC - API Records implementation: 1000
+- attendance to code sprints: 3000
+
+# Allocation
+
+Year/month: official allocation from [OSGeo](https://wiki.osgeo.org/wiki/OSGeo_Budget_2027#OSGeo_Projects) of 3000
+
+# Actual
+TBD
+
+- **TOTAL: TBD/TBD**
