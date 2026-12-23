@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/2367090.svg)](https://zenodo.org/badge/latestdoi/2367090)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7839118.svg)](https://doi.org/10.5281/zenodo.7839118)
 
 [![not by AI](notbyai.svg)](https://notbyai.fyi)
 
